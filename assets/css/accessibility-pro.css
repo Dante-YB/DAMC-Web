@@ -1,0 +1,24 @@
+/* D.A.M.C Web 2.42.5 · Preferencias de accesibilidad */
+.damc-245-a11y{position:fixed;bottom:max(17px,env(safe-area-inset-bottom));left:max(16px,env(safe-area-inset-left));z-index:9997;font-family:inherit}
+.damc-245-a11y-open{display:grid;place-items:center;width:48px;height:48px;border:1px solid #98b8e5;border-radius:15px;background:#0d2544;color:#fff;box-shadow:0 12px 32px rgba(0,0,0,.23);font-size:1rem;font-weight:900;cursor:pointer}
+.damc-245-a11y-open:hover{background:#204f95}
+.damc-245-a11y-panel{position:absolute;bottom:58px;left:0;width:min(350px,calc(100vw - 32px));max-height:min(640px,calc(100vh - 100px));overflow-y:auto;padding:20px;border:1px solid #7298cf;border-radius:18px;background:#0c1c32;color:#eef4ff;box-shadow:0 20px 55px rgba(0,0,0,.32)}
+.damc-245-a11y-panel[hidden]{display:none!important}
+.damc-245-a11y-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.damc-245-a11y-head small{display:block;color:#9cc4ff;font-size:.63rem;font-weight:800;letter-spacing:.1em}
+.damc-245-a11y-head h2{font-size:1.28rem;color:#fff;margin:3px 0 4px}
+.damc-245-a11y-head button{border:1px solid #4e6484;border-radius:10px;background:#182d4a;color:#fff;padding:7px 11px;cursor:pointer}
+.damc-245-a11y-panel p{font-size:.86rem;color:#b8cae2;line-height:1.6;margin:10px 0 18px}
+.damc-245-a11y-panel label{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;color:#eff5ff;border-bottom:1px solid #2d415c;font-size:.87rem;font-weight:750;cursor:pointer}
+.damc-245-a11y-panel label input{width:18px;height:18px;accent-color:#7caaff;flex:0 0 18px}
+.damc-245-a11y-reset{border:1px solid #6782a9;border-radius:10px;padding:11px 14px;margin:16px 0 8px;background:#173c6e;color:white;font-weight:850;cursor:pointer;width:100%}
+.damc-245-a11y-panel>small{display:block;color:#aec1d9;font-size:.72rem}
+html[data-damc-a11y-links="on"] .site-header a,html[data-damc-a11y-links="on"] main a,html[data-damc-a11y-links="on"] footer a,html[data-damc-a11y-links="on"] .content-shell a{text-decoration:underline!important;text-underline-offset:3px}
+html[data-damc-a11y-focus="on"] :focus-visible{outline:3px solid #eea800!important;outline-offset:4px!important}
+html[data-damc-a11y-spacing="on"] body{line-height:1.95!important}
+html[data-damc-a11y-spacing="on"] p,html[data-damc-a11y-spacing="on"] li{line-height:2!important}
+html[data-damc-a11y-contrast="on"]{--bg:#ffffff;--surface:#ffffff;--surface-2:#f3f5fc;--surface-3:#eceefa;--text:#091224;--muted:#283851;--line:#4f5d74;--accent:#0649b1;--accent-2:#002d79}
+html[data-theme="dark"][data-damc-a11y-contrast="on"]{--bg:#000;--surface:#0b0f18;--surface-2:#131d2b;--surface-3:#18263a;--text:#fff;--muted:#dce6f5;--line:#a7b6d3;--accent:#9bc4ff;--accent-2:#d4e8ff}
+html[data-damc-a11y-motion="reduce"] *,html[data-damc-a11y-motion="reduce"] *::before,html[data-damc-a11y-motion="reduce"] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+@media(max-width:520px){.damc-245-a11y{left:10px;bottom:10px}.damc-245-a11y-open{width:43px;height:43px}.damc-245-a11y-panel{bottom:53px}}
+@media(prefers-reduced-motion:reduce){.damc-245-a11y *{transition:none!important}}

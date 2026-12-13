@@ -1,0 +1,262 @@
+/* D.A.M.C Web 2.42.12 — Liquid Glass PC / menú público.
+ * Solo escritorio >=1025px. Conserva diseño, comportamiento y estilos móviles
+ * de 2.42.11. No se encola en /login/ ni en /wp-admin/.
+ */
+@media screen and (min-width:1025px){
+  /* Botón principal: vidrio translúcido y reflejo que sigue al hover. */
+  .site-header .damc-menu-toggle-pro{
+    border:1px solid rgba(171,205,255,.54)!important;
+    background:linear-gradient(133deg,rgba(255,255,255,.53) 0%,rgba(188,218,255,.22) 38%,rgba(234,245,255,.24) 72%,rgba(255,255,255,.46) 100%)!important;
+    -webkit-backdrop-filter:blur(24px) saturate(185%);
+    backdrop-filter:blur(24px) saturate(185%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.92),inset 0 -1px 0 rgba(121,174,238,.22),0 12px 30px rgba(10,45,97,.16),0 0 0 1px rgba(255,255,255,.10)!important;
+    transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease,border-color .28s ease!important;
+  }
+  html[data-theme="dark"] .site-header .damc-menu-toggle-pro{
+    border-color:rgba(173,204,255,.48)!important;
+    background:linear-gradient(132deg,rgba(122,174,255,.34),rgba(33,61,105,.57) 45%,rgba(170,211,255,.20))!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.33),inset 0 -1px 0 rgba(255,255,255,.08),0 12px 30px rgba(0,9,25,.32)!important;
+  }
+  .site-header .damc-menu-toggle-pro::before{
+    opacity:.68;
+    background:linear-gradient(112deg,transparent 28%,rgba(255,255,255,.78) 43%,rgba(200,230,255,.32) 50%,transparent 67%);
+  }
+  .site-header .damc-menu-toggle-pro:hover,
+  .site-header .damc-menu-toggle-pro:focus-visible,
+  .site-header .damc-menu-toggle-pro.is-active{
+    border-color:rgba(152,204,255,.88)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.88),0 16px 36px rgba(52,127,231,.23),0 0 0 3px rgba(130,192,255,.12)!important;
+  }
+
+  /* Superficie completa: traslúcida de verdad, no un fondo opaco. */
+  .desktop-mega-menu{
+    color:#f6fbff;
+    background:linear-gradient(135deg,rgba(3,16,37,.69) 0%,rgba(17,40,77,.56) 43%,rgba(6,25,50,.62) 73%,rgba(4,13,30,.74) 100%)!important;
+    -webkit-backdrop-filter:blur(38px) saturate(180%);
+    backdrop-filter:blur(38px) saturate(180%);
+  }
+  html[data-theme="dark"] .desktop-mega-menu{
+    background:linear-gradient(140deg,rgba(3,12,28,.75),rgba(13,34,67,.66) 48%,rgba(3,11,27,.79))!important;
+  }
+  .desktop-mega-menu::after{
+    background:
+      radial-gradient(ellipse 50% 44% at 91% 5%,rgba(154,203,255,.26),transparent 76%),
+      radial-gradient(ellipse 48% 60% at -5% 84%,rgba(131,114,255,.20),transparent 79%),
+      linear-gradient(118deg,rgba(255,255,255,.045),transparent 24%,rgba(161,200,255,.042) 67%,transparent);
+  }
+  .desktop-mega-menu .desktop-mega-shell{
+    isolation:isolate;
+  }
+  /* Lámpara ambiental detrás de las tarjetas; no intercepta el mouse. */
+  .desktop-mega-menu .desktop-mega-shell::before{
+    content:"";
+    position:absolute;
+    z-index:0;
+    width:min(650px,50vw);
+    height:min(650px,50vw);
+    right:-14%;top:9%;
+    border-radius:50%;
+    pointer-events:none;
+    background:radial-gradient(circle,rgba(104,169,255,.18),rgba(88,129,240,.06) 53%,transparent 72%);
+    filter:blur(28px);
+  }
+
+  /* Barra superior de cristal con bisel perimetral. */
+  .desktop-mega-menu .desktop-mega-top{
+    position:relative;
+    isolation:isolate;
+    overflow:hidden;
+    padding:15px 20px!important;
+    border:1px solid rgba(220,238,255,.38)!important;
+    border-radius:25px;
+    background:linear-gradient(118deg,rgba(240,250,255,.24) 0%,rgba(255,255,255,.095) 40%,rgba(152,197,253,.13) 71%,rgba(226,244,255,.18) 100%)!important;
+    -webkit-backdrop-filter:blur(28px) saturate(175%);
+    backdrop-filter:blur(28px) saturate(175%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.50),inset 0 -1px 0 rgba(255,255,255,.12),0 18px 48px rgba(0,8,28,.22),0 0 0 1px rgba(255,255,255,.04);
+  }
+  .desktop-mega-menu .desktop-mega-top::before{
+    content:"";
+    position:absolute;inset:0;
+    pointer-events:none;
+    background:linear-gradient(125deg,rgba(255,255,255,.19) 0%,transparent 25%,transparent 72%,rgba(255,255,255,.07) 100%);
+  }
+  .desktop-mega-menu .desktop-mega-top>*{position:relative;z-index:1}
+  .desktop-mega-menu .desktop-mega-brand-mark{
+    border:1px solid rgba(212,234,255,.53)!important;
+    background:linear-gradient(145deg,rgba(202,229,255,.33),rgba(50,110,197,.23))!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.46),0 10px 22px rgba(2,20,57,.24)!important;
+  }
+  .desktop-mega-menu .desktop-mega-close{
+    border:1px solid rgba(212,233,255,.48)!important;
+    background:linear-gradient(130deg,rgba(236,248,255,.25),rgba(158,198,255,.12))!important;
+    -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.37),0 7px 18px rgba(0,12,39,.13);
+  }
+  .desktop-mega-menu .desktop-mega-close:hover,
+  .desktop-mega-menu .desktop-mega-close:focus-visible{
+    background:rgba(169,214,255,.31)!important;
+    border-color:rgba(222,242,255,.70)!important;
+  }
+
+  /* Buscador flotante sobre la capa de vidrio. */
+  .desktop-mega-menu .damc-nav-search{
+    border:1px solid rgba(206,231,255,.43)!important;
+    border-radius:19px!important;
+    background:linear-gradient(130deg,rgba(228,245,255,.20),rgba(147,194,255,.115))!important;
+    -webkit-backdrop-filter:blur(27px) saturate(170%);backdrop-filter:blur(27px) saturate(170%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.40),0 12px 34px rgba(0,8,30,.18);
+  }
+  .desktop-mega-menu .damc-nav-search:focus-within{
+    border-color:rgba(181,225,255,.85)!important;
+    box-shadow:0 0 0 3px rgba(112,184,255,.16),0 14px 38px rgba(0,8,30,.22);
+  }
+  .desktop-mega-menu .damc-nav-search input{color:#fff!important}
+  .desktop-mega-menu .damc-nav-search input::placeholder{color:#d5e6fb!important;opacity:1}
+  .desktop-mega-menu .damc-nav-search button{border-radius:12px!important;background:rgba(159,204,255,.27)!important;color:#fff!important}
+
+  /* Tarjetas principales: diferentes profundidades para un cristal laminado. */
+  .desktop-mega-menu .desktop-mega-content{
+    gap:clamp(18px,2vw,30px)!important;
+    margin-top:clamp(24px,4.5vh,52px)!important;
+    align-items:stretch!important;
+  }
+  .desktop-mega-menu .desktop-mega-main,
+  .desktop-mega-menu .desktop-mega-side{
+    position:relative;
+    isolation:isolate;
+    overflow:hidden;
+    border:1px solid rgba(213,236,255,.31)!important;
+    border-radius:28px!important;
+    background:linear-gradient(133deg,rgba(236,247,255,.185),rgba(180,214,255,.095) 49%,rgba(235,249,255,.125))!important;
+    -webkit-backdrop-filter:blur(30px) saturate(178%);
+    backdrop-filter:blur(30px) saturate(178%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.39),inset 0 -1px 0 rgba(219,238,255,.08),0 23px 58px rgba(0,11,37,.23),0 0 0 1px rgba(255,255,255,.025);
+  }
+  .desktop-mega-menu .desktop-mega-main::after,
+  .desktop-mega-menu .desktop-mega-side::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    pointer-events:none;
+    background:linear-gradient(119deg,rgba(255,255,255,.145),transparent 27%,transparent 75%,rgba(255,255,255,.06));
+  }
+  .desktop-mega-menu .desktop-mega-main{
+    gap:clamp(14px,2vw,26px)!important;
+    padding:clamp(18px,2vw,29px)!important;
+  }
+  .desktop-mega-menu .desktop-mega-side{
+    gap:8px!important;
+    padding:clamp(15px,1.5vw,23px)!important;
+  }
+  .desktop-mega-menu .desktop-mega-link{
+    position:relative;
+    isolation:isolate;
+    overflow:hidden;
+    min-height:64px;
+    border:1px solid rgba(224,240,255,.16)!important;
+    border-radius:16px!important;
+    background:linear-gradient(112deg,rgba(224,242,255,.14),rgba(179,211,255,.045))!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 4px 16px rgba(0,12,37,.045);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    transition:background .27s ease,border-color .27s ease,box-shadow .27s ease,transform .27s ease!important;
+  }
+  .desktop-mega-menu .desktop-mega-link::after{
+    content:"";
+    position:absolute;
+    z-index:-1;
+    inset:-10% -35%;
+    pointer-events:none;
+    opacity:0;
+    transform:translateX(-42%) skewX(-18deg);
+    background:linear-gradient(90deg,transparent 36%,rgba(250,253,255,.23) 51%,transparent 67%);
+    transition:transform .75s cubic-bezier(.22,1,.36,1),opacity .3s ease;
+  }
+  .desktop-mega-menu .desktop-mega-link:hover,
+  .desktop-mega-menu .desktop-mega-link:focus-visible{
+    transform:translateY(-2px)!important;
+    border-color:rgba(209,235,255,.62)!important;
+    background:linear-gradient(116deg,rgba(146,202,255,.34),rgba(172,208,255,.15))!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.44),0 13px 26px rgba(0,47,106,.25)!important;
+  }
+  .desktop-mega-menu .desktop-mega-link:hover::after,
+  .desktop-mega-menu .desktop-mega-link:focus-visible::after{opacity:1;transform:translateX(42%) skewX(-18deg)}
+  .desktop-mega-menu .desktop-mega-side>a{
+    border:1px solid rgba(205,230,255,.09)!important;
+    background:rgba(224,242,255,.055)!important;
+    border-radius:13px!important;
+    transition:background .23s ease,border-color .23s ease!important;
+  }
+  .desktop-mega-menu .desktop-mega-side>a:hover,
+  .desktop-mega-menu .desktop-mega-side>a:focus-visible{
+    border-color:rgba(206,232,255,.43)!important;
+    background:rgba(146,198,255,.24)!important;
+  }
+  .desktop-mega-menu .desktop-mega-side .desktop-mega-language{
+    background:linear-gradient(130deg,rgba(157,209,255,.28),rgba(129,177,255,.16))!important;
+    color:#fff!important;
+  }
+  .desktop-mega-menu .damc-247-smart-menu{
+    border:1px solid rgba(209,230,255,.31)!important;
+    border-radius:21px!important;
+    background:linear-gradient(130deg,rgba(228,242,255,.155),rgba(169,207,255,.085))!important;
+    -webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 8px 29px rgba(0,13,33,.14);
+  }
+  .desktop-mega-menu .damc-247-smart-links a,
+  .desktop-mega-menu .damc-mega-utility>a{
+    border:1px solid rgba(206,230,255,.31)!important;
+    background:linear-gradient(130deg,rgba(221,242,255,.20),rgba(176,206,255,.105))!important;
+    -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.27),0 5px 19px rgba(0,10,38,.09);
+  }
+  .desktop-mega-menu .damc-247-smart-links a:hover,
+  .desktop-mega-menu .damc-mega-utility>a:hover,
+  .desktop-mega-menu .damc-247-smart-links a:focus-visible,
+  .desktop-mega-menu .damc-mega-utility>a:focus-visible{
+    border-color:rgba(204,233,255,.67)!important;
+    background:rgba(147,200,255,.32)!important;
+  }
+  .desktop-mega-menu .damc-mega-utility{border-color:rgba(232,246,255,.20)!important}
+  .desktop-mega-menu .desktop-mega-watermark{opacity:.26!important}
+  .desktop-mega-menu a:focus-visible,
+  .desktop-mega-menu button:focus-visible{outline:3px solid #9ed1ff!important;outline-offset:3px!important}
+}
+
+/* Animaciones suaves solo si la persona no pidió reducir movimiento. */
+@media screen and (min-width:1025px) and (prefers-reduced-motion:no-preference){
+  .desktop-mega-menu.is-open .desktop-mega-top{animation:damcPCGlassRise .42s cubic-bezier(.19,1,.22,1) both}
+  .desktop-mega-menu.is-open .desktop-mega-main{animation:damcPCGlassRise .5s .065s cubic-bezier(.19,1,.22,1) both}
+  .desktop-mega-menu.is-open .desktop-mega-side{animation:damcPCGlassRise .5s .11s cubic-bezier(.19,1,.22,1) both}
+  .desktop-mega-menu.is-open .damc-mega-utility{animation:damcPCGlassRise .53s .16s cubic-bezier(.19,1,.22,1) both}
+  @keyframes damcPCGlassRise{from{opacity:0;transform:translateY(14px) scale(.991)}to{opacity:1;transform:translateY(0) scale(1)}}
+}
+@media screen and (min-width:1025px) and (prefers-reduced-motion:reduce){
+  .desktop-mega-menu.is-open .desktop-mega-top,
+  .desktop-mega-menu.is-open .desktop-mega-main,
+  .desktop-mega-menu.is-open .desktop-mega-side,
+  .desktop-mega-menu.is-open .damc-mega-utility,
+  .desktop-mega-menu .desktop-mega-link,
+  .desktop-mega-menu .desktop-mega-link::after{animation:none!important;transition:none!important;transform:none!important}
+}
+@media screen and (min-width:1025px){
+  html[data-damc-motion="off"] .desktop-mega-menu.is-open .desktop-mega-top,
+  html[data-damc-motion="off"] .desktop-mega-menu.is-open .desktop-mega-main,
+  html[data-damc-motion="off"] .desktop-mega-menu.is-open .desktop-mega-side,
+  html[data-damc-motion="off"] .desktop-mega-menu.is-open .damc-mega-utility,
+  html[data-damc-motion="reduce"] .desktop-mega-menu.is-open .desktop-mega-top,
+  html[data-damc-motion="reduce"] .desktop-mega-menu.is-open .desktop-mega-main,
+  html[data-damc-motion="reduce"] .desktop-mega-menu.is-open .desktop-mega-side,
+  html[data-damc-motion="reduce"] .desktop-mega-menu.is-open .damc-mega-utility{animation:none!important;transition:none!important;transform:none!important}
+}
+
+/* Alternativa legible donde no existe el desenfoque de fondo. */
+@media screen and (min-width:1025px){
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+    .desktop-mega-menu{background:linear-gradient(135deg,#102b49,#07172d)!important}
+    .desktop-mega-menu .desktop-mega-top,
+    .desktop-mega-menu .desktop-mega-main,
+    .desktop-mega-menu .desktop-mega-side{background:linear-gradient(130deg,#29466a,#193252)!important}
+    .desktop-mega-menu .desktop-mega-link{background:#365575!important}
+  }
+}

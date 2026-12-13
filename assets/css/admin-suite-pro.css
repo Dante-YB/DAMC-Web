@@ -1,0 +1,43 @@
+/* D.A.M.C Web 2.42.4 · Herramientas administrativas */
+.damc-suite{max-width:1380px;margin-top:20px;color:#1a2940}
+.damc-suite *{box-sizing:border-box}
+.damc-suite-hero{background:linear-gradient(120deg,#07172b,#15427b 72%,#302366);border:1px solid #1e4174;box-shadow:0 18px 42px rgba(7,25,48,.16);padding:30px;border-radius:20px;margin-bottom:19px;color:#d5e3f5}
+.damc-suite-hero>span{color:#a6caff;font-weight:900;letter-spacing:.12em;font-size:.72rem}
+.damc-suite-hero h1{font-size:2.1rem!important;color:white!important;letter-spacing:-.04em!important;margin:9px 0!important}
+.damc-suite-hero p{max-width:820px;line-height:1.65;margin:0;color:#ccdef1;font-size:.96rem}
+.damc-suite-panel{background:#fff;border:1px solid #dce5f1;border-radius:17px;box-shadow:0 9px 28px rgba(7,22,46,.04);padding:24px;min-width:0;margin-bottom:18px}
+.damc-suite-panel h2{font-size:1.25rem;color:#18395c;margin:0 0 12px}
+.damc-suite-panel p{color:#4f647d;line-height:1.65}
+.damc-suite-panel .description{font-size:.8rem;color:#6d7d91}
+.damc-suite-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.damc-suite-grid>.damc-suite-panel{height:fit-content}
+.damc-suite-toolbar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:0 0 16px}
+.damc-suite-toolbar form{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.damc-suite-panel table{border-radius:12px;overflow:hidden;border:1px solid #e2e9f4}
+.damc-suite-panel th{color:#536b88}
+.damc-suite-panel td{vertical-align:middle}
+.damc-suite-tag{padding:5px 9px;border-radius:100px;font-size:.72rem;background:#edf4ff;color:#225aaf;font-weight:800}
+.damc-suite-choice{display:flex;align-items:center;gap:10px;margin:18px 0;font-weight:750}
+.damc-suite-stats{margin:0}
+.damc-suite-stats>div{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid #e8edf3}
+.damc-suite-stats>div:last-child{border-bottom:0}
+.damc-suite-stats dt{color:#64748a;font-weight:750}
+.damc-suite-stats dd{font-weight:850;text-align:right;color:#18395c;margin:0}
+.damc-suite-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:18px}
+.damc-suite-metrics>div{padding:23px;border:1px solid #dce5f1;background:white;border-radius:16px;display:flex;flex-direction:column;gap:10px}
+.damc-suite-metrics span{font-size:.76rem;font-weight:800;color:#667c96}
+.damc-suite-metrics strong{font-size:1.7rem;letter-spacing:-.04em;line-height:1.15;color:#133a68;overflow-wrap:anywhere}
+.damc-suite-note{border-left:4px solid #3c72cc}
+.damc-suite .button-primary{background:#185bb2!important;color:#fff!important}
+@media(max-width:1050px){.damc-suite-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){.damc-suite-grid{grid-template-columns:1fr}.damc-suite-panel{overflow-x:auto}.damc-suite-hero{padding:24px}}
+@media(max-width:480px){.damc-suite-hero h1{font-size:1.65rem!important}.damc-suite-metrics{grid-template-columns:1fr}.damc-suite-panel{padding:18px}}
+/* v2.42.5 · Tablas y formularios de herramientas */
+.damc-245-filter,.damc-245-links,.damc-245-session-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+.damc-245-filter select{max-width:100%;min-height:36px}
+.damc-245-table-wrap{overflow-x:auto;margin:10px 0}
+.damc-245-table-wrap table{min-width:640px}
+.damc-245-table-wrap td{vertical-align:middle}
+.damc-245-table-wrap td form{margin:0}
+.damc-245-table-wrap td code{overflow-wrap:anywhere;white-space:normal}
+@media(max-width:780px){.damc-245-table-wrap table{min-width:560px}}

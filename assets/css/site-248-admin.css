@@ -1,0 +1,33 @@
+/* D.A.M.C 2.42.8 · Administración */
+.damc-248-admin{--d248-surface:#fff;--d248-ink:#16263b;--d248-blue:#2356bc;--d248-line:#dbe4f0;max-width:1320px;color:var(--d248-ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.damc-248-admin *{box-sizing:border-box}
+.damc-248-hero{margin:20px 0 20px;padding:30px 32px;border-radius:22px;background:linear-gradient(125deg,#07182e,#112f5a);color:#ecf4ff;border:1px solid #23446b}
+.damc-248-hero>span{display:block;font-size:11px;letter-spacing:.14em;font-weight:900;color:#8cb7ff}
+.damc-248-hero h1{margin:8px 0!important;font-size:32px!important;color:white!important;font-weight:820}
+.damc-248-hero p{margin:0;max-width:840px;font-size:14px;color:#c2d5ed;line-height:1.7}
+.damc-248-layout{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;margin:16px 0}
+.damc-248-panel{padding:24px;border:1px solid var(--d248-line);background:var(--d248-surface);border-radius:18px;margin:16px 0;box-shadow:0 8px 25px rgba(19,44,85,.04)}
+.damc-248-layout .damc-248-panel{margin:0}
+.damc-248-panel h2{font-weight:800;font-size:20px;margin:0 0 12px}
+.damc-248-panel h3{font-size:15px;margin:18px 0 10px}
+.damc-248-panel p{line-height:1.6}
+.damc-248-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.damc-248-metrics>div{padding:19px;border:1px solid var(--d248-line);background:#fff;border-radius:16px}
+.damc-248-metrics small{display:block;color:#63748b;text-transform:uppercase;letter-spacing:.06em;font-size:10px;font-weight:900}
+.damc-248-metrics strong{display:block;margin:8px 0;font-size:28px;line-height:1.1;color:#113766}
+.damc-248-metrics span{font-size:11px;color:#657c99}
+.damc-248-checks{margin:10px 0 18px!important;padding:0!important;list-style:none!important}
+.damc-248-checks li{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid var(--d248-line);margin:0}
+.damc-248-checks span{color:#647893;text-align:right}
+.damc-248-choice{display:flex;gap:9px;align-items:center;background:#f5f8fc;padding:12px;border-radius:12px}
+.damc-248-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:17px}
+.damc-248-heading h2{margin:0 0 6px}.damc-248-heading p{margin:0;color:#6b7b90}
+.damc-248-form{display:grid;gap:14px}.damc-248-form label{display:grid;gap:7px;font-weight:700}.damc-248-form input,.damc-248-form select{min-height:43px;max-width:none;width:100%;border-radius:9px}.damc-248-form small{font-size:12px;color:#647893;font-weight:400}
+.damc-248-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.damc-248-signal{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;letter-spacing:.1em;color:#3d67a0}
+.damc-248-dot{display:inline-block;width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#72a1e2;box-shadow:0 0 0 4px #72a1e22b}.damc-248-dot.is-live{background:#e84d67;box-shadow:0 0 0 4px #e84d672b}
+.damc-248-version{font-size:38px;font-weight:900;letter-spacing:-.04em;color:#2153af}
+.damc-248-hash{font-size:11px;overflow-wrap:anywhere;word-break:break-all}
+.damc-248-pre{max-width:100%;overflow:auto;background:#0c1e36;color:#e1eafb;padding:17px;border-radius:12px;white-space:pre-wrap}
+@media(max-width:1050px){.damc-248-metrics{grid-template-columns:repeat(2,1fr)}.damc-248-layout{grid-template-columns:1fr}}
+@media(max-width:600px){.damc-248-hero{padding:20px}.damc-248-panel{padding:15px}.damc-248-metrics{grid-template-columns:1fr 1fr}.damc-248-form-grid{grid-template-columns:1fr}.damc-248-checks li{flex-direction:column}.damc-248-checks span{text-align:left}}

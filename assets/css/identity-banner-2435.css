@@ -1,0 +1,63 @@
+/* D.A.M.C Web v2.43.5 – Trust Bar Ultra Glass | public site only. */
+.damc-trust{--dt-ink:#f2f8ff;--dt-muted:#a9c4dc;position:relative;z-index:27;isolation:isolate;color:var(--dt-ink);background:linear-gradient(125deg,rgba(5,16,31,.97),rgba(13,38,66,.96) 60%,rgba(8,25,45,.97));border-bottom:1px solid rgba(110,189,255,.20);border-top:1px solid rgba(111,180,233,.19);box-shadow:0 9px 28px rgba(0,7,25,.13),inset 0 1px rgba(255,255,255,.08)}
+.damc-trust::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,#dc516e 0%,#db7a8a 18%,#e7eefd 43%,#49b5ff 69%,#2681e2 100%);opacity:.9;pointer-events:none}
+.damc-trust::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 18% 0,rgba(82,162,235,.13),transparent 48%),radial-gradient(ellipse at 90% 0,rgba(106,83,230,.08),transparent 44%);pointer-events:none}
+.damc-trust>.damc-trust-toggle{list-style:none!important;cursor:pointer;display:block;outline-offset:-3px;transition:background .22s ease}
+.damc-trust>.damc-trust-toggle::-webkit-details-marker{display:none}.damc-trust>.damc-trust-toggle::marker{content:""}
+.damc-trust>.damc-trust-toggle:hover{background:rgba(126,193,252,.055)}
+.damc-trust>.damc-trust-toggle:focus-visible{outline:2px solid #85d5ff;outline-offset:-3px}
+.damc-trust .damc-trust-top{display:flex;align-items:center;min-height:50px;gap:11px;padding-top:6px;padding-bottom:6px}
+.damc-trust .damc-trust-logo{flex:0 0 31px;position:relative;display:grid;place-items:center;width:31px;height:31px;border-radius:10px;background:linear-gradient(144deg,rgba(59,152,237,.48),rgba(16,60,110,.86));border:1px solid rgba(131,200,255,.45);box-shadow:inset 0 1px rgba(255,255,255,.25),0 5px 18px rgba(0,10,40,.18);color:#fff;font-size:18px;font-weight:900;line-height:1}
+.damc-trust-logo i{position:absolute;inset:-3px;border-radius:12px;border:1px solid rgba(96,199,255,.1);pointer-events:none}
+.damc-trust-logo:before{content:"";position:absolute;left:2px;top:2px;width:18px;height:11px;background:linear-gradient(132deg,rgba(255,255,255,.23),transparent);border-radius:9px 0 80% 0;pointer-events:none}
+.damc-trust .damc-trust-heading{display:flex;flex:1 1 auto;flex-direction:column;gap:1px;min-width:0}
+.damc-trust .damc-trust-heading strong{color:#f5faff;font-size:13px;font-weight:850;letter-spacing:.005em;line-height:1.2}
+.damc-trust .damc-trust-heading small{color:#a8c0d9;font-size:10.5px;font-weight:550;line-height:1.25}
+.damc-trust .damc-trust-host{display:inline-flex;align-items:center;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;gap:7px;padding:5px 10px;border-radius:99px;background:rgba(126,180,227,.09);border:1px solid rgba(157,203,243,.19);color:#d5eaff;font:600 11px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace}
+.damc-trust-host-led{width:6px;height:6px;flex:none;border-radius:50%;background:#65c8fa;box-shadow:0 0 8px #65c8fa88}
+.damc-trust .damc-trust-controls{display:inline-flex;align-items:center;gap:10px;color:#dcefff;border:1px solid rgba(171,213,247,.27);padding:7px 11px;border-radius:10px;background:linear-gradient(155deg,rgba(255,255,255,.095),rgba(255,255,255,.025));box-shadow:inset 0 1px rgba(255,255,255,.1);transition:background .2s ease,border .2s ease}
+.damc-trust-toggle:hover .damc-trust-controls{background:rgba(89,169,241,.15);border-color:rgba(151,210,255,.48)}
+.damc-trust-action-name{font-size:11px;font-weight:760;white-space:nowrap}
+.damc-trust-chevron{height:15px;width:15px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:2;flex:none;transition:transform .25s ease}
+.damc-trust[open] .damc-trust-chevron{transform:rotate(180deg)}
+.damc-trust .damc-trust-content{position:relative;overflow:hidden;border-top:1px solid rgba(156,204,247,.17);background:linear-gradient(160deg,rgba(7,23,40,.85),rgba(10,28,50,.96));animation:dtRevealed .36s cubic-bezier(.2,.7,.25,1) both}
+.damc-trust .damc-trust-content:before{content:"";position:absolute;inset:-160px -30% auto -30%;height:240px;pointer-events:none;background:linear-gradient(110deg,transparent 15%,rgba(83,172,241,.09) 49%,transparent 79%);transform:skewY(-8deg)}
+@keyframes dtRevealed{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
+.damc-trust .damc-trust-content-in{position:relative;padding-top:20px;padding-bottom:20px}
+.damc-trust .damc-trust-intro{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.damc-trust-eyebrow{display:inline-flex;align-items:center;gap:7px;color:#91c9f6;font-size:9px;font-weight:850;letter-spacing:.16em}
+.damc-trust-eyebrow>span{height:5px;width:5px;border-radius:99px;background:#55b8fa;box-shadow:0 0 10px rgba(85,184,250,.75)}
+.damc-trust .damc-trust-intro h2{color:#f7fbff;font-size:clamp(18px,2.2vw,25px);line-height:1.2;font-weight:850;letter-spacing:-.035em;margin:5px 0 4px}
+.damc-trust .damc-trust-intro p{color:#aec6df;font-size:12px;line-height:1.55;margin:0}
+.damc-trust-ornament{font-size:50px;font-weight:900;line-height:1;opacity:.12;letter-spacing:-.09em;color:#b5dcff;user-select:none}
+.damc-trust-ornament span{color:#f6798c}
+.damc-trust .damc-trust-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.damc-trust .damc-trust-card{display:flex;align-items:flex-start;gap:13px;min-width:0;padding:18px;border-radius:16px;border:1px solid rgba(159,210,250,.22);background:linear-gradient(150deg,rgba(255,255,255,.065),rgba(255,255,255,.02));box-shadow:0 12px 22px rgba(0,7,21,.1),inset 0 1px rgba(255,255,255,.09);transition:border .25s ease,background .25s ease,transform .25s ease}
+@media(hover:hover){.damc-trust-card:hover{transform:translateY(-2px);border-color:rgba(133,204,249,.42)!important;background:rgba(60,124,182,.13)!important}}
+.damc-trust .damc-trust-card-icon{display:grid;flex:0 0 38px;place-items:center;height:38px;width:38px;border-radius:12px;background:rgba(54,143,226,.13);border:1px solid rgba(107,186,247,.3);color:#8ed3ff}
+.damc-trust-card-https>.damc-trust-card-icon{background:rgba(47,190,152,.12);color:#9be6ce;border-color:rgba(68,201,171,.27)}
+.damc-trust-card-icon svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.damc-trust .damc-trust-card-body{min-width:0;flex:1;overflow-wrap:anywhere}
+.damc-trust .damc-trust-kicker{font-size:9px;font-weight:850;letter-spacing:.13em;color:#8abce9}
+.damc-trust .damc-trust-card h3{margin:4px 0 6px;color:#f6fbff;font-weight:850;font-size:14px;line-height:1.28}
+.damc-trust .damc-trust-card p{color:#b1c8de;font-size:12px;line-height:1.5;margin:0 0 10px}
+.damc-trust .damc-trust-card small{display:block;color:#90b1cc;font-size:10.5px;line-height:1.45;margin-top:7px}
+.damc-trust-url-row{display:flex;align-items:stretch;gap:7px;max-width:100%}
+.damc-trust-url-row>code{display:flex;align-items:center;flex:1 1 auto;overflow:hidden;overflow-wrap:anywhere;min-width:0;padding:8px 9px;background:rgba(30,112,186,.14);border:1px solid rgba(105,178,232,.27);color:#dff3ff;border-radius:9px;font:700 11px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace}
+.damc-trust .damc-trust-copy{display:inline-flex;align-items:center;gap:6px;justify-content:center;flex:0 0 auto;padding:7px 10px;cursor:pointer;border-radius:9px;border:1px solid rgba(133,195,248,.35);color:#dbeeff;background:rgba(67,150,230,.16);font-size:10px;font-weight:800;line-height:1.4;font-family:inherit;transition:background .2s ease}
+.damc-trust .damc-trust-copy:hover{background:rgba(76,166,245,.3)}
+.damc-trust .damc-trust-copy:focus-visible{outline:2px solid #a5e4ff;outline-offset:3px}
+.damc-trust-copy svg{width:14px;height:14px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.damc-trust-security{display:inline-flex;align-items:center;gap:7px;max-width:100%;border-radius:99px;padding:6px 9px;font-size:10px;font-weight:800;line-height:1.4;white-space:normal}
+.damc-trust-security>span{width:7px;height:7px;border-radius:99px;flex:none}
+.damc-trust-security.is-https{border:1px solid rgba(99,226,186,.26);color:#a5eed5;background:rgba(33,179,133,.10)}
+.damc-trust-security.is-https>span{background:#68e3b5}
+.damc-trust-security.is-http{border:1px solid rgba(244,196,105,.3);color:#fce3ad;background:rgba(176,118,17,.13)}
+.damc-trust-security.is-http>span{background:#ffd078}
+.damc-trust .damc-trust-footnote{display:flex;align-items:center;gap:7px;min-width:0;margin-top:12px;color:#8daec9;font-size:10.5px;line-height:1.45}
+.damc-trust-footnote svg{flex:none;height:16px;width:16px;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.damc-trust-version{white-space:nowrap;margin-left:auto;letter-spacing:.065em;color:#6796ba;font-weight:750;font-size:9px}
+@media(max-width:800px){.damc-trust .damc-trust-host{max-width:140px}.damc-trust .damc-trust-grid{gap:10px}.damc-trust .damc-trust-card{padding:15px;gap:10px}}
+@media(max-width:680px){.damc-trust .damc-trust-top{gap:9px;min-height:50px}.damc-trust .damc-trust-host{display:none}.damc-trust .damc-trust-grid{grid-template-columns:minmax(0,1fr)}.damc-trust .damc-trust-content-in{padding-top:17px;padding-bottom:18px}}
+@media(max-width:420px){.damc-trust .damc-trust-top{gap:8px}.damc-trust .damc-trust-heading strong{font-size:12px}.damc-trust .damc-trust-heading small{display:none}.damc-trust .damc-trust-logo{width:29px;height:29px;flex-basis:29px}.damc-trust .damc-trust-controls{padding:6px 8px}.damc-trust-action-name{font-size:0}.damc-trust .damc-trust-chevron{width:18px;height:18px}.damc-trust .damc-trust-card{padding:13px}.damc-trust-ornament{display:none}.damc-trust .damc-trust-footnote{align-items:flex-start}.damc-trust-version{display:none}}
+@media(prefers-reduced-motion:reduce){.damc-trust,.damc-trust *, .damc-trust *::before,.damc-trust *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

@@ -1,0 +1,263 @@
+/* D.A.M.C Web 2.42.11 — Liquid Glass EXCLUSIVO de la navegación pública.
+   No altera el encabezado general, portada, páginas ni área de administración.
+   Sin dependencias ni librerías externas; degradación legible sin backdrop-filter. */
+:root{
+  --damc-glass-ink:#f4f9ff;
+  --damc-glass-stroke:rgba(201,225,255,.28);
+  --damc-glass-aura:rgba(111,176,255,.25);
+}
+
+/* Botón Menú / Secciones: cristal biselado, reflejos y estado abierto. */
+.site-header .damc-menu-toggle-pro{
+  position:relative!important;
+  isolation:isolate;
+  overflow:hidden;
+  border:1px solid rgba(132,170,221,.48)!important;
+  border-radius:18px!important;
+  color:var(--text)!important;
+  background:linear-gradient(135deg,rgba(255,255,255,.40),rgba(160,199,255,.13) 45%,rgba(255,255,255,.16))!important;
+  -webkit-backdrop-filter:blur(18px) saturate(170%);
+  backdrop-filter:blur(18px) saturate(170%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.80),inset 0 -1px 0 rgba(101,153,221,.17),0 8px 24px rgba(10,34,74,.12)!important;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease!important;
+}
+html[data-theme="dark"] .site-header .damc-menu-toggle-pro{
+  background:linear-gradient(128deg,rgba(131,179,250,.23),rgba(17,39,72,.74) 54%,rgba(106,142,201,.20))!important;
+  border-color:rgba(173,205,255,.40)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.24),inset 0 -1px 0 rgba(255,255,255,.04),0 8px 28px rgba(0,0,0,.23)!important;
+}
+.site-header .damc-menu-toggle-pro::before{
+  content:"";
+  position:absolute;
+  inset:-65% -90%;
+  opacity:.52;
+  pointer-events:none;
+  background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.60) 46%,rgba(139,198,255,.17) 54%,transparent 66%);
+  transform:translateX(-38%) rotate(7deg);
+  transition:transform .65s cubic-bezier(.2,.7,.2,1),opacity .4s ease;
+}
+.site-header .damc-menu-toggle-pro::after{
+  content:"";
+  position:absolute;
+  inset:2px;
+  z-index:0;
+  border:1px solid rgba(255,255,255,.27);
+  border-radius:15px;
+  pointer-events:none;
+}
+.site-header .damc-menu-toggle-pro .damc-menu-toggle-copy,
+.site-header .damc-menu-toggle-pro .menu-toggle-bars{z-index:1}
+.site-header .damc-menu-toggle-pro:hover,
+.site-header .damc-menu-toggle-pro.is-active{
+  border-color:rgba(101,168,255,.72)!important;
+  transform:translateY(-1px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.65),0 12px 28px rgba(46,114,205,.22),0 0 0 3px rgba(116,176,255,.07)!important;
+}
+.site-header .damc-menu-toggle-pro:hover::before,
+.site-header .damc-menu-toggle-pro.is-active::before{transform:translateX(36%) rotate(7deg);opacity:.78}
+.site-header .damc-menu-toggle-pro:focus-visible{
+  outline:3px solid #78b5ff!important;outline-offset:3px!important;
+}
+
+/* PC: el mega menú deja ver sutilmente el sitio a través del cristal. */
+@media(min-width:1025px){
+  .desktop-mega-menu{
+    background:linear-gradient(142deg,rgba(5,16,34,.89),rgba(9,29,54,.77) 48%,rgba(4,16,31,.89))!important;
+    -webkit-backdrop-filter:blur(26px) saturate(145%);
+    backdrop-filter:blur(26px) saturate(145%);
+  }
+  .desktop-mega-menu::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:0;
+    pointer-events:none;
+    background:radial-gradient(ellipse at 85% 10%,rgba(102,171,255,.20),transparent 37%),radial-gradient(ellipse at 8% 83%,rgba(132,94,234,.14),transparent 44%);
+  }
+  .desktop-mega-menu .desktop-mega-shell{position:relative;z-index:1}
+  .desktop-mega-menu .desktop-mega-top{
+    padding:15px 20px 15px 17px!important;
+    border:1px solid var(--damc-glass-stroke)!important;
+    border-radius:24px;
+    background:linear-gradient(128deg,rgba(173,209,255,.17),rgba(255,255,255,.055) 48%,rgba(124,165,226,.10));
+    -webkit-backdrop-filter:blur(20px) saturate(160%);
+    backdrop-filter:blur(20px) saturate(160%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.23),0 12px 38px rgba(0,5,20,.18);
+  }
+  .desktop-mega-menu .desktop-mega-close{
+    border:1px solid rgba(202,227,255,.42)!important;
+    background:linear-gradient(130deg,rgba(208,233,255,.22),rgba(116,165,237,.12))!important;
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    color:var(--damc-glass-ink)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.25);
+    transition:background .2s ease,transform .2s ease;
+  }
+  .desktop-mega-menu .desktop-mega-close:hover{background:rgba(118,179,255,.26)!important;transform:translateY(-1px)}
+  .desktop-mega-menu .desktop-mega-brand-mark{
+    background:linear-gradient(140deg,rgba(125,187,255,.30),rgba(12,45,91,.54))!important;
+    -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  }
+  .desktop-mega-menu .damc-nav-search{
+    max-width:740px;
+    background:rgba(184,214,255,.13)!important;
+    border:1px solid rgba(182,215,255,.32)!important;
+    border-radius:17px!important;
+    -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 12px 28px rgba(0,0,0,.12);
+  }
+  .desktop-mega-menu .damc-nav-search input{color:#fff!important}
+  .desktop-mega-menu .damc-nav-search input::placeholder{color:#bdcfe8!important}
+  .desktop-mega-menu .damc-nav-search button{background:rgba(142,197,255,.21)!important;color:#fff!important}
+  .desktop-mega-menu .desktop-mega-content{
+    gap:clamp(16px,2vw,26px)!important;
+    margin-top:clamp(30px,5vh,56px)!important;
+    align-items:stretch;
+  }
+  .desktop-mega-menu .desktop-mega-main,
+  .desktop-mega-menu .desktop-mega-side{
+    border:1px solid rgba(180,211,255,.24)!important;
+    background:linear-gradient(136deg,rgba(173,211,255,.13),rgba(74,121,193,.065) 55%,rgba(255,255,255,.065))!important;
+    -webkit-backdrop-filter:blur(19px) saturate(160%);backdrop-filter:blur(19px) saturate(160%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.20),inset 0 -1px 0 rgba(255,255,255,.035),0 18px 48px rgba(0,6,19,.19);
+    border-radius:26px;
+  }
+  .desktop-mega-menu .desktop-mega-main{
+    padding:clamp(16px,2.3vw,30px)!important;
+    gap:clamp(12px,1.7vw,27px)!important;
+  }
+  .desktop-mega-menu .desktop-mega-side{padding:clamp(12px,1.5vw,21px)!important}
+  .desktop-mega-menu .desktop-mega-link{
+    border:1px solid rgba(204,228,255,.10)!important;
+    background:rgba(188,216,255,.075)!important;
+    border-radius:16px!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.095);
+  }
+  .desktop-mega-menu .desktop-mega-link:hover,
+  .desktop-mega-menu .desktop-mega-link:focus-visible{
+    color:#fff!important;
+    background:linear-gradient(108deg,rgba(131,186,255,.28),rgba(150,195,255,.095))!important;
+    border-color:rgba(171,215,255,.47)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.21),0 8px 24px rgba(12,63,130,.18);
+  }
+  .desktop-mega-menu .desktop-mega-side>a{
+    border:1px solid transparent;
+    background:rgba(212,232,255,.035);
+    border-radius:14px!important;
+  }
+  .desktop-mega-menu .desktop-mega-side>a:hover,
+  .desktop-mega-menu .desktop-mega-side>a:focus-visible{
+    border-color:rgba(161,205,255,.30);
+    background:rgba(152,200,255,.15)!important;
+  }
+  .desktop-mega-menu .desktop-mega-side .desktop-mega-language{
+    background:rgba(138,192,255,.18)!important;
+    color:#e5f3ff!important;
+  }
+  .desktop-mega-menu .damc-247-smart-menu{
+    border:1px solid rgba(178,213,255,.24);
+    border-radius:20px;
+    background:rgba(171,203,255,.09);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  }
+  .desktop-mega-menu .damc-247-smart-links a,
+  .desktop-mega-menu .damc-mega-utility>a{
+    border:1px solid rgba(196,225,255,.22);
+    border-radius:15px;
+    background:linear-gradient(140deg,rgba(176,211,255,.17),rgba(180,208,255,.065));
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.13);
+  }
+  .desktop-mega-menu .damc-247-smart-links a:hover,
+  .desktop-mega-menu .damc-mega-utility>a:hover{
+    background:rgba(130,186,255,.27);
+    border-color:rgba(171,214,255,.52);
+  }
+  .desktop-mega-menu .damc-mega-utility{border-color:rgba(183,217,255,.18)}
+  .desktop-mega-menu .desktop-mega-watermark{opacity:.45}
+}
+
+/* Tablet y móvil: cajón acristalado, con texto claro y blanco consistente. */
+@media(max-width:1024px){
+  .site-header .primary-nav{
+    color:#f7fbff!important;
+    border:1px solid rgba(194,221,255,.37)!important;
+    border-radius:24px!important;
+    background:linear-gradient(145deg,rgba(16,38,69,.91),rgba(20,48,84,.85) 52%,rgba(7,23,44,.93))!important;
+    -webkit-backdrop-filter:blur(25px) saturate(165%);
+    backdrop-filter:blur(25px) saturate(165%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.30),0 26px 65px rgba(0,10,31,.48),0 0 0 1px rgba(125,170,248,.09)!important;
+  }
+  .site-header .mobile-nav-head{
+    background:rgba(23,51,85,.72)!important;
+    border-bottom:1px solid rgba(187,222,255,.19)!important;
+    border-radius:13px 13px 7px 7px;
+    padding:8px 10px 12px!important;
+  }
+  .site-header .mobile-nav-head strong{color:#fff!important}
+  .site-header .mobile-nav-head span{color:#d0e0f4!important}
+  .site-header .mobile-lang-switch,
+  .site-header .mobile-nav-close{
+    color:#fff!important;
+    border:1px solid rgba(192,222,255,.35)!important;
+    background:rgba(147,190,244,.16)!important;
+  }
+  .site-header .primary-menu a,
+  .site-header .mobile-nav-action,
+  .site-header .damc-247-smart-menu.is-mobile a{
+    color:#f6faff!important;
+    background:linear-gradient(135deg,rgba(185,219,255,.19),rgba(103,155,224,.10))!important;
+    border:1px solid rgba(196,224,255,.23)!important;
+    border-radius:14px!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.15)!important;
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    transition:background .2s ease,border-color .2s ease,transform .2s ease;
+  }
+  .site-header .primary-menu a:hover,
+  .site-header .mobile-nav-action:hover,
+  .site-header .damc-247-smart-menu.is-mobile a:hover{
+    background:rgba(138,194,255,.33)!important;
+    border-color:rgba(195,225,255,.56)!important;
+  }
+  .site-header .primary-menu .current-menu-item>a{
+    color:#fff!important;
+    background:linear-gradient(130deg,rgba(59,133,228,.80),rgba(72,111,202,.68))!important;
+    border-color:rgba(193,226,255,.52)!important;
+  }
+  .site-header .damc-nav-search{
+    border:1px solid rgba(190,219,255,.30)!important;
+    background:rgba(170,207,255,.12)!important;
+    border-radius:14px!important;
+  }
+  .site-header .damc-nav-search input{color:#fff!important}
+  .site-header .damc-nav-search input::placeholder{color:#c5d7ef!important;opacity:1}
+  .site-header .damc-nav-search button{color:#fff!important;background:rgba(138,195,255,.23)!important}
+  .site-header .damc-247-smart-menu.is-mobile{
+    border:1px solid rgba(177,211,255,.22);
+    background:rgba(149,188,246,.09);
+  }
+  .site-header .damc-247-smart-menu.is-mobile .damc-247-smart-title{color:#d4e7ff!important}
+  .nav-overlay.is-visible{
+    background:rgba(2,11,27,.55)!important;
+    -webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);
+  }
+}
+
+/* Reflejos accesibles: sin movimiento molesto ni efectos si el navegador no puede desenfocar. */
+@media(hover:none){
+  .site-header .damc-menu-toggle-pro:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-header .damc-menu-toggle-pro,
+  .site-header .damc-menu-toggle-pro::before,
+  .site-header .primary-menu a,
+  .desktop-mega-menu .desktop-mega-link{animation:none!important;transition:none!important;transform:none!important}
+}
+html[data-damc-motion="reduce"] .site-header .damc-menu-toggle-pro,
+html[data-damc-motion="off"] .site-header .damc-menu-toggle-pro{
+  animation:none!important;transition:none!important;transform:none!important;
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .desktop-mega-menu{background:rgba(7,19,36,.97)!important}
+  .site-header .damc-menu-toggle-pro{background:var(--surface-2)!important}
+  @media(max-width:1024px){.site-header .primary-nav{background:#10233d!important}}
+}

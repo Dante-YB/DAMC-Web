@@ -1,0 +1,36 @@
+/* D.A.M.C TV 2.42.26: Side MP4 replaces only the 3 explanatory cards. */
+.damctv-page .damctv-featured-rail{display:block;min-width:0}
+.damctv-page .damctv-featured-card{
+  position:relative;overflow:hidden;border:1px solid rgba(121,180,250,.29);border-radius:24px;
+  background:linear-gradient(151deg,rgba(20,56,91,.90),rgba(3,16,30,.96) 65%);
+  box-shadow:0 22px 70px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.06);
+}
+.damctv-page .damctv-featured-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 18px;border-bottom:1px solid rgba(129,172,225,.16)}
+.damctv-page .damctv-featured-kicker{display:inline-flex;align-items:center;gap:9px;color:#bad8fc;font-size:10px;font-weight:850;letter-spacing:.14em}
+.damctv-page .damctv-featured-kicker i{width:7px;height:7px;background:#75b8ff;border-radius:50%;box-shadow:0 0 0 5px rgba(117,184,255,.10)}
+.damctv-page .damctv-featured-format{font-size:9px;letter-spacing:.13em;font-weight:950;color:#92bdec;border:1px solid rgba(123,184,250,.21);border-radius:999px;padding:6px 10px;background:rgba(104,160,239,.10)}
+.damctv-page .damctv-featured-media{position:relative;width:100%;aspect-ratio:16/9;background:radial-gradient(circle at center,rgba(33,83,147,.22),transparent 62%),#01070f;overflow:hidden}
+.damctv-page .damctv-featured-video{display:block;width:100%;height:100%;object-fit:contain;outline-offset:-2px;background:#000}
+.damctv-page .damctv-featured-empty{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;text-align:center;padding:22px}
+.damctv-page .damctv-featured-play{display:grid;place-items:center;width:54px;height:54px;flex:none;border-radius:18px;border:1px solid rgba(143,199,255,.35);background:linear-gradient(135deg,rgba(40,106,189,.42),rgba(17,51,97,.50));color:#dbeeff;font-size:21px;box-shadow:0 0 40px rgba(48,127,246,.10)}
+.damctv-page .damctv-featured-empty strong{font-size:14px;color:#ecf6ff}
+.damctv-page .damctv-featured-empty p{margin:0;color:#a4bad5;max-width:230px;font-size:11px;line-height:1.55}
+.damctv-page .damctv-featured-content{padding:20px 20px 22px}
+.damctv-page .damctv-featured-content h2{margin:0!important;font-family:inherit;font-size:clamp(19px,2vw,24px);font-weight:850;line-height:1.24;letter-spacing:-.025em;color:#f4f9ff;overflow-wrap:anywhere}
+.damctv-page .damctv-featured-content p{margin:10px 0 0;color:#9eb4ce;font-size:12px;line-height:1.6}
+.damctv-page .damctv-featured-admin{display:inline-flex;align-items:center;gap:7px;margin-top:18px;padding:9px 13px;border-radius:11px;border:1px solid rgba(128,190,255,.22);color:#b3d8ff!important;background:rgba(65,125,215,.12);font-weight:750;font-size:11px;text-decoration:none!important;transition:background .2s,border-color .2s}
+.damctv-page .damctv-featured-admin:hover{border-color:rgba(128,190,255,.48);background:rgba(65,125,215,.22)}
+@media(max-width:1000px){
+  .damctv-page .damctv-featured-rail{width:100%}
+  .damctv-page .damctv-featured-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:stretch}
+  .damctv-page .damctv-featured-header{grid-column:1/-1}
+  .damctv-page .damctv-featured-media{height:100%;min-height:220px;aspect-ratio:auto}
+  .damctv-page .damctv-featured-content{display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+}
+@media(max-width:600px){
+  .damctv-page .damctv-featured-card{display:block;border-radius:20px}
+  .damctv-page .damctv-featured-media{min-height:0;aspect-ratio:16/9}
+  .damctv-page .damctv-featured-header{padding:14px 15px}
+  .damctv-page .damctv-featured-content{padding:19px}
+}
+@media(prefers-reduced-motion:reduce){.damctv-page .damctv-featured-admin{transition:none}}

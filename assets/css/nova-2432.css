@@ -1,0 +1,128 @@
+/* D.A.M.C Web 2.43.2 · Nova: public-only visual layer. No login/admin overrides. */
+body.damc-nova-theme{--nova-navy:#0a1d37;--nova-blue:#1756a2;--nova-bright:#3990f0;--nova-red:#e95565;--nova-ink:#152540;--nova-muted:#5a6c83;--nova-paper:#f4f7fb;--nova-line:#dae3ee;--radius:18px;--max:1240px;background:var(--nova-paper)}
+body.damc-nova-theme .official-site-banner{display:none!important}
+body.damc-nova-theme .site-topbar{background:#09213f;border-bottom:1px solid #28405f}
+body.damc-nova-theme .topbar-inner{padding:5px 0;min-height:35px}
+body.damc-nova-theme .site-header{background:rgba(255,255,255,.94);border-bottom:1px solid rgba(12,42,78,.12);box-shadow:0 8px 32px rgba(12,38,73,.07);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+body.damc-nova-theme .site-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,#ef5969 0 17%,#fcfcfc 17% 65%,#1f67b0 65% 100%);opacity:.82;pointer-events:none}
+body.damc-nova-theme .brand-mark{border-radius:13px;background:linear-gradient(145deg,#174677,#071f3e);box-shadow:0 8px 22px #0c2d5742}
+body.damc-nova-theme .header-inner{min-height:70px}
+body.damc-nova-theme .brand-text{letter-spacing:.045em;font-weight:900}
+body.damc-nova-theme .damc-menu-toggle-pro{border-radius:14px}
+body.damc-nova-theme .desktop-mega-menu{backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px)}
+body.damc-nova-theme .site-footer-pro{border-top:3px solid #1d5a9e}
+body.damc-nova-theme .damc-footer-topline{background:#0b2340;color:#fff}
+body.damc-nova-theme .damc-footer-topline a{color:#cddff2}
+body.damc-nova-theme .section{scroll-margin-top:98px}
+body.damc-nova-theme .home-explore-card,body.damc-nova-theme .home .feature-card{border-radius:20px;box-shadow:0 8px 32px rgba(10,35,68,.045);transition:transform .23s ease,box-shadow .23s ease}
+body.damc-nova-theme .home-explore-card:hover,body.damc-nova-theme .home .feature-card:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(10,35,68,.09)}
+body.damc-nova-theme .nova-hero,body.damc-nova-theme .nova-news-section,body.damc-nova-theme .nova-navigation{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.damc-nova{isolation:isolate}
+.damc-nova a{text-decoration:none}
+.damc-nova .nova-hero{position:relative;overflow:hidden;background:linear-gradient(127deg,#06162d 0%,#0b264a 51%,#154471 100%);color:#fff}
+.damc-nova .nova-hero::before{content:"";position:absolute;inset:0;opacity:.25;background-image:linear-gradient(#9ac4ff17 1px,transparent 1px),linear-gradient(90deg,#9ac4ff17 1px,transparent 1px);background-size:78px 78px;mask-image:linear-gradient(115deg,transparent,#000 55%,transparent)}
+.damc-nova .nova-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#ee5664 0 24%,#f0f5fc 24% 64%,#3d93e9 64%);z-index:1}
+.damc-nova .nova-hero-glow{position:absolute;border-radius:50%;pointer-events:none;filter:blur(2px)}
+.damc-nova .nova-hero-glow-one{width:700px;height:700px;right:-230px;top:-340px;background:radial-gradient(circle,#3189ee41,transparent 68%);animation:nova-breathe 12s ease-in-out infinite alternate}
+.damc-nova .nova-hero-glow-two{width:440px;height:440px;left:-300px;bottom:-270px;background:radial-gradient(circle,#a92d4545,transparent 70%)}
+.damc-nova .nova-hero-container{position:relative;z-index:2}
+.damc-nova .nova-overline{display:flex;gap:16px;align-items:center;border-bottom:1px solid #bdd8f02d;padding:19px 0;font-size:10px;font-weight:850;letter-spacing:.18em;color:#abc5e3}
+.damc-nova .nova-overline-rule{height:8px;width:8px;background:#ef6576;border-radius:2px}
+.damc-nova .nova-overline-date{margin-left:auto;color:#e0ecf9}
+.damc-nova .nova-hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(360px,.9fr);gap:clamp(32px,5vw,76px);align-items:center;padding:65px 0 69px}
+.damc-nova .nova-hero-copy{min-width:0;animation:nova-arrive .75s both}
+.damc-nova .nova-eyebrow{display:flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.18em;font-weight:900;color:#c2d8ed}
+.damc-nova .nova-status-glint{display:inline-block;width:8px;height:8px;border-radius:50%;background:#f66c7a;box-shadow:0 0 0 6px #f66c7a24}
+.damc-nova .nova-hero h1{margin:26px 0 24px;max-width:760px;color:#fff;font-size:clamp(48px,6.1vw,92px);line-height:1.02;letter-spacing:-.063em;font-weight:900;text-wrap:balance;overflow-wrap:anywhere}
+.damc-nova .nova-title-dot{color:#ee6573}
+.damc-nova .nova-hero-description{max-width:535px;margin:0;color:#cedef0;font-size:clamp(16px,1.6vw,20px);line-height:1.7;font-weight:460}
+.damc-nova .nova-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:35px}
+.damc-nova .nova-button{display:inline-flex;justify-content:space-between;align-items:center;gap:24px;padding:15px 20px;border-radius:12px;font-weight:760;font-size:14px;min-height:52px;transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.damc-nova .nova-button:hover{transform:translateY(-2px);text-decoration:none}
+.damc-nova .nova-button-primary{background:#f0f6fd;color:#0c2648;box-shadow:0 12px 35px #0002}
+.damc-nova .nova-button-primary:hover{background:#fff;color:#0c2648}
+.damc-nova .nova-button-ghost{color:#f3f8ff;border:1px solid #a9cff073;background:#ffffff0e}
+.damc-nova .nova-button-ghost:hover{color:#fff;background:#ffffff1a}
+.damc-nova .nova-hero-footer{display:flex;flex-wrap:wrap;gap:clamp(12px,3vw,36px);margin-top:60px;color:#8fabca;font-size:10px;letter-spacing:.14em;font-weight:760}
+.damc-nova .nova-hero-footer b{color:#f0b7c4;font-weight:900;margin-right:5px}
+.damc-nova .nova-visual-grid{min-width:0;display:grid;gap:12px;animation:nova-arrive .9s .12s both}
+.damc-nova .nova-tv-card{min-height:385px;position:relative;display:flex;flex-direction:column;justify-content:space-between;border-radius:23px;overflow:hidden;color:#fff!important;border:1px solid #b1d4fc4c;background:radial-gradient(circle at 48% 35%,#22558e,#082242 65%,#041329);box-shadow:0 28px 70px #0007, inset 0 1px #ffffff36;transition:transform .28s ease,border-color .28s ease}
+.damc-nova .nova-tv-card:hover{transform:translateY(-4px);border-color:#9ecfff}
+.damc-nova .nova-tv-card::after{content:"";position:absolute;inset:0;background:linear-gradient(140deg,#ffffff21,transparent 28%,transparent 70%,#8dc9ff16);pointer-events:none}
+.damc-nova .nova-custom-cover{position:absolute;inset:0;background-position:center;background-size:cover;opacity:.28;mix-blend-mode:screen}
+.damc-nova .nova-tv-top,.damc-nova .nova-tv-bottom{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:21px 24px}
+.damc-nova .nova-tv-top{font-size:10px;letter-spacing:.17em;font-weight:800;color:#d4e8fb}
+.damc-nova .nova-tv-top-corner{font-size:20px}
+.damc-nova .nova-tv-art{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.damc-nova .nova-tv-orbit{position:absolute;border:1px solid #adcafa2c;border-radius:50%;width:50%;aspect-ratio:1}
+.damc-nova .nova-tv-orbit-two{width:75%;border-style:dashed;animation:nova-spin 45s linear infinite}
+.damc-nova .nova-tv-monogram{font-size:clamp(120px,13vw,215px);font-weight:950;line-height:1;color:#f9fcffed;text-shadow:0 20px 35px #041a3499;letter-spacing:-.1em;transform:translateX(-.055em)}
+.damc-nova .nova-tv-play{position:absolute;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#ee5b6b;color:#fff;box-shadow:0 8px 32px #eb52688c;right:25px;top:46%}
+.damc-nova .nova-tv-bottom{align-items:flex-end;border-top:1px solid #c0d9f333;background:linear-gradient(0deg,#06172fdb,transparent)}
+.damc-nova .nova-tv-bottom>span:first-child{display:grid;gap:5px}
+.damc-nova .nova-tv-bottom small{font-size:9px;font-weight:850;letter-spacing:.17em;color:#b0cee9}
+.damc-nova .nova-tv-bottom strong{font-size:26px;line-height:1.15;letter-spacing:-.03em}
+.damc-nova .nova-tv-bottom em{font-style:normal;color:#f3a1ac}
+.damc-nova .nova-tv-bottom>span:first-child>span{font-size:12px;color:#d7e4f4}
+.damc-nova .nova-tv-bottom>span:last-child{font-size:20px}
+.damc-nova .nova-mini-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.damc-nova .nova-mini-tiles a{position:relative;display:grid;gap:8px;padding:20px 22px;min-height:98px;color:#fff;background:#ffffff0d;border:1px solid #aed0fa38;border-radius:15px;transition:background .2s ease,transform .2s ease}
+.damc-nova .nova-mini-tiles a:hover{color:#fff;background:#ffffff20;transform:translateY(-2px)}
+.damc-nova .nova-mini-tiles a>span:first-child{font-size:10px;letter-spacing:.13em;color:#b1cde9;font-weight:800}
+.damc-nova .nova-mini-tiles a strong{font-size:17px;line-height:1.1}
+.damc-nova .nova-tile-arrow{position:absolute;top:15px;right:18px;font-size:17px}
+.damc-nova .nova-hero-ground{display:flex;gap:20px;align-items:center;padding:0 0 22px;color:#9cbddc;font-size:10px;font-weight:850;letter-spacing:.18em}
+.damc-nova .nova-line{height:1px;flex:1;background:#a8c9ef33}
+.damc-nova .nova-hero-ground a{color:#eaf5ff}
+.damc-nova .nova-hero-ground a:hover{color:#fff}
+.damc-nova .nova-navigation{background:#fff;border-bottom:1px solid #dce6f0;box-shadow:0 9px 28px #172b4508}
+.damc-nova .nova-navigation-inner{display:flex;align-items:center;gap:0;min-height:63px;overflow-x:auto;scrollbar-width:thin}
+.damc-nova .nova-navigation a{flex:0 0 auto;padding:18px 23px;color:#26415e;font-size:13px;font-weight:800;white-space:nowrap;border-right:1px solid #e4ecf4;transition:background .2s,color .2s}
+.damc-nova .nova-navigation a:hover{background:#f0f6fd;color:#1756a2}
+.damc-nova .nova-navigation a:first-child{padding-left:0}
+.damc-nova .nova-navigation a span:first-child{font-size:10px;color:#e45f6e;margin-right:9px}
+.damc-nova .nova-navigation-more{margin-left:auto}
+.damc-nova .nova-news-section{padding:86px 0 89px;background:#f6f9fc;scroll-margin-top:90px}
+.damc-nova .nova-section-heading{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:28px}
+.damc-nova .nova-section-kicker{display:block;font-size:11px;color:#1d62a8;letter-spacing:.17em;font-weight:900;margin-bottom:12px}
+.damc-nova .nova-section-heading h2{font-size:clamp(31px,3.35vw,47px);margin:0 0 6px;letter-spacing:-.052em;line-height:1.13;color:#0d2340;text-wrap:balance}
+.damc-nova .nova-section-heading h2 span{color:#e9586c}
+.damc-nova .nova-section-heading p{margin:0;color:#647791;font-size:15px}
+.damc-nova .nova-section-index{font-weight:850;letter-spacing:.2em;color:#8fa6c1;font-size:12px}
+.damc-nova .nova-news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.damc-nova .nova-news-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid #dce6f0;border-radius:17px;color:#0d2846;box-shadow:0 12px 35px rgba(11,39,76,.04);transition:transform .23s ease,box-shadow .23s ease,border-color .23s ease}
+.damc-nova .nova-news-card:hover{transform:translateY(-4px);box-shadow:0 18px 44px #0c284519;border-color:#acc5e4;color:#0d2846}
+.damc-nova .nova-news-art{height:190px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(140deg,#1b5389,#0a2344 70%)}
+.damc-nova .nova-news-art::after{content:"";position:absolute;inset:-25%;background:radial-gradient(ellipse,#a0d6ff27,transparent 60%);transform:translate(20%,20%)}
+.damc-nova .nova-art-two{background:linear-gradient(140deg,#2f5277,#15253d)}
+.damc-nova .nova-art-three{background:linear-gradient(140deg,#ab4655,#461d3a 83%)}
+.damc-nova .nova-news-photo{background-size:cover;background-position:center}
+.damc-nova .nova-news-photo .nova-news-art-mark{opacity:.16}
+.damc-nova .nova-news-art-mark{position:relative;z-index:1;color:#fff;font-size:74px;font-weight:900;letter-spacing:-.11em}
+.damc-nova .nova-news-content{display:flex;flex:1;flex-direction:column;gap:12px;padding:24px 24px 22px}
+.damc-nova .nova-news-content small{font-size:10px;letter-spacing:.09em;font-weight:900;color:#396797;text-transform:uppercase}
+.damc-nova .nova-news-content strong{font-size:21px;line-height:1.25;letter-spacing:-.024em;color:#102946}
+.damc-nova .nova-news-content>span{color:#63748a;font-size:13px;line-height:1.6}
+.damc-nova .nova-news-content b{font-size:12px;margin-top:auto;padding-top:16px;color:#16599c;letter-spacing:.01em}
+.damc-nova .nova-news-end{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #dce6f0;padding-top:23px;margin-top:25px;color:#75889d;font-size:13px}
+.damc-nova .nova-news-end a{color:#185f9e;font-weight:800}
+.damc-nova .nova-button:focus-visible,.damc-nova .nova-tv-card:focus-visible,.damc-nova .nova-news-card:focus-visible,.damc-nova .nova-navigation a:focus-visible{outline:3px solid #f4838d;outline-offset:4px}
+html[data-theme="dark"] body.damc-nova-theme{--nova-paper:#07111f;background:#07111f}
+html[data-theme="dark"] body.damc-nova-theme .site-header{background:#09172aee}
+html[data-theme="dark"] body.damc-nova-theme .nova-navigation{background:#0d1d32;border-color:#1e3a54}
+html[data-theme="dark"] body.damc-nova-theme .nova-navigation a{color:#dae6f6;border-color:#233f5a}
+html[data-theme="dark"] body.damc-nova-theme .nova-navigation a:hover{background:#1e3852}
+html[data-theme="dark"] body.damc-nova-theme .nova-news-section{background:#0a172a}
+html[data-theme="dark"] body.damc-nova-theme .nova-section-heading h2{color:#f3f8ff}
+html[data-theme="dark"] body.damc-nova-theme .nova-section-heading p{color:#a5bacf}
+html[data-theme="dark"] body.damc-nova-theme .nova-news-card{background:#10243c;border-color:#2a4663;color:#fff}
+html[data-theme="dark"] body.damc-nova-theme .nova-news-content strong{color:#f6f9ff}
+html[data-theme="dark"] body.damc-nova-theme .nova-news-content>span{color:#a8bbce}
+html[data-theme="dark"] body.damc-nova-theme .nova-news-end{border-color:#203950}
+@keyframes nova-breathe{from{transform:scale(.85) translateX(-3%);opacity:.6}to{transform:scale(1.08) translateX(3%);opacity:1}}
+@keyframes nova-spin{to{transform:rotate(360deg)}}
+@keyframes nova-arrive{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@media(max-width:1050px){.damc-nova .nova-hero-grid{grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);gap:26px;padding:48px 0}.damc-nova .nova-tv-card{min-height:330px}.damc-nova .nova-hero h1{font-size:clamp(43px,6.4vw,68px)}.damc-nova .nova-hero-footer{margin-top:35px}.damc-nova .nova-news-grid{gap:14px}.damc-nova .nova-news-content{padding:20px}}
+@media(max-width:760px){.damc-nova .nova-overline{padding:14px 0}.damc-nova .nova-hero-grid{grid-template-columns:1fr;gap:34px;padding:44px 0 42px}.damc-nova .nova-hero h1{max-width:600px;margin:19px 0;font-size:clamp(47px,10vw,72px)}.damc-nova .nova-hero-footer{margin-top:32px}.damc-nova .nova-tv-card{min-height:365px}.damc-nova .nova-navigation-inner{min-height:54px}.damc-nova .nova-navigation a{padding:15px}.damc-nova .nova-news-section{padding:58px 0}.damc-nova .nova-news-grid{grid-template-columns:1fr 1fr}.damc-nova .nova-news-card:last-child:nth-child(odd){grid-column:1 / -1}.damc-nova .nova-news-art{height:165px}}
+@media(max-width:520px){.damc-nova .nova-overline{font-size:9px;gap:9px}.damc-nova .nova-overline-date{font-size:9px}.damc-nova .nova-hero h1{font-size:clamp(43px,13vw,60px)}.damc-nova .nova-hero-description{font-size:16px}.damc-nova .nova-actions{flex-direction:column;align-items:stretch}.damc-nova .nova-button{justify-content:space-between}.damc-nova .nova-hero-footer{font-size:9px;gap:16px}.damc-nova .nova-tv-card{min-height:360px}.damc-nova .nova-mini-tiles a{padding:16px;min-height:89px}.damc-nova .nova-mini-tiles a strong{font-size:15px}.damc-nova .nova-section-heading{align-items:flex-start}.damc-nova .nova-section-index{display:none}.damc-nova .nova-news-grid{grid-template-columns:1fr}.damc-nova .nova-news-card:last-child:nth-child(odd){grid-column:auto}.damc-nova .nova-news-art{height:175px}.damc-nova .nova-news-end{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.damc-nova *, .damc-nova *::before,.damc-nova *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

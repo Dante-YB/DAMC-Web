@@ -1,0 +1,70 @@
+/* D.A.M.C Web 2.43.4 — Compact identity and trust disclosure.
+   Public header only; native details/summary, no JS. */
+.damc-identity-banner{
+  position:relative;z-index:25;isolation:isolate;color:#f2f8ff;
+  border-top:1px solid rgba(134,194,255,.15);border-bottom:1px solid rgba(134,194,255,.14);
+  background:linear-gradient(110deg,#08182b 4%,#102b4c 58%,#0b1e35 100%);
+  box-shadow:inset 0 1px rgba(255,255,255,.06)
+}
+.damc-identity-banner:before{content:"";position:absolute;inset:0 0 auto;height:2px;pointer-events:none;background:linear-gradient(90deg,#ba334b,#dd5670 17%,#accfe9 50%,#1686e3 86%,#0b4d91)}
+.damc-identity-banner .damc-identity-summary{display:block;list-style:none!important;cursor:pointer;user-select:none;position:relative;transition:background .22s ease;outline-offset:-3px}
+.damc-identity-banner .damc-identity-summary::-webkit-details-marker{display:none}
+.damc-identity-banner .damc-identity-summary::marker{content:""}
+.damc-identity-banner .damc-identity-summary:hover{background:rgba(165,208,255,.055)}
+.damc-identity-banner .damc-identity-summary:focus-visible{outline:3px solid #74c4ff}
+.damc-identity-banner .damc-identity-summary-inner{display:flex;align-items:center;gap:12px;min-height:54px;padding-top:6px;padding-bottom:6px}
+.damc-identity-banner .damc-identity-brand{flex:none;position:relative;width:31px;height:31px;display:grid;place-items:center;background:linear-gradient(145deg,#2769a5,#0b3159);border:1px solid rgba(123,194,255,.42);border-radius:10px;box-shadow:0 3px 12px #0004,inset 0 1px #ffffff1e;color:#f3f9ff;font-weight:900;font-size:16px;line-height:1}
+.damc-identity-brand-dot{position:absolute;bottom:5px;right:5px;width:4px;height:4px;background:#76cbff;border-radius:100%}
+.damc-identity-banner .damc-identity-copy{display:flex;flex:1 1 auto;flex-direction:column;gap:0;min-width:0;line-height:1.35}
+.damc-identity-copy strong{font-size:13px;font-weight:810;letter-spacing:.015em;color:#f7fbff}
+.damc-identity-copy small{font-size:11px;font-weight:530;letter-spacing:.01em;color:#b5ccdf}
+.damc-identity-banner .damc-identity-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-shrink:0}
+.damc-identity-status{display:inline-flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid #74d1b547;border-radius:20px;background:#28c79c12;color:#adf4d9;font-weight:750;letter-spacing:.075em;font-size:10px}
+.damc-identity-status-dot{width:6px;height:6px;border-radius:50%;background:#56deb7;box-shadow:0 0 0 3px #56deb720}
+.damc-identity-open-label{display:inline-flex;align-items:center;gap:10px;padding:7px 11px;border:1px solid #9dbdd94d;border-radius:9px;color:#d9ecff;font-size:11.5px;font-weight:790;transition:background .2s ease,border-color .2s ease}
+.damc-identity-summary:hover .damc-identity-open-label{background:#ffffff13;border-color:#9ecdf185}
+.damc-identity-open-label svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .24s ease}
+.damc-identity-banner[open] .damc-identity-open-label svg{transform:rotate(180deg)}
+.damc-identity-banner .damc-identity-panel{border-top:1px solid rgba(160,206,244,.2);background:radial-gradient(ellipse at 90% 12%,#3b87c41b,transparent 49%),linear-gradient(140deg,#08182d,#081a31 65%,#092241)}
+.damc-identity-panel-inner{padding-top:27px;padding-bottom:31px}
+.damc-identity-heading{display:flex;justify-content:space-between;align-items:center;gap:25px;margin-bottom:22px}
+.damc-identity-eyebrow{display:inline-block;color:#7cbdec;font-weight:850;font-size:9px;letter-spacing:.22em;margin-bottom:6px}
+.damc-identity-heading h2{color:#fff;font-size:clamp(19px,2.3vw,25px);line-height:1.18;margin:0 0 6px;font-weight:850;letter-spacing:-.034em}
+.damc-identity-heading p{font-size:12.5px;color:#abc3da;line-height:1.5;margin:0}
+.damc-identity-heading-mark{font-size:45px;font-weight:900;letter-spacing:-.09em;line-height:1;opacity:.2;color:#a8d6f7;white-space:nowrap}
+.damc-identity-heading-mark span{color:#e45b74}
+.damc-identity-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.damc-identity-banner .damc-identity-item{display:flex;align-items:flex-start;gap:16px;min-width:0;padding:23px;border:1px solid #9bc9f52b;border-radius:17px;background:linear-gradient(150deg,#ffffff0c,#ffffff04);box-shadow:0 16px 40px #0002,inset 0 1px #ffffff1c}
+.damc-identity-item-icon{flex:0 0 43px;width:43px;height:43px;display:grid;place-items:center;border:1px solid #84c7ff50;border-radius:13px;background:#2d93e21a;color:#8bd1ff}
+.damc-identity-icon-lock{background:#57deb915;border-color:#64e1bc4a;color:#8becc9}
+.damc-identity-item-icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.damc-identity-item-content{min-width:0;overflow-wrap:anywhere}
+.damc-identity-item-kicker{display:block;color:#75abdb;font-size:9px;font-weight:850;letter-spacing:.17em;margin-bottom:5px}
+.damc-identity-banner .damc-identity-item h3{color:#f2f8ff;font-size:15px;letter-spacing:-.015em;line-height:1.3;margin:0 0 8px;font-weight:850}
+.damc-identity-banner .damc-identity-item p{color:#b5cadf;font-size:12.5px;line-height:1.62;margin:0 0 9px}
+.damc-identity-item-content small{display:block;font-size:11px;line-height:1.55;color:#8eaac5;margin-top:8px}
+.damc-identity-domain{display:inline-block;max-width:100%;overflow-wrap:anywhere;background:#2c92da23;border:1px solid #6bb5f44d;padding:6px 10px;border-radius:8px;color:#dcf1ff;font-size:12px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:700}
+@media(max-width:740px){
+  .damc-identity-banner .damc-identity-summary-inner{gap:10px;min-height:56px}
+  .damc-identity-copy strong{font-size:12.5px}
+  .damc-identity-copy small{font-size:10px}
+  .damc-identity-status{display:none}
+  .damc-identity-open-label{padding:8px 10px;font-size:10px;gap:5px}
+  .damc-identity-grid{grid-template-columns:1fr;gap:12px}
+  .damc-identity-panel-inner{padding-top:23px;padding-bottom:25px}
+  .damc-identity-heading-mark{display:none}
+  .damc-identity-banner .damc-identity-item{padding:19px}
+}
+@media(max-width:430px){
+  .damc-identity-banner .damc-identity-summary-inner{gap:8px}
+  .damc-identity-banner .damc-identity-brand{width:29px;height:29px}
+  .damc-identity-copy small{display:none}
+  .damc-identity-open-label{font-size:0;gap:0}
+  .damc-identity-open-label svg{width:17px;height:17px}
+  .damc-identity-banner .damc-identity-item{gap:12px}
+  .damc-identity-item-icon{flex-basis:36px;width:36px;height:36px;border-radius:10px}
+  .damc-identity-item-icon svg{width:20px;height:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  .damc-identity-banner *, .damc-identity-banner *::before, .damc-identity-banner *::after{transition:none!important;animation:none!important}
+}

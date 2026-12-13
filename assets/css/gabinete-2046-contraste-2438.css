@@ -1,0 +1,64 @@
+/* D.A.M.C Web v2.43.8 — corrección de contraste del Centro de Gobierno 2046.
+   Solo se carga en /gabinete-presidencial-2046/.
+   La sección utiliza fondo CLARO: sus textos deben ser OSCUROS.
+   Mantiene el logo exclusivo, el resto de las páginas y el panel intactos. */
+body.cab2046-page.cab2046-home-pro .cab2046-executive-briefing {
+  color:#122d50 !important;
+  background:linear-gradient(180deg,#f7faff 0%,#ebf2fc 100%) !important;
+  border-color:#d3e0f0 !important;
+  padding-top:24px;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-head h2 {
+  color:#102c50 !important;
+  text-shadow:none !important;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-head .cab2046-kicker {
+  color:#285c99 !important;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-head p {
+  color:#415a78 !important;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid {
+  background:#fff !important;
+  border-color:#d5e2f1 !important;
+  box-shadow:0 22px 58px rgba(13,39,70,.12) !important;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a {
+  color:#143152 !important;
+  background:#fff !important;
+  border-color:#d9e4f0 !important;
+  transition:background-color .22s ease,box-shadow .22s ease,transform .22s ease;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a small {
+  color:#32659f !important;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a strong {
+  color:#132e51 !important;
+  font-weight:650 !important;
+  margin-top:26px;
+  line-height:1.2;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a span {
+  color:#465f7d !important;
+  line-height:1.55;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a i {
+  color:#2165bd !important;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a:hover,
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a:focus-visible {
+  background:#eaf3ff !important;
+  box-shadow:inset 0 4px 0 #2568c2,0 14px 30px rgba(17,54,108,.09) !important;
+  text-decoration:none;
+}
+body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a:focus-visible {
+  outline:3px solid #1a66c4 !important;
+  outline-offset:-4px;
+}
+@media(max-width:700px){
+  body.cab2046-page.cab2046-home-pro .cab2046-executive-briefing{padding-top:20px;}
+  body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a strong{margin-top:18px;}
+}
+@media(prefers-reduced-motion:reduce){
+  body.cab2046-page.cab2046-home-pro .cab2046-briefing-grid > a{transition:none;}
+}

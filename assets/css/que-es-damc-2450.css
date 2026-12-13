@@ -1,0 +1,190 @@
+/* ==========================================================
+   D.A.M.C Web v2.45.0 · Página «¿Qué es D.A.M.C?» / What is D.A.M.C?
+   Usa las variables del tema (--bg, --surface, --accent, --line...),
+   por lo que hereda modo claro/oscuro y paletas guardadas.
+   ========================================================== */
+
+/* ---------- Hero nocturno institucional ---------- */
+.damc-about-hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%, rgba(70,180,255,.16), transparent 60%),
+    radial-gradient(700px 380px at -10% 110%, rgba(29,95,211,.14), transparent 60%),
+    linear-gradient(180deg, #0b1628 0%, #0e1d33 78%, #122440 100%);
+  color:#f5f8fd;
+  padding:76px 0 68px;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.damc-about-hero::after{
+  content:"";position:absolute;inset:0;width:auto;height:auto;border-radius:0;box-shadow:none;
+  pointer-events:none;
+  background:linear-gradient(180deg, rgba(255,255,255,.05), transparent 34%);
+}
+.damc-about-hero .container{position:relative;z-index:1}
+.damc-about-kicker{letter-spacing:.14em}
+.damc-about-hero .damc-about-kicker{color:#9fd4ff;background:rgba(70,180,255,.12);border-color:rgba(87,183,255,.4)}
+.damc-about-hero h1{margin:.35em 0 .4em;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;letter-spacing:-.01em;color:#f5f8fd}
+.damc-about-hero .damc-about-intro{max-width:640px;margin:0 0 26px;color:#c9d8ec;font-size:1.06rem;line-height:1.65}
+.damc-about-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.damc-about-hero-actions .btn{min-height:44px}
+.damc-about-hero .btn-secondary{background:rgba(255,255,255,.08);color:#eaf2fd;border:1px solid rgba(255,255,255,.22)}
+.damc-about-hero .btn-secondary:hover{background:rgba(255,255,255,.14)}
+
+/* ---------- Contenedor y secciones ---------- */
+.damc-about-shell{padding-top:14px}
+.damc-about-block{margin-top:56px}
+.damc-about-section-head{max-width:720px;margin-bottom:26px}
+.damc-about-section-head h2{margin:.2em 0 .35em;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15}
+.damc-about-section-head p{color:var(--muted);margin:0;line-height:1.65}
+.damc-about-note{color:var(--muted);font-size:.9rem;line-height:1.55;margin:14px 0 0}
+
+/* ---------- Identidad + monograma ---------- */
+.damc-about-identity{
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);
+  gap:28px;align-items:stretch;margin-top:26px;
+}
+.damc-about-identity-copy h2{margin:.2em 0 .35em;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15}
+.damc-about-identity-copy p{color:var(--muted);line-height:1.7;margin:0}
+.damc-about-monogram{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  padding:30px 22px;border-radius:var(--radius);text-align:center;
+  background:linear-gradient(160deg, #0d1b2d 0%, #122a4a 100%);
+  border:1px solid rgba(87,183,255,.35);
+  box-shadow:0 18px 50px rgba(9,22,49,.35), inset 0 1px 0 rgba(255,255,255,.12);
+  color:#f7f9fd;position:relative;overflow:hidden;
+}
+.damc-about-monogram::before{
+  content:"";position:absolute;width:150px;height:150px;border-radius:50%;
+  border:1px solid rgba(87,183,255,.25);top:-58px;right:-58px;
+}
+.damc-about-monogram-mark{
+  font-weight:900;font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:.06em;
+  background:linear-gradient(120deg, #8fc2ff, #46b4ff 55%, #e8b64c);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.damc-about-monogram-sub{color:#9db8d8;font-size:.92rem;letter-spacing:.08em}
+.damc-about-monogram-chip{
+  display:inline-flex;align-items:center;gap:8px;margin-top:6px;
+  background:rgba(70,180,255,.12);border:1px solid rgba(87,183,255,.4);
+  color:#cfe6ff;font-size:.82rem;font-weight:700;padding:7px 14px;border-radius:999px;
+}
+.damc-about-monogram-chip i{width:8px;height:8px;border-radius:50%;background:#4fd28a;box-shadow:0 0 0 3px rgba(79,210,138,.22)}
+
+/* ---------- Tarjetas de principios ---------- */
+.damc-about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.damc-about-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:22px 20px;box-shadow:var(--shadow-soft);
+}
+.damc-about-card-icon{
+  display:inline-grid;place-items:center;min-width:40px;height:40px;padding:0 10px;
+  border-radius:12px;font-weight:900;font-size:.95rem;
+  background:var(--surface-2);color:var(--accent);border:1px solid var(--line);
+  margin-bottom:12px;
+}
+.damc-about-card h3{margin:0 0 6px;font-size:1.04rem}
+.damc-about-card p{margin:0;color:var(--muted);font-size:.94rem;line-height:1.6}
+
+/* ---------- Bloque Gabinete 2046 ---------- */
+.damc-about-gabinete{
+  margin-top:56px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(200px,.8fr);
+  gap:26px;align-items:center;
+  background:linear-gradient(145deg, #081120 0%, #0d1e38 60%, #14284a 100%);
+  border:1px solid rgba(87,183,255,.3);border-radius:var(--radius);
+  padding:40px 38px;color:#f2f7fd;position:relative;overflow:hidden;
+  box-shadow:0 22px 60px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.08);
+}
+.damc-about-gabinete::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(520px 260px at 88% 8%, rgba(70,180,255,.14), transparent 65%),
+    radial-gradient(420px 220px at 4% 96%, rgba(232,182,76,.10), transparent 60%);
+}
+.damc-about-gabinete-copy{position:relative;z-index:1}
+.damc-about-gabinete-kicker{color:#e8b64c;font-size:.82rem;font-weight:900;letter-spacing:.16em}
+.damc-about-gabinete h2{margin:.3em 0 .35em;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.12}
+.damc-about-gabinete p{color:#c9d8ec;line-height:1.7;margin:0 0 8px;max-width:560px}
+.damc-about-chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 20px}
+.damc-about-chip{
+  background:rgba(70,180,255,.10);border:1px solid rgba(87,183,255,.35);
+  color:#cfe6ff;border-radius:999px;padding:7px 15px;font-size:.85rem;font-weight:700;letter-spacing:.03em;
+}
+.damc-about-gabinete .btn-primary{background:#2f7bff;border-color:#2f7bff}
+.damc-about-gabinete .btn-primary:hover{background:#4a8dff}
+.damc-about-gabinete .damc-about-note{color:#9db8d8}
+.damc-about-gabinete-visual{position:relative;z-index:1;display:grid;place-items:center;min-height:170px}
+.damc-about-gabinete-year{
+  font-size:clamp(3.6rem,9vw,6rem);font-weight:900;letter-spacing:.02em;line-height:1;
+  background:linear-gradient(150deg, rgba(143,194,255,.95), rgba(70,180,255,.75) 55%, rgba(232,182,76,.85));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 12px 28px rgba(70,180,255,.25));
+}
+
+/* ---------- Tarjetas de secciones ---------- */
+.damc-about-features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.damc-about-feature{
+  display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:22px 20px;box-shadow:var(--shadow-soft);color:inherit;
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.damc-about-feature:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--accent);text-decoration:none}
+.damc-about-feature-icon{
+  display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;
+  font-weight:900;font-size:1rem;background:var(--surface-2);color:var(--accent);
+  border:1px solid var(--line);margin-bottom:12px;
+}
+.damc-about-feature h3{margin:0 0 6px;font-size:1.04rem;color:var(--text)}
+.damc-about-feature p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.55}
+.damc-about-feature:hover h3{color:var(--accent)}
+
+/* ---------- Línea de evolución ---------- */
+.damc-about-timeline{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid var(--line);display:grid;gap:22px}
+.damc-about-timeline li{position:relative;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+.damc-about-timeline li::before{
+  content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--surface-2);
+}
+.damc-about-timeline-version{
+  font-weight:900;font-size:.9rem;color:var(--accent);
+  background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+  padding:5px 13px;white-space:nowrap;
+}
+.damc-about-timeline h3{margin:2px 0 4px;font-size:1.02rem}
+.damc-about-timeline p{margin:0;color:var(--muted);font-size:.93rem;line-height:1.6;max-width:640px}
+
+/* ---------- Contenido del editor y CTA final ---------- */
+.damc-about-editor{margin-top:34px}
+.damc-about-cta{
+  margin-top:52px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 30px;box-shadow:var(--shadow-soft);
+}
+.damc-about-cta h2{margin:.15em 0 .3em;font-size:clamp(1.4rem,2.8vw,1.9rem)}
+.damc-about-cta p{margin:0;color:var(--muted);line-height:1.6;max-width:480px}
+
+/* ---------- Adaptación a pantallas pequeñas ---------- */
+@media (max-width:900px){
+  .damc-about-identity{grid-template-columns:1fr}
+  .damc-about-gabinete{grid-template-columns:1fr;padding:30px 24px}
+  .damc-about-gabinete-visual{min-height:120px}
+}
+@media (max-width:640px){
+  .damc-about-hero{padding:56px 0 50px}
+  .damc-about-block{margin-top:42px}
+  .damc-about-gabinete{margin-top:42px}
+  .damc-about-cta{padding:24px 20px}
+  .damc-about-timeline li{grid-template-columns:1fr;gap:8px}
+}
+
+/* ---------- Accesibilidad: movimiento reducido ---------- */
+@media (prefers-reduced-motion: reduce){
+  .damc-about-feature,
+  .damc-about-feature:hover{transition:none;transform:none}
+}
+
+/* ---------- Impresión ---------- */
+@media print{
+  .damc-about-hero{background:#0b1628!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .damc-about-gabinete{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .damc-about-feature:hover{transform:none;box-shadow:none}
+}

@@ -1,0 +1,60 @@
+/* D.A.M.C Web v2.42.31 — D.A.M.C TV Cinema Player. Public /damc-tv/ only. */
+.damctv-page .damctv-cinema-player { position:relative; isolation:isolate; }
+.damctv-page .damctv-cinema-player .damctv-player-frame.is-video { background:#01050b; }
+.damctv-page .damctv-cinema-player .damctv-player-frame.is-video::after { pointer-events:none; border-color:rgba(178,221,255,.13); box-shadow:inset 0 0 1px rgba(246,252,255,.2); }
+.damctv-page .damctv-cinema-player .damctv-main-video { outline:0; }
+.damctv-page .damctv-cinema-player.is-enhanced .damctv-main-video { cursor:pointer; }
+.damctv-page .damctv-cinema-player .damctv-player-head { position:relative; }
+.damctv-page .damctv-cinema-player .damctv-player-head::before { content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(182,219,255,.65),transparent);pointer-events:none; }
+.damctv-page .damctv-cinema-player.is-playing { box-shadow:0 30px 105px rgba(25,98,190,.16),0 25px 80px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.10); }
+/* Entire enhanced interface is hidden unless JS has initialized the player. */
+.damctv-page .damctv-video-badge,.damctv-page .damctv-center-play,.damctv-page .damctv-player-controls,.damctv-page .damctv-video-feedback {display:none}
+.damctv-page .is-enhanced .damctv-video-badge {display:flex;position:absolute;z-index:4;top:17px;left:18px;align-items:center;gap:9px;pointer-events:none;padding:7px 11px;border:1px solid rgba(169,213,255,.24);border-radius:999px;background:rgba(3,15,30,.48);backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px);color:#e1f2ff;font-size:10px;letter-spacing:.11em;font-weight:850;box-shadow:0 3px 24px rgba(0,0,0,.12)}
+.damctv-page .damctv-video-badge i {width:7px;height:7px;background:#70b7ff;border-radius:50%;box-shadow:0 0 10px rgba(106,183,255,.75)}
+.damctv-page .is-enhanced .damctv-center-play {display:grid;place-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:5;width:88px;height:88px;border-radius:50%;border:1px solid rgba(199,232,255,.5);background:radial-gradient(circle at 28% 18%,rgba(153,208,255,.35),transparent 50%),rgba(5,32,66,.7);color:#fff;box-shadow:0 0 0 12px rgba(70,133,211,.09),0 20px 65px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.3);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);cursor:pointer;transition:transform .2s,opacity .2s,box-shadow .2s}
+.damctv-page .is-enhanced .damctv-center-play:hover {transform:translate(-50%,-50%) scale(1.07);box-shadow:0 0 0 16px rgba(70,133,211,.11),0 22px 70px rgba(0,0,0,.5)}
+.damctv-page .damctv-center-play svg {width:34px;height:34px;fill:currentColor;transform:translateX(2px)}
+.damctv-page .is-enhanced.is-playing .damctv-center-play {opacity:0;visibility:hidden;pointer-events:none}
+.damctv-page .is-enhanced .damctv-player-controls {display:flex;flex-direction:column;position:absolute;bottom:0;left:0;right:0;z-index:6;gap:8px;padding:55px clamp(12px,2.5vw,28px) 18px;background:linear-gradient(to top,rgba(1,8,19,.97),rgba(1,8,19,.82) 38%,rgba(1,8,19,0));color:#fff;transition:opacity .25s,transform .25s;box-sizing:border-box;}
+.damctv-page .is-enhanced.is-idle .damctv-player-controls {opacity:0;transform:translateY(10px);pointer-events:none}
+.damctv-page .is-enhanced.is-idle:focus-within .damctv-player-controls,.damctv-page .is-enhanced.is-idle:hover .damctv-player-controls {opacity:1;transform:translateY(0);pointer-events:auto}
+.damctv-page .damctv-timeline-wrap {position:relative;display:flex;align-items:center;min-height:22px}
+.damctv-page .damctv-timeline {--played:0%;--buffered:0%;width:100%;height:22px;margin:0;appearance:none;-webkit-appearance:none;background:transparent;cursor:pointer;position:relative;z-index:2;touch-action:none}
+.damctv-page .damctv-timeline::-webkit-slider-runnable-track{height:5px;border-radius:999px;background:linear-gradient(to right,#8bceff 0 var(--played),rgba(187,217,246,.45) var(--played) var(--buffered),rgba(209,230,252,.25) var(--buffered) 100%)}
+.damctv-page .damctv-timeline::-moz-range-track{height:5px;border-radius:999px;background:rgba(209,230,252,.25)}
+.damctv-page .damctv-timeline::-moz-range-progress{height:5px;border-radius:999px;background:#8bceff}
+.damctv-page .damctv-timeline::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:14px;height:14px;margin-top:-4.5px;border-radius:50%;border:3px solid #eaf8ff;background:#3d98f1;box-shadow:0 0 13px rgba(86,174,255,.7);transition:transform .2s}
+.damctv-page .damctv-timeline:hover::-webkit-slider-thumb{transform:scale(1.18)}
+.damctv-page .damctv-timeline::-moz-range-thumb{width:11px;height:11px;border-radius:50%;border:2px solid #eaf8ff;background:#3d98f1}
+.damctv-page .damctv-control-row {display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+.damctv-page .damctv-control-group {display:flex;align-items:center;gap:6px;min-width:0}
+.damctv-page .damctv-control-btn {min-width:42px;height:42px;padding:8px;display:inline-flex;align-items:center;justify-content:center;gap:3px;border:1px solid transparent;border-radius:12px;background:transparent;color:#eff7ff;cursor:pointer;line-height:1;font-weight:750;transition:background .18s,border-color .18s,transform .18s}
+.damctv-page .damctv-control-btn:hover,.damctv-page .damctv-control-btn:focus-visible{background:rgba(150,202,255,.15);border-color:rgba(164,213,255,.28)}
+.damctv-page .damctv-control-btn:active{transform:scale(.95)}
+.damctv-page .damctv-control-btn svg {width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.damctv-page .damctv-control-btn svg.fill-icon {fill:currentColor;stroke:none}
+.damctv-page .damctv-control-btn[hidden],.damctv-page .damctv-control-group [hidden]{display:none!important}
+.damctv-page .damctv-control-btn .damctv-skip-label {font-size:9px;line-height:1}
+.damctv-page .damctv-time {font:700 12px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:nowrap;color:#e0ebf7;font-variant-numeric:tabular-nums;padding:0 4px}
+.damctv-page .damctv-time .sep {opacity:.5;padding:0 3px}
+.damctv-page .damctv-volume-group {display:flex;align-items:center;gap:3px}
+.damctv-page .damctv-volume {width:88px;accent-color:#83c8ff;cursor:pointer}
+.damctv-page .damctv-rate {height:39px;max-width:92px;padding:0 8px;border:1px solid rgba(166,206,245,.22);border-radius:10px;background:rgba(11,36,64,.78);color:#e8f4ff;font-size:12px;font-weight:700;cursor:pointer}
+.damctv-page .damctv-rate option {color:#111827;background:#fff}
+.damctv-page .damctv-rate:focus-visible,.damctv-page .damctv-control-btn:focus-visible,.damctv-page .damctv-timeline:focus-visible,.damctv-page .damctv-volume:focus-visible,.damctv-page .damctv-center-play:focus-visible {outline:2px solid #c5e6ff;outline-offset:3px}
+.damctv-page .damctv-video-feedback {position:absolute;z-index:7;top:50%;left:50%;transform:translate(-50%,-50%);padding:9px 15px;border-radius:12px;background:rgba(2,13,31,.83);color:#f1f9ff;font-size:13px;font-weight:700;text-align:center;max-width:80%;pointer-events:none;box-shadow:0 6px 30px rgba(0,0,0,.35)}
+.damctv-page .is-enhanced .damctv-video-feedback.is-visible{display:block}
+.damctv-page .damctv-video-feedback.is-error{border:1px solid rgba(255,150,150,.6)}
+.damctv-page .damctv-player-card-main.is-theater{max-width:none}
+.damctv-page .damctv-player-layout-wide:has(.is-theater){width:min(1600px,calc(100% - 20px));max-width:1600px}
+.damctv-page .damctv-cinema-player:fullscreen,.damctv-page .damctv-cinema-player:-webkit-full-screen {width:100vw;height:100vh;border-radius:0;background:#000;display:flex;flex-direction:column}
+.damctv-page .damctv-cinema-player:fullscreen .damctv-player-head,.damctv-page .damctv-cinema-player:-webkit-full-screen .damctv-player-head {display:none}
+.damctv-page .damctv-cinema-player:fullscreen .damctv-player-frame,.damctv-page .damctv-cinema-player:-webkit-full-screen .damctv-player-frame {width:100%;height:100%;flex:1;aspect-ratio:auto}
+@media(hover:none){.damctv-page .is-enhanced.is-idle .damctv-player-controls{opacity:1;transform:none;pointer-events:auto}}
+@media(max-width:850px){.damctv-page .damctv-volume,.damctv-page .damctv-theater-btn{display:none!important}.damctv-page .damctv-control-btn{min-width:39px;height:39px}.damctv-page .damctv-control-group{gap:1px}.damctv-page .damctv-rate{max-width:76px}}
+@media(max-width:550px){.damctv-page .is-enhanced .damctv-player-controls{padding:26px 10px 9px;gap:2px}.damctv-page .damctv-control-btn{min-width:33px;height:35px;padding:6px;border-radius:9px}.damctv-page .damctv-control-btn svg{width:17px;height:17px}.damctv-page .damctv-time{font-size:10px;padding:0 1px}.damctv-page .damctv-skip-btn{display:none}.damctv-page .damctv-control-row{gap:4px}.damctv-page .damctv-control-group{gap:0}.damctv-page .damctv-rate{height:32px;max-width:66px;font-size:11px;padding:0 2px}.damctv-page .is-enhanced .damctv-video-badge{top:8px;left:8px;padding:5px 7px;font-size:9px}.damctv-page .is-enhanced .damctv-center-play{width:56px;height:56px}.damctv-page .damctv-center-play svg{width:26px;height:26px}}
+@media(prefers-reduced-motion:reduce){.damctv-page .damctv-cinema-player *, .damctv-page .damctv-cinema-player *::before,.damctv-page .damctv-cinema-player *::after{transition:none!important;animation:none!important}}
+.damctv-page .damctv-icon-pause{display:none}
+.damctv-page .is-enhanced.is-playing .damctv-icon-play{display:none}
+.damctv-page .is-enhanced.is-playing .damctv-icon-pause{display:block}
+@media(max-width:390px){.damctv-page .damctv-control-btn{min-width:30px;padding:5px}.damctv-page .damctv-control-btn svg{width:15px;height:15px}.damctv-page .damctv-time{font-size:9px}}

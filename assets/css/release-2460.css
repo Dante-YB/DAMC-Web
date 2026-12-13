@@ -1,0 +1,83 @@
+/* D.A.M.C Web v2.46.0 — refinamiento visual transversal del sitio público.
+   No se carga en administración ni en la plantilla de acceso. */
+:root{
+  --damc246-ease:cubic-bezier(.2,.72,.25,1);
+  --damc246-glass:rgba(255,255,255,.72);
+  --damc246-glass-line:rgba(255,255,255,.56);
+}
+html[data-theme="dark"]{
+  --damc246-glass:rgba(14,29,49,.76);
+  --damc246-glass-line:rgba(174,205,246,.15);
+}
+@media (prefers-reduced-motion:no-preference){
+  body:not(.page-template-page-login):not(.page-login) :is(.card,.hero-card,.status-board,.feature-card,.home-explore-card,.english-info-card,.btn,.icon-btn,.primary-menu a){
+    transition:transform .24s var(--damc246-ease),box-shadow .24s ease,border-color .24s ease,background-color .24s ease;
+  }
+  body:not(.page-template-page-login):not(.page-login) :is(.card-link,.home-explore-card,.feature-card):hover{
+    transform:translateY(-3px);
+    box-shadow:0 16px 38px rgba(18,42,78,.12);
+  }
+}
+/* Cabecera pública: vidrio discreto, sin alterar el sistema de menús. */
+body:not(.page-template-page-login):not(.page-login) .site-header{
+  background:var(--damc246-glass);
+  border-bottom-color:var(--damc246-glass-line);
+  -webkit-backdrop-filter:blur(18px) saturate(155%);
+  backdrop-filter:blur(18px) saturate(155%);
+}
+html[data-theme="dark"] body:not(.page-template-page-login):not(.page-login) .site-header{
+  background:var(--damc246-glass);
+}
+body:not(.page-template-page-login):not(.page-login) .brand-mark{
+  box-shadow:0 8px 24px rgba(29,78,216,.22),inset 0 1px 0 rgba(255,255,255,.28);
+}
+body:not(.page-template-page-login):not(.page-login) .primary-menu a:focus-visible,
+body:not(.page-template-page-login):not(.page-login) .btn:focus-visible,
+body:not(.page-template-page-login):not(.page-login) .icon-btn:focus-visible,
+body:not(.page-template-page-login):not(.page-login) :is(input,textarea,select):focus-visible{
+  outline:3px solid color-mix(in srgb,var(--accent) 72%,white);
+  outline-offset:3px;
+}
+/* Superficies y tarjetas: contraste y profundidad coherentes con ambos temas. */
+body:not(.page-template-page-login):not(.page-login) :is(.card,.hero-card,.status-board,.feature-card){
+  border-color:color-mix(in srgb,var(--line) 82%,transparent);
+}
+body:not(.page-template-page-login):not(.page-login) .card-link{
+  text-decoration:none;
+}
+body:not(.page-template-page-login):not(.page-login) .card-link:focus-visible{
+  outline:3px solid var(--accent);outline-offset:4px;
+}
+body:not(.page-template-page-login):not(.page-login) .btn-primary{
+  box-shadow:0 8px 22px color-mix(in srgb,var(--accent) 24%,transparent),inset 0 1px 0 rgba(255,255,255,.22);
+}
+body:not(.page-template-page-login):not(.page-login) .btn-primary:hover{
+  box-shadow:0 12px 28px color-mix(in srgb,var(--accent) 30%,transparent);
+}
+/* Formularios públicos: campos más legibles y consistentes. */
+body:not(.page-template-page-login):not(.page-login) :is(input[type="text"],input[type="email"],input[type="url"],input[type="password"],input[type="search"],input[type="tel"],input[type="number"],textarea,select){
+  border-radius:12px;
+  border-color:var(--line);
+  background:var(--surface);
+  color:var(--text);
+  transition:border-color .18s ease,box-shadow .18s ease,background-color .18s ease;
+}
+body:not(.page-template-page-login):not(.page-login) :is(input,textarea,select)::placeholder{color:var(--muted);opacity:.78}
+body:not(.page-template-page-login):not(.page-login) :is(input,textarea,select):focus{
+  border-color:var(--accent);
+  box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 13%,transparent);
+}
+/* Lectura, anclas y pantallas pequeñas. */
+html{scroll-padding-top:92px}
+body:not(.page-template-page-login):not(.page-login) :is(.hero,.page-hero){text-wrap:pretty}
+body:not(.page-template-page-login):not(.page-login) :is(.hero p,.page-hero p,.section-head p,.section-title-row p){max-width:72ch}
+@media(max-width:760px){
+  body:not(.page-template-page-login):not(.page-login) :is(.hero,.page-hero){padding-top:clamp(30px,8vw,52px)}
+  body:not(.page-template-page-login):not(.page-login) :is(.card,.hero-card){border-radius:20px}
+  body:not(.page-template-page-login):not(.page-login) .status-board{padding:20px;align-items:flex-start}
+}
+@media(prefers-reduced-motion:reduce){
+  body:not(.page-template-page-login):not(.page-login) *,
+  body:not(.page-template-page-login):not(.page-login) *::before,
+  body:not(.page-template-page-login):not(.page-login) *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}

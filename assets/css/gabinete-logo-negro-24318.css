@@ -1,0 +1,55 @@
+/* D.A.M.C Web v2.43.18 · La Moneda, versión negra.
+   Solo se carga en /gabinete-presidencial-2046/. Nunca en otras páginas. */
+body.cab2046-home-pro .cab2046-signature-emblem {
+  box-sizing: border-box;
+  width: min(1000px, calc(100% - 24px));
+  margin: 30px auto 14px;
+  padding: clamp(12px, 2vw, 20px) clamp(16px, 3vw, 38px) 10px;
+  border-radius: 24px;
+  border: 1px solid rgba(223, 235, 247, .95);
+  background: linear-gradient(145deg,#ffffff 0%,#f1f6fc 100%);
+  box-shadow: 0 25px 75px rgba(0, 7, 22, .3), inset 0 1px rgba(255,255,255,.95);
+  isolation: isolate;
+  overflow: hidden;
+}
+body.cab2046-home-pro .cab2046-signature-emblem::before { display: none; }
+body.cab2046-home-pro .cab2046-signature-emblem img {
+  max-width: 920px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  opacity: 1;
+  filter: none;
+}
+body.cab2046-home-pro .cab2046-signature-emblem figcaption {
+  color: #234469;
+  margin-top: 6px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  font-size: .67rem;
+}
+body.cab2046-home-pro .cab2046-atelier-building {
+  align-items: center;
+  padding: 18px 18px 8px;
+  border-radius: 14px 14px 0 0;
+  background: linear-gradient(145deg,#fff,#edf4fc);
+}
+body.cab2046-home-pro .cab2046-atelier-building img {
+  width: min(100%, 430px);
+  max-height: 165px;
+  opacity: 1;
+  filter: none;
+}
+@media (max-width: 660px) {
+  body.cab2046-home-pro .cab2046-signature-emblem {
+    width: calc(100% - 12px);
+    border-radius: 16px;
+    padding: 12px 12px 10px;
+    margin: 16px auto 10px;
+  }
+  body.cab2046-home-pro .cab2046-signature-emblem figcaption { font-size: .57rem; letter-spacing: .07em; }
+  body.cab2046-home-pro .cab2046-atelier-building { padding: 18px 12px 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.cab2046-home-pro .cab2046-signature-emblem img { animation: none!important; }
+}

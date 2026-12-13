@@ -1,0 +1,143 @@
+/* D.A.M.C Web v2.42.19 — menú público compacto.
+   El sitio, login y administración conservan sus estilos originales.
+   Las secciones se reorganizan con <details> nativos y teclado accesible. */
+
+/* Controles desplegables: el contenido existe en el DOM, pero comienza plegado. */
+.damc-menu-compact-active .damc-compact-details{min-width:0;max-width:100%;margin:0;isolation:isolate}
+.damc-menu-compact-active .damc-compact-details>summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;
+  min-height:48px;padding:10px 14px;border:1px solid rgba(150,185,233,.28);
+  border-radius:15px;background:rgba(118,159,220,.10);color:inherit;
+  font:800 13px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;
+  text-decoration:none;user-select:none;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease;
+}
+.damc-menu-compact-active .damc-compact-details>summary::-webkit-details-marker{display:none}
+.damc-menu-compact-active .damc-compact-details>summary::marker{content:""}
+.damc-menu-compact-active .damc-compact-details>summary:hover{background:rgba(132,184,250,.18);border-color:rgba(151,198,252,.54)}
+.damc-menu-compact-active .damc-compact-details>summary:focus-visible{outline:3px solid #81b8ff;outline-offset:3px}
+.damc-menu-compact-active .damc-compact-summary-icon{width:28px;height:28px;flex:none;display:grid;place-items:center;border-radius:9px;background:rgba(105,171,255,.15);color:#8fc1ff;font-size:16px;font-weight:850}
+.damc-menu-compact-active .damc-compact-summary-chevron{margin-left:auto;display:inline-block;font-size:18px;line-height:1;transition:transform .2s ease;color:#a4c8f9}
+.damc-menu-compact-active .damc-compact-details[open]>.damc-compact-details>summary{border-bottom-color:transparent}
+.damc-menu-compact-active .damc-compact-details[open]>summary .damc-compact-summary-chevron{transform:rotate(180deg)}
+.damc-menu-compact-active .damc-compact-more-links,
+.damc-menu-compact-active .damc-compact-side-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px 3px 2px}
+.damc-menu-compact-active .damc-compact-more-links>a,
+.damc-menu-compact-active .damc-compact-side-links>a{display:flex;align-items:center;min-width:0;min-height:43px;padding:10px 12px;border:1px solid rgba(157,199,253,.22);border-radius:12px;background:rgba(113,157,229,.10);color:inherit;text-decoration:none;font:720 12px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .18s ease,border-color .18s ease}
+.damc-menu-compact-active .damc-compact-more-links>a:hover,
+.damc-menu-compact-active .damc-compact-side-links>a:hover{border-color:rgba(160,204,255,.50);background:rgba(133,182,255,.20)}
+.damc-menu-compact-active .damc-compact-more-links>a:focus-visible,
+.damc-menu-compact-active .damc-compact-side-links>a:focus-visible{outline:2px solid #81b8ff;outline-offset:2px}
+
+/* PC: acceso principal limpio, sin la fila inferior duplicada. */
+@media (min-width:1025px){
+  .desktop-mega-menu.damc-menu-compact-active .desktop-mega-content{
+    grid-template-columns:minmax(0,1fr) minmax(220px,290px)!important;
+    align-items:start!important;gap:clamp(14px,2vw,24px)!important;
+    margin-top:clamp(18px,3vh,32px)!important;
+  }
+  .desktop-mega-menu.damc-menu-compact-active .desktop-mega-main{
+    padding:clamp(17px,2vw,27px)!important;gap:12px!important;
+    min-width:0;
+  }
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-main{display:block!important}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-heading{display:flex;flex-direction:column;gap:6px;margin:0 0 19px}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-heading>span,
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-side-eyebrow{
+    color:#b4d7ff;font-weight:900;font-size:10px;letter-spacing:.18em;text-transform:uppercase
+  }
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-heading strong{font-size:clamp(20px,2vw,28px);font-weight:860;color:#fff;letter-spacing:-.03em}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-main-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-main-links .desktop-mega-link{
+    width:100%!important;max-width:100%!important;min-height:62px!important;
+    display:flex!important;align-items:center!important;gap:12px!important;
+    padding:12px 15px!important;margin:0!important;
+    font:800 clamp(14px,1.1vw,17px)/1.25 system-ui,-apple-system,"Segoe UI",sans-serif!important;
+    text-decoration:none!important;
+  }
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-main-links .desktop-mega-link>span{
+    width:30px;height:30px;display:grid;place-items:center;flex:none;border:1px solid rgba(166,214,255,.18);border-radius:10px;
+    background:rgba(129,182,252,.12);color:#abd7ff;font-size:15px;
+  }
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-main-links .desktop-mega-link>b{
+    font-size:15px!important;line-height:1;margin:0 0 0 auto;opacity:.68
+  }
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-more{margin-top:14px}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-more-links>a{color:#ecf5ff}
+  .desktop-mega-menu.damc-menu-compact-active .desktop-mega-side{
+    padding:clamp(16px,1.8vw,25px)!important;gap:14px!important;
+  }
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-side-tools>summary{color:#f4f9ff}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-side-links{grid-template-columns:1fr;max-height:32vh;overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(160,201,255,.36) transparent}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-side-links>a{color:#e1eeff!important}
+  .desktop-mega-menu.damc-menu-compact-active .desktop-mega-side-brand{
+    margin-top:6px!important;padding-top:14px!important;opacity:.86
+  }
+  .desktop-mega-menu.damc-menu-compact-active .damc-mega-utility{display:none!important}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-quick{margin:12px 0 0}
+  .desktop-mega-menu.damc-menu-compact-active .damc-compact-quick>summary{
+    min-height:40px;max-width:260px;padding:6px 12px;color:#d9eaff;font-size:12px
+  }
+  .desktop-mega-menu.damc-menu-compact-active .damc-247-smart-menu{margin:8px 0 0!important;padding:12px!important}
+  .desktop-mega-menu.damc-menu-compact-active .damc-247-smart-links a{min-height:38px}
+  /* Si la navegación EN proviene del menú WordPress, preservarla y hacerla compacta. */
+  .desktop-mega-menu.damc-menu-compact-active .desktop-mega-column{gap:10px!important}
+  .desktop-mega-menu.damc-menu-compact-active .desktop-mega-column>.desktop-mega-link{
+    width:100%!important;min-height:48px!important;padding:10px 12px!important;
+    font:780 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif!important;display:flex!important;align-items:center!important;
+  }
+  .desktop-mega-menu.damc-menu-compact-active .english-mega-wp-menu a{
+    font:760 14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif!important
+  }
+}
+
+/* Celulares y tabletas: cuatro enlaces frecuentes, el resto plegado. */
+@media (max-width:1024px){
+  .primary-nav.damc-menu-compact-active .damc-compact-mobile-main{
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important;margin:10px 0 12px!important
+  }
+  .primary-nav.damc-menu-compact-active .damc-compact-mobile-main li{min-width:0}
+  .primary-nav.damc-menu-compact-active .damc-compact-mobile-main a{
+    display:flex;align-items:center;justify-content:center;gap:7px;
+    min-height:56px!important;padding:12px 8px!important;text-align:center;
+    border:1px solid var(--line)!important;border-radius:15px!important;
+    background:var(--surface-2)!important;color:var(--text)!important;font-weight:850;
+  }
+  .primary-nav.damc-menu-compact-active .damc-compact-mobile-main .current-menu-item>a{
+    background:color-mix(in srgb,var(--accent) 14%,var(--surface))!important;
+    border-color:color-mix(in srgb,var(--accent) 42%,var(--line))!important
+  }
+  .primary-nav.damc-menu-compact-active .damc-compact-details{margin:8px 0!important}
+  .primary-nav.damc-menu-compact-active .damc-compact-details>summary{
+    background:var(--surface-2);border-color:var(--line);color:var(--text);
+    font-size:13px;min-height:49px;
+  }
+  .primary-nav.damc-menu-compact-active .damc-compact-summary-icon{
+    color:var(--accent);background:color-mix(in srgb,var(--accent) 11%,var(--surface))
+  }
+  .primary-nav.damc-menu-compact-active .damc-compact-summary-chevron{color:var(--muted)}
+  .primary-nav.damc-menu-compact-active .damc-compact-more-links>a{
+    color:var(--text);border-color:var(--line);background:var(--surface-2)
+  }
+  .primary-nav.damc-menu-compact-active .damc-compact-mobile-tools .mobile-nav-actions{
+    padding-top:8px;margin-top:2px;border-top:0
+  }
+  .primary-nav.damc-menu-compact-active .damc-compact-quick .damc-247-smart-menu{
+    margin:8px 0 0!important;padding:10px!important;background:var(--surface-2)
+  }
+  .primary-nav.damc-menu-compact-active .damc-compact-quick .damc-247-smart-title{font-size:10px}
+  .primary-nav.damc-menu-compact-active .damc-compact-quick .damc-247-smart-links{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+  .primary-nav.damc-menu-compact-active .damc-247-smart-links a{min-height:40px}
+}
+@media (max-width:420px){
+  .primary-nav.damc-menu-compact-active .damc-compact-more-links,
+  .primary-nav.damc-menu-compact-active .damc-compact-quick .damc-247-smart-links{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .damc-menu-compact-active .damc-compact-details>summary,
+  .damc-menu-compact-active .damc-compact-summary-chevron,
+  .damc-menu-compact-active .damc-compact-more-links>a,
+  .damc-menu-compact-active .damc-compact-side-links>a{transition:none!important;animation:none!important}
+}

@@ -1,0 +1,141 @@
+
+/* D.A.M.C Web PRO 2.49.4 — footer and bottom corporate bar redesign */
+.site-footer.site-footer-pro.footer-clean-layout{
+  position:relative!important;display:block!important;width:100%!important;
+  padding:54px 0 24px!important;margin:0!important;
+  background:radial-gradient(ellipse at 12% 0%,rgba(25,91,153,.22),transparent 42%),linear-gradient(145deg,#071426 0%,#081a2e 55%,#06111f 100%)!important;
+  border-top:1px solid rgba(93,173,255,.38)!important;color:#eaf4ff!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout:before{
+ content:"";position:absolute;top:0;left:0;width:100%;height:2px;
+ background:linear-gradient(90deg,transparent,#4baaff 18%,#8bd2ff 50%,#4baaff 82%,transparent)!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout>.container{
+ width:min(1320px,calc(100% - 56px))!important;max-width:1320px!important;margin-inline:auto!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-grid-pro{
+ display:grid!important;grid-template-columns:minmax(250px,1.35fr) repeat(3,minmax(150px,.8fr))!important;
+ gap:clamp(22px,3vw,48px)!important;align-items:start!important;margin:0!important;padding:0 0 34px!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-brand-pro{
+ display:flex!important;flex-direction:column!important;gap:18px!important;
+ min-width:0!important;padding:24px!important;border:1px solid rgba(105,177,244,.2)!important;
+ border-radius:22px!important;background:linear-gradient(145deg,rgba(25,65,105,.42),rgba(8,22,39,.72))!important;
+ box-shadow:0 18px 50px rgba(0,0,0,.2)!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-brand-lockup{display:flex!important;align-items:center!important;gap:14px!important}
+.site-footer.site-footer-pro.footer-clean-layout .footer-brand-mark{
+ display:grid!important;place-items:center!important;width:54px!important;height:54px!important;flex:0 0 54px!important;
+ border:1px solid rgba(115,194,255,.5)!important;border-radius:15px!important;
+ background:linear-gradient(145deg,#163e68,#0a1b30)!important;color:#fff!important;font-size:1.4rem!important;font-weight:900!important;
+ box-shadow:0 8px 26px rgba(0,115,220,.2)!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-kicker{
+ display:block!important;margin:0 0 5px!important;color:#78c4ff!important;font-size:.65rem!important;
+ font-weight:800!important;letter-spacing:.16em!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-brand-pro h2{
+ margin:0!important;color:#f5f9ff!important;font-size:1.45rem!important;line-height:1.15!important;font-weight:850!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-brand-pro>p{
+ margin:0!important;color:#aebfd3!important;font-size:.9rem!important;line-height:1.7!important;max-width:36ch!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-brand-pills{display:flex!important;flex-wrap:wrap!important;gap:7px!important;margin:0!important}
+.site-footer.site-footer-pro.footer-clean-layout .footer-brand-pills span{
+ padding:6px 10px!important;border:1px solid rgba(116,183,243,.2)!important;border-radius:999px!important;
+ background:rgba(69,139,207,.12)!important;color:#c9e5ff!important;font-size:.68rem!important;font-weight:700!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-status{
+ width:100%!important;margin:0!important;padding:11px 13px!important;border:1px solid rgba(71,208,153,.22)!important;
+ border-radius:13px!important;background:rgba(25,157,112,.09)!important;color:#6fe0ae!important;font-size:.75rem!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-nav-group{
+ min-width:0!important;margin:0!important;padding:8px 0!important;border:0!important;background:transparent!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-nav-group h3{
+ margin:0 0 12px!important;padding:0 0 13px!important;border-bottom:1px solid rgba(116,177,235,.23)!important;
+ color:#f3f8ff!important;font-size:.83rem!important;font-weight:850!important;letter-spacing:.13em!important;text-transform:uppercase!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-nav-group h3:before{
+ content:"";display:block;width:28px;height:3px;margin:0 0 13px;border-radius:5px;background:#58b4ff;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-nav-copy{
+ margin:0 0 13px!important;color:#829bb8!important;font-size:.73rem!important;line-height:1.55!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-list{
+ display:flex!important;flex-direction:column!important;gap:2px!important;margin:0!important;padding:0!important;list-style:none!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-list li{display:block!important;margin:0!important;padding:0!important;list-style:none!important}
+.site-footer.site-footer-pro.footer-clean-layout .footer-list a{
+ display:flex!important;align-items:center!important;gap:9px!important;width:100%!important;max-width:100%!important;
+ padding:7px 0!important;color:#bfd0e4!important;font-size:.8rem!important;line-height:1.4!important;
+ text-decoration:none!important;transition:color .18s ease,transform .18s ease!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-list a:before{
+ content:"";display:block;flex:0 0 5px;width:5px;height:5px;border-radius:50%;background:#4caeff;
+ box-shadow:0 0 9px rgba(76,174,255,.5);
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-list a:hover{color:#83ccff!important;transform:translateX(3px)!important}
+.site-footer.site-footer-pro.footer-clean-layout .footer-bottom-pro{
+ display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:wrap!important;gap:12px 20px!important;
+ width:100%!important;margin:0!important;padding:17px 20px!important;border:1px solid rgba(110,177,239,.2)!important;
+ border-radius:16px!important;background:linear-gradient(90deg,rgba(20,47,77,.75),rgba(8,24,42,.88))!important;
+ color:#a9bfd8!important;font-size:.76rem!important;line-height:1.5!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-bottom-pro>span:last-child{
+ display:inline-flex!important;align-items:center!important;gap:8px!important;padding:7px 12px!important;
+ border:1px solid rgba(110,177,239,.17)!important;border-radius:999px!important;background:rgba(4,13,24,.45)!important;
+}
+.site-footer.site-footer-pro.footer-clean-layout .footer-safe-dot{display:inline-block!important;width:7px!important;height:7px!important;border-radius:50%!important;background:#50d99a!important;box-shadow:0 0 10px rgba(80,217,154,.7)!important}
+.damc-company-bottom-strip{
+ position:relative!important;overflow:hidden!important;padding:34px 0 18px!important;
+ background:radial-gradient(ellipse at 88% 10%,rgba(20,83,143,.22),transparent 38%),linear-gradient(180deg,#050e1b,#030914)!important;
+ border-top:1px solid rgba(84,164,239,.28)!important;
+}
+.damc-company-bottom-strip:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(111,191,255,.65),transparent)}
+.damc-company-bottom-inner{position:relative!important;width:min(1320px,calc(100% - 56px))!important;max-width:1320px!important;margin-inline:auto!important}
+.damc-company-strip-head{
+ display:flex!important;align-items:center!important;justify-content:space-between!important;gap:20px!important;
+ padding:0 0 22px!important;border-bottom:1px solid rgba(113,170,224,.16)!important;
+}
+.damc-company-strip-brand{display:flex!important;align-items:center!important;gap:13px!important}
+.damc-company-strip-mark{
+ display:grid!important;place-items:center!important;width:43px!important;height:43px!important;border:1px solid rgba(111,190,255,.45)!important;
+ border-radius:13px!important;background:linear-gradient(145deg,#17416d,#0a1b2e)!important;color:#fff!important;font-size:1.1rem!important;font-weight:900!important;
+}
+.damc-company-strip-brand strong{display:block!important;color:#edf6ff!important;font-size:.98rem!important}
+.damc-company-strip-brand small{display:block!important;margin-top:3px!important;color:#829bb8!important;font-size:.7rem!important}
+.damc-company-socials{display:flex!important;align-items:center!important;gap:9px!important;flex-wrap:wrap!important}
+.damc-company-legal-title{display:flex!important;align-items:baseline!important;justify-content:space-between!important;gap:15px!important;margin:22px 0 13px!important}
+.damc-company-legal-title>span{color:#d9eaff!important;font-size:.72rem!important;font-weight:850!important;letter-spacing:.14em!important}
+.damc-company-legal-title small{color:#718aa7!important;font-size:.7rem!important}
+.damc-company-legal-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important}
+.damc-company-legal-item{
+ display:block!important;min-width:0!important;padding:13px 15px!important;border:1px solid rgba(100,166,229,.15)!important;
+ border-radius:13px!important;background:linear-gradient(145deg,rgba(20,47,77,.42),rgba(7,19,33,.62))!important;text-decoration:none!important;
+}
+.damc-company-legal-item>span{display:block!important;margin:0 0 5px!important;color:#7e9ab9!important;font-size:.64rem!important;letter-spacing:.1em!important;text-transform:uppercase!important}
+.damc-company-legal-item strong{display:block!important;color:#d6e6f8!important;font-size:.82rem!important;line-height:1.5!important;overflow-wrap:anywhere!important}
+.damc-company-legal-item a,.damc-company-erut-card strong{color:#7bc6ff!important}
+.damc-company-strip-foot{
+ display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;
+ margin-top:19px!important;padding:15px 2px 0!important;border-top:1px solid rgba(113,170,224,.14)!important;
+ color:#7189a5!important;font-size:.7rem!important;
+}
+.damc-company-strip-foot i{width:4px!important;height:4px!important;border-radius:50%!important;background:#4daeff!important}
+@media(max-width:850px){
+ .site-footer.site-footer-pro.footer-clean-layout .footer-grid-pro{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px!important}
+ .site-footer.site-footer-pro.footer-clean-layout .footer-brand-pro{grid-column:1/-1!important}
+ .damc-company-legal-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:560px){
+ .site-footer.site-footer-pro.footer-clean-layout{padding:34px 0 18px!important}
+ .site-footer.site-footer-pro.footer-clean-layout>.container,.damc-company-bottom-inner{width:calc(100% - 30px)!important}
+ .site-footer.site-footer-pro.footer-clean-layout .footer-grid-pro{grid-template-columns:1fr 1fr!important;gap:19px 14px!important}
+ .site-footer.site-footer-pro.footer-clean-layout .footer-brand-pro{grid-column:1/-1!important;padding:18px!important}
+ .site-footer.site-footer-pro.footer-clean-layout .footer-bottom-pro{align-items:flex-start!important;flex-direction:column!important;padding:14px!important}
+ .damc-company-strip-head{align-items:flex-start!important;flex-direction:column!important}
+ .damc-company-legal-title{align-items:flex-start!important;flex-direction:column!important;gap:5px!important}
+ .damc-company-legal-grid{grid-template-columns:1fr!important}
+ .damc-company-strip-foot{justify-content:flex-start!important;flex-wrap:wrap!important}
+}

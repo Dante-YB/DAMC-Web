@@ -1,0 +1,86 @@
+/* D.A.M.C Web v2.42.24 — Chat y perfiles públicos con cristal sutil, sin Temas Premium. */
+.damc24224-page{--d24-border:color-mix(in srgb,var(--line) 72%,transparent);--d24-glow:color-mix(in srgb,var(--accent) 12%,transparent);--d24-card:color-mix(in srgb,var(--surface) 86%,transparent)}
+.damc24224-container{position:relative;z-index:1;max-width:1150px}
+.damc24224-breadcrumb{display:flex;gap:8px;align-items:center;margin-bottom:30px;font-size:.9rem;color:var(--muted)}
+.damc24224-breadcrumb a{font-weight:750;color:var(--accent)}
+.damc24224-hero{display:flex;gap:20px;justify-content:space-between;align-items:center;margin:0 0 30px}
+.damc24224-hero h1{font-size:clamp(2.15rem,4.2vw,3.75rem);letter-spacing:-.052em;line-height:1.09;margin:13px 0 16px;font-weight:850}
+.damc24224-hero p{max-width:640px;margin:0;font-size:1.02rem;color:var(--muted)}
+.damc24224-heading-dot{color:var(--accent)}
+.damc24224-eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.74rem;letter-spacing:.13em;font-weight:850;color:var(--accent)}
+.damc24224-live-dot{display:inline-block;width:9px;height:9px;flex:0 0 9px;background:#37c9a5;border-radius:50%;box-shadow:0 0 0 5px rgba(54,201,165,.12),0 0 14px #39d3b3;animation:damc24224-pulse 2.3s ease-in-out infinite}
+@keyframes damc24224-pulse{50%{box-shadow:0 0 0 8px rgba(54,201,165,.03),0 0 20px #39d3b3}}
+.damc24224-outline-link,.damc24224-primary-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;line-height:1.3;text-decoration:none!important;font-weight:750;border-radius:15px;padding:13px 18px;white-space:nowrap;transition:transform .2s ease,filter .2s ease,border-color .2s ease}
+.damc24224-outline-link{border:1px solid var(--d24-border);background:var(--d24-card);color:var(--text);box-shadow:var(--shadow-soft);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.damc24224-outline-link:hover{transform:translateY(-2px);border-color:var(--accent)}
+.damc24224-primary-button{background:linear-gradient(125deg,#256bde,#1250bd);border:1px solid rgba(255,255,255,.19);color:#fff!important;cursor:pointer;box-shadow:0 12px 26px rgba(26,95,217,.19)}
+.damc24224-primary-button:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.damc24224-primary-button:disabled{opacity:.6;cursor:wait;transform:none}
+.damc24224-chat-shell,.damc24224-panel,.damc24224-profile-panel,.damc24224-member-card{border:1px solid var(--d24-border);background:var(--d24-card);box-shadow:var(--shadow);backdrop-filter:blur(22px) saturate(135%);-webkit-backdrop-filter:blur(22px) saturate(135%);border-radius:28px}
+.damc24224-chat-shell{overflow:hidden;position:relative}
+.damc24224-chat-shell:before{content:"";position:absolute;z-index:0;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,#4fcad6,var(--accent),transparent)}
+.damc24224-chat-toolbar{display:flex;justify-content:space-between;gap:15px;align-items:center;padding:19px 24px;background:var(--d24-glow);border-bottom:1px solid var(--d24-border);color:var(--muted);font-size:.83rem}
+.damc24224-chat-toolbar>span:first-child{display:flex;align-items:center;gap:13px;font-weight:850;color:var(--text)}
+.damc24224-messages{height:min(54vh,535px);min-height:315px;overflow:auto;padding:26px 26px 32px;scroll-behavior:smooth;overscroll-behavior:contain;display:flex;flex-direction:column;gap:17px}
+.damc24224-chat-empty{text-align:center;min-height:200px;display:grid;place-items:center;color:var(--muted);font-size:1rem}
+.damc24224-bubble{display:flex;gap:12px;align-items:flex-start;max-width:800px}
+.damc24224-avatar,.damc24224-member-avatar{display:grid;place-items:center;flex:none;width:45px;height:45px;border-radius:15px;background:var(--d24-glow);border:1px solid var(--d24-border);font-size:1.42rem}
+.damc24224-bubble-content{padding:13px 17px;border-radius:6px 18px 18px;background:var(--surface-2);border:1px solid var(--d24-border);min-width:0;max-width:calc(100% - 58px)}
+.damc24224-bubble-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:9px;margin-bottom:5px}
+.damc24224-bubble-top strong,.damc24224-bubble-top a{font-weight:850;font-size:.93rem}
+.damc24224-bubble-top time{font-size:.73rem;color:var(--muted)}
+.damc24224-bubble-content p{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;font-size:.95rem;line-height:1.55}
+.damc24224-bubble-new{animation:damc24224-in .35s ease-out both}
+@keyframes damc24224-in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.damc24224-chat-compose{border-top:1px solid var(--d24-border);padding:22px 24px;background:color-mix(in srgb,var(--surface) 92%,transparent)}
+.damc24224-chat-compose label{display:flex;justify-content:space-between;gap:10px;margin-bottom:9px;font-weight:800}
+.damc24224-chat-compose label small{font-weight:500;color:var(--muted)}
+.damc24224-chat-input-row{display:flex;gap:11px;align-items:stretch}
+.damc24224-chat-input-row textarea,.damc24224-profile-form textarea,.damc24224-profile-form input[type=text],.damc24224-profile-form input:not([type]){width:100%;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:15px;padding:12px 15px;outline:0;resize:vertical;min-height:49px}
+.damc24224-chat-input-row textarea:focus,.damc24224-profile-form textarea:focus,.damc24224-profile-form input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--d24-glow)}
+.damc24224-chat-input-row button{align-self:flex-end;min-height:52px}
+.damc24224-compose-foot{display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:.76rem;margin-top:9px}
+.damc24224-compose-foot p{margin:0}
+.damc24224-chat-guest{display:flex;align-items:center;gap:20px;justify-content:space-between}
+.damc24224-notice{margin-top:20px;padding:15px 18px;background:var(--d24-glow);border:1px solid var(--d24-border);border-radius:15px;color:var(--muted);font-size:.9rem}
+.damc24224-member-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.damc24224-member-card{display:flex;gap:15px;padding:22px;align-items:flex-start;min-width:0;transition:transform .25s ease}
+.damc24224-member-card:hover{transform:translateY(-3px)}
+.damc24224-member-avatar{width:55px;height:55px;font-size:1.8rem}
+.damc24224-member-card h2{font-size:1.08rem;margin:0 0 4px;overflow-wrap:anywhere}
+.damc24224-member-card p{color:var(--muted);font-size:.87rem;margin:0 0 12px;overflow-wrap:anywhere}
+.damc24224-member-card a{font-size:.88rem;font-weight:750}
+.damc24224-panel{padding:clamp(22px,4vw,38px);max-width:760px}
+.damc24224-panel h1{font-size:2rem;line-height:1.2;margin:0 0 16px}
+.damc24224-profile-panel{display:flex;align-items:center;gap:30px;padding:clamp(24px,4.5vw,52px)}
+.damc24224-profile-art{width:clamp(105px,18vw,155px);height:clamp(105px,18vw,155px);flex:none;display:grid;place-items:center;border-radius:32px;border:1px solid var(--d24-border);font-size:clamp(4rem,9vw,6rem);background:radial-gradient(circle at 20% 20%,var(--d24-glow),transparent 65%),var(--surface-2)}
+.damc24224-profile-data{min-width:0}
+.damc24224-profile-data h1{font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.05em;overflow-wrap:anywhere;margin:8px 0 11px}
+.damc24224-profile-data p{overflow-wrap:anywhere;white-space:normal;margin:0 0 16px;color:var(--muted)}
+.damc24224-profile-actions{display:flex;flex-wrap:wrap;gap:17px;font-weight:800;font-size:.9rem}
+.damc24224-profile-form{display:flex;flex-direction:column;gap:10px}
+.damc24224-profile-form>label{font-weight:800;margin-top:8px}
+.damc24224-profile-form>label small{font-weight:400;color:var(--muted)}
+.damc24224-profile-form input:not([type]),.damc24224-profile-form input[type=text]{min-height:52px}
+.damc24224-avatar-pick{border:0;padding:10px 0;margin:0}
+.damc24224-avatar-pick legend{font-weight:850;margin-bottom:8px}
+.damc24224-avatar-pick>div{display:flex;flex-wrap:wrap;gap:10px}
+.damc24224-avatar-pick label{cursor:pointer}
+.damc24224-avatar-pick input{position:absolute;opacity:0;width:1px;height:1px}
+.damc24224-avatar-pick label span{display:grid;place-items:center;width:52px;height:52px;border-radius:15px;border:2px solid var(--d24-border);background:var(--surface-2);font-size:1.45rem;transition:border-color .2s ease,transform .2s ease}
+.damc24224-avatar-pick input:checked+span,.damc24224-avatar-pick input:focus-visible+span{border-color:var(--accent);outline:2px solid var(--d24-glow)}
+.damc24224-avatar-pick label:hover span{transform:translateY(-2px)}
+.damc24224-checkbox{display:flex;align-items:flex-start;gap:12px;cursor:pointer;border:1px solid var(--d24-border);border-radius:16px;background:var(--surface-2);padding:18px;margin-top:9px!important}
+.damc24224-checkbox input{accent-color:var(--accent);width:20px;height:20px;flex:none;margin-top:3px}
+.damc24224-checkbox span{display:grid;gap:5px}
+.damc24224-checkbox small{font-size:.83rem;line-height:1.5;color:var(--muted);font-weight:400}
+.damc24224-form-actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:8px}
+.damc24224-muted-note{font-size:.82rem;color:var(--muted);margin:7px 0 0}
+.damc24224-success{max-width:760px;padding:15px;border-radius:12px;border:1px solid #5ebf8c;color:var(--text);background:var(--surface)}
+.damc24224-pagination{display:flex;align-items:center;gap:18px;justify-content:center;margin:28px 0}
+.damc24224-pagination a{font-weight:750}
+.damc24224-community-links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.damc24224-community-links a{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--d24-border);border-radius:11px;padding:10px 12px;font-size:.87rem;font-weight:750;background:var(--d24-card)}
+@media(max-width:900px){.damc24224-member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.damc24224-page{padding-top:35px}.damc24224-hero{align-items:stretch;flex-direction:column}.damc24224-hero h1{font-size:clamp(2rem,8vw,2.85rem)}.damc24224-chat-toolbar{padding:15px;flex-direction:column;gap:5px;align-items:flex-start}.damc24224-messages{height:52vh;min-height:280px;padding:18px 12px}.damc24224-chat-compose{padding:15px}.damc24224-chat-input-row{flex-direction:column}.damc24224-chat-input-row button{align-self:stretch}.damc24224-chat-guest{align-items:stretch;flex-direction:column}.damc24224-member-grid{grid-template-columns:1fr}.damc24224-profile-panel{flex-direction:column;align-items:flex-start}.damc24224-bubble-content{padding:11px 13px}.damc24224-breadcrumb{margin-bottom:18px}}
+@media(prefers-reduced-motion:reduce){.damc24224-page *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

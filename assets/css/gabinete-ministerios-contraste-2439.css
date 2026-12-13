@@ -1,0 +1,96 @@
+/* D.A.M.C Web v2.43.9 — Contraste para TODAS las páginas de ministerios.
+   Solo se carga desde page-gabinete-ministerio-2046.php.
+   El hero es azul oscuro: los títulos, texto, migas y botones necesitan tonos claros.
+   No altera la portada del Gabinete, el login, wp-admin ni el modo oscuro global. */
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-pro {
+  color: #eef5ff !important;
+  background: radial-gradient(circle at 82% 20%, rgba(58,127,230,.24), transparent 33%),
+              linear-gradient(135deg,#061426 0%,#0a2342 67%,#07182d 100%) !important;
+  border-bottom-color: rgba(158,192,243,.21) !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-pro h1 {
+  color: #f6f9ff !important;
+  text-shadow: 0 6px 28px rgba(0,0,0,.23) !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-pro p {
+  color: #cad9ec !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-pro .cab2046-ministry-eyebrow {
+  color: #9ecbff !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-pro .cab2046-breadcrumb {
+  color: #b6cbe4 !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-pro .cab2046-breadcrumb a {
+  color: #b9daff !important;
+  text-decoration-color: rgba(185,218,255,.65) !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-pro .cab2046-breadcrumb strong {
+  color: #f6f9ff !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-actions .cab2046-btn-primary {
+  color: #10243d !important;
+  background: linear-gradient(180deg,#fff 0%,#ebf2fb 100%) !important;
+  border: 1px solid rgba(255,255,255,.88) !important;
+  text-decoration: none !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-actions .cab2046-btn-ghost {
+  color: #f0f6ff !important;
+  border: 1px solid rgba(183,215,255,.55) !important;
+  background: rgba(126,170,229,.12) !important;
+  text-decoration: none !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-actions .cab2046-btn-ghost:hover,
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-actions .cab2046-btn-ghost:focus-visible {
+  color: #fff !important;
+  border-color: #bfdcff !important;
+  background: rgba(124,183,255,.23) !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-actions a:focus-visible,
+body.cab2046-page.cab2046-ministry-page .cab2046-breadcrumb a:focus-visible {
+  outline: 3px solid #a5d4ff !important;
+  outline-offset: 4px;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-grid > aside {
+  color: #f0f6ff !important;
+  background: rgba(155,193,255,.08) !important;
+  border-color: rgba(168,207,255,.36) !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-grid > aside small,
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-grid > aside span {
+  color: #c0d6f2 !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-grid > aside strong {
+  color: #d3e7ff !important;
+}
+/* La mitad inferior es clara: conservar tipografía oscura y textos legibles. */
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-content {
+  color: #142a45 !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-summary article {
+  background: #fff !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-summary article > strong,
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-detail h2 {
+  color: #122d50 !important;
+}
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-summary article > p,
+body.cab2046-page.cab2046-ministry-page .cab2046-ministry-detail > div > p {
+  color: #4d627c !important;
+}
+@media (max-width: 700px) {
+  body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-pro h1 {
+    font-size: clamp(2.65rem, 10.5vw, 4.6rem) !important;
+    overflow-wrap: anywhere;
+  }
+  body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-actions a {
+    min-width: 0;
+    flex: 1 1 165px;
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.cab2046-page.cab2046-ministry-page .cab2046-ministry-hero-actions a {
+    transition: none !important;
+  }
+}

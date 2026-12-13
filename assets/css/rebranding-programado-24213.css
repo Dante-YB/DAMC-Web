@@ -1,0 +1,795 @@
+/* v2.42.14 — Aviso de cambio de marca: reloj animado en la web publica.
+ * Aislado bajo .damc-rebrand-banner; no afecta login, admin ni menu. */
+.damc-rebrand-banner {
+  position:relative; z-index:20; isolation:isolate; overflow:hidden;
+  color:#edf7ff;
+  background:linear-gradient(112deg,#0a152c 0%,#173d65 59%,#112441 100%);
+  border-block:1px solid rgba(181,214,255,.25);
+  box-shadow:0 7px 30px rgba(8,18,40,.14);
+}
+.damc-rebrand-banner[hidden] { display:none!important; }
+.damc-rebrand-banner::before {
+  content:""; pointer-events:none; position:absolute; inset:0;
+  background:radial-gradient(circle at 75% 10%,rgba(155,215,255,.12),transparent 39%);
+  z-index:-1;
+}
+.damc-rebrand-inner {
+  max-width:1250px; margin:0 auto;
+  padding:12px clamp(16px,3vw,38px);
+  display:flex; align-items:center; gap:14px;
+}
+.damc-rebrand-graphic {
+  position:relative; display:grid; place-items:center; flex:0 0 44px; height:44px;
+  border:1px solid rgba(255,255,255,.42); border-radius:15px;
+  background:linear-gradient(145deg,rgba(255,255,255,.28),rgba(255,255,255,.06));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 0 rgba(110,194,255,0);
+  font-weight:900; font-size:21px;
+  animation:damc-rebrand-logo-breathe 5s ease-in-out infinite;
+}
+.damc-rebrand-copy { display:grid; gap:2px; min-width:0; }
+.damc-rebrand-overline {
+  font-size:10px; font-weight:800; letter-spacing:.13em;
+  text-transform:uppercase; color:#b4ddff;
+}
+.damc-rebrand-copy strong { font-size:clamp(13px,1.65vw,17px); line-height:1.3; }
+.damc-rebrand-date { font-size:12px; line-height:1.5; color:#c5dcf3; }
+
+/* Tarjeta de cuenta regresiva: dias + reloj HH:MM:SS. */
+.damc-rebrand-timer {
+  position:relative; overflow:hidden;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:4px; margin-left:auto; flex-shrink:0; min-width:220px;
+  padding:8px 14px 10px; border-radius:18px; text-align:center;
+  border:1px solid rgba(223,240,255,.32);
+  background:linear-gradient(145deg,rgba(255,255,255,.17),rgba(175,219,255,.045));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 5px 25px rgba(0,0,0,.12);
+  -webkit-backdrop-filter:blur(14px) saturate(155%);
+  backdrop-filter:blur(14px) saturate(155%);
+}
+.damc-rebrand-timer::before {
+  content:""; position:absolute; pointer-events:none;
+  width:70%; height:170%; top:-35%; left:-85%; transform:rotate(24deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.13),transparent);
+  animation:damc-rebrand-shimmer 9s ease-in-out infinite;
+}
+.damc-rebrand-days-line { display:flex; align-items:baseline; gap:5px; }
+.damc-rebrand-days-line strong {
+  color:#fff; font-size:25px; font-weight:850; letter-spacing:.015em;
+  font-variant-numeric:tabular-nums; line-height:1.05;
+}
+.damc-rebrand-days-line > span { font-size:11px; color:#d9ebff; }
+.damc-rebrand-clock {
+  display:flex; align-items:center; gap:5px; font-variant-numeric:tabular-nums;
+  font-size:14px; line-height:1; font-weight:750; letter-spacing:.04em;
+  color:#fff;
+}
+.damc-rebrand-clock-unit { display:flex; align-items:baseline; gap:2px; }
+.damc-rebrand-clock-unit small {
+  font-size:9px; font-weight:650; letter-spacing:0; color:#b9dcfb;
+}
+.damc-rebrand-clock-separator { color:#99d3ff; opacity:.85; animation:damc-rebrand-blink 1s steps(2,end) infinite; }
+.damc-rebrand-digit-flip { display:inline-block; animation:damc-rebrand-digit-enter .38s cubic-bezier(.2,.8,.24,1) both; }
+
+/* Esta barra mide el tramo del dia actual, hasta descontar otro dia entero. */
+.damc-rebrand-progress {
+  width:100%; height:3px; margin-top:4px; overflow:hidden;
+  border-radius:99px; background:rgba(223,240,255,.17);
+}
+.damc-rebrand-progress > span {
+  display:block; width:0; height:100%; border-radius:inherit;
+  background:linear-gradient(90deg,#6bacff,#e2f8ff 70%,#7cddff);
+  box-shadow:0 0 8px rgba(143,223,255,.62);
+  transition:width .6s linear;
+}
+@keyframes damc-rebrand-digit-enter {
+  0% { transform:translateY(6px); opacity:.35; filter:blur(2px); }
+  100% { transform:translateY(0); opacity:1; filter:blur(0); }
+}
+@keyframes damc-rebrand-blink { 0%,49%{opacity:.88} 50%,100%{opacity:.28} }
+@keyframes damc-rebrand-logo-breathe {
+  0%,100% { box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 0 0 rgba(110,194,255,0); }
+  50% { box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 0 5px rgba(110,194,255,.08); }
+}
+@keyframes damc-rebrand-shimmer {
+  0%,60% { left:-85%; } 100% { left:155%; }
+}
+@media (max-width:700px) {
+  .damc-rebrand-inner { padding:10px 13px; gap:10px; }
+  .damc-rebrand-graphic { flex-basis:34px; height:34px; border-radius:11px; font-size:17px; }
+  .damc-rebrand-copy strong { font-size:12px; }
+  .damc-rebrand-date { font-size:10px; }
+  .damc-rebrand-timer { min-width:115px; border-radius:13px; padding:7px 8px 8px; }
+  .damc-rebrand-days-line strong { font-size:20px; }
+  .damc-rebrand-days-line > span { font-size:9px; }
+  .damc-rebrand-clock { font-size:11px; gap:3px; }
+  .damc-rebrand-clock-unit small { font-size:8px; }
+}
+@media (max-width:420px) {
+  .damc-rebrand-inner { flex-wrap:wrap; }
+  .damc-rebrand-copy { flex:1 1 calc(100% - 52px); }
+  .damc-rebrand-timer { width:100%; min-width:0; margin-left:0; flex-direction:row; justify-content:center; gap:12px; flex-wrap:wrap; }
+  .damc-rebrand-progress { flex-basis:100%; margin-top:0; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .damc-rebrand-banner *, .damc-rebrand-banner::before,
+  .damc-rebrand-banner *::before, .damc-rebrand-banner *::after {
+    transition:none!important; animation:none!important;
+  }
+}
+
+
+/* ─────────────────────────────────────────────────────────────────────────
+   D.A.M.C Web 2.42.15 • Animaciones ultra para la cuenta regresiva publica
+   Transforms y opacity por defecto para mantener fluidez en PC y moviles.
+   TODO queda limitado a .damc-rebrand-banner (sin login, admin ni menu).
+   ───────────────────────────────────────────────────────────────────────── */
+.damc-rebrand-banner {
+  background:linear-gradient(117deg,#08152d 0%,#123253 45%,#1b4068 66%,#0c1c39 100%);
+  background-size:180% 180%;
+  animation:damc-rebrand-aurora 16s ease-in-out infinite alternate;
+  box-shadow:0 12px 36px rgba(4,16,38,.22),inset 0 -1px 0 rgba(145,207,255,.09);
+}
+.damc-rebrand-banner::before {
+  z-index:0; opacity:.82;
+  background:
+    radial-gradient(circle at 24% 50%,rgba(72,165,255,.11),transparent 33%),
+    radial-gradient(circle at 77% 30%,rgba(145,210,255,.18),transparent 33%);
+  animation:damc-rebrand-halo-drift 12s ease-in-out infinite alternate;
+}
+.damc-rebrand-banner::after {
+  content:""; position:absolute; z-index:0; pointer-events:none;
+  left:-70%; top:0; bottom:0; width:65%;
+  background:linear-gradient(90deg,transparent,rgba(203,234,255,.075),transparent);
+  transform:skewX(-16deg) translate3d(0,0,0);
+  animation:damc-rebrand-wide-sheen 17s ease-in-out infinite;
+}
+.damc-rebrand-inner { position:relative; z-index:2; }
+/* Destellos ambientales sutiles; ocultos a lectores de pantalla. */
+.damc-rebrand-sparks { position:absolute; z-index:1; inset:0; pointer-events:none; overflow:hidden; }
+.damc-rebrand-sparks > span {
+  position:absolute; display:block; width:4px; height:4px; border-radius:50%;
+  background:#d9f4ff;
+  box-shadow:0 0 9px 2px rgba(130,213,255,.47);
+  opacity:0;
+  animation:damc-rebrand-spark-float 8s ease-in-out infinite;
+}
+.damc-rebrand-sparks > span:nth-child(1) { left:15%; top:85%; animation-delay:-1s; }
+.damc-rebrand-sparks > span:nth-child(2) { left:38%; top:74%; width:3px; height:3px; animation-delay:-4s; animation-duration:11s; }
+.damc-rebrand-sparks > span:nth-child(3) { left:64%; top:84%; animation-delay:-6s; animation-duration:9s; }
+.damc-rebrand-sparks > span:nth-child(4) { left:84%; top:92%; width:3px; height:3px; animation-delay:-3s; animation-duration:12s; }
+.damc-rebrand-sparks > span:nth-child(5) { left:95%; top:79%; animation-delay:-5s; animation-duration:10s; }
+/* Logo con halo circular y reflejo orbital. */
+.damc-rebrand-graphic { isolation:isolate; overflow:visible; transform:translateZ(0); }
+.damc-rebrand-graphic::before {
+  content:""; position:absolute; z-index:-1; inset:-5px; border-radius:20px;
+  border:1px solid rgba(175,224,255,.38);
+  box-shadow:0 0 13px rgba(96,177,255,.12);
+  animation:damc-rebrand-orbit 5.5s ease-in-out infinite;
+}
+.damc-rebrand-graphic::after {
+  content:""; position:absolute; inset:0; border-radius:inherit;
+  background:linear-gradient(120deg,transparent 22%,rgba(255,255,255,.17) 50%,transparent 72%);
+  background-size:220% 100%;
+  animation:damc-rebrand-mark-sheen 7s ease-in-out infinite;
+  pointer-events:none;
+}
+/* Pequeño resplandor de titular sin alterar el contenido. */
+.damc-rebrand-overline {
+  background:linear-gradient(95deg,#b9dfff 0%,#fff 48%,#a1d5ff 100%);
+  background-size:200% 100%;
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  animation:damc-rebrand-title-glow 8s ease-in-out infinite alternate;
+}
+.damc-rebrand-copy strong { text-shadow:0 0 16px rgba(143,202,255,.07); }
+/* Vidrio con relieves; la tarjeta nunca se mueve constantemente. */
+.damc-rebrand-timer {
+  isolation:isolate; overflow:hidden; perspective:700px;
+  border-color:rgba(214,241,255,.48);
+  background:linear-gradient(138deg,rgba(245,253,255,.2),rgba(162,220,255,.075) 53%,rgba(238,249,255,.15));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 -1px 0 rgba(163,216,255,.12),
+             0 7px 27px rgba(0,9,33,.15),0 0 20px rgba(98,176,255,.08);
+  transition:transform .38s ease,border-color .38s ease,box-shadow .38s ease;
+}
+.damc-rebrand-timer::after {
+  content:""; position:absolute; z-index:-1; inset:-42%; pointer-events:none;
+  background:conic-gradient(from 0deg,transparent,rgba(192,231,255,.1),transparent 28%,transparent 75%,rgba(194,230,255,.09),transparent);
+  animation:damc-rebrand-prism-rotate 18s linear infinite;
+}
+@media(hover:hover) and (pointer:fine) {
+  .damc-rebrand-timer:hover {
+    transform:translateY(-2px) scale(1.012);
+    border-color:rgba(239,252,255,.78);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.43),0 11px 35px rgba(0,9,33,.23),0 0 24px rgba(135,215,255,.2);
+  }
+}
+.damc-rebrand-days-line strong,
+.damc-rebrand-clock-unit b {
+  display:inline-block; backface-visibility:hidden;
+  transform-origin:center center;
+  font-variant-numeric:tabular-nums;
+}
+.damc-rebrand-days-line strong {
+  text-shadow:0 0 17px rgba(170,224,255,.25);
+}
+.damc-rebrand-clock-unit {
+  align-items:center; border:1px solid rgba(224,242,255,.12);
+  border-radius:7px; padding:3px 4px;
+  background:linear-gradient(145deg,rgba(0,20,50,.18),rgba(230,248,255,.07));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.095);
+}
+.damc-rebrand-clock-unit:last-child {
+  border-color:rgba(160,220,255,.22);
+  background:linear-gradient(145deg,rgba(25,96,160,.22),rgba(230,248,255,.08));
+}
+/* Giro 3D ligero al cambiar cada cifra; no mueve el resto de la cabecera. */
+.damc-rebrand-digit-flip {
+  animation:damc-rebrand-flip3d .55s cubic-bezier(.16,.9,.2,1) both;
+  transform-origin:50% 70%;
+  will-change:transform,opacity;
+}
+/* Flash puntual sobre los segundos, una vez por tick. */
+.damc-rebrand-second-bump {
+  animation:damc-rebrand-second-flash .48s ease-out both;
+}
+.damc-rebrand-clock-separator {
+  animation:damc-rebrand-colon-heartbeat 1s ease-in-out infinite;
+}
+.damc-rebrand-progress {
+  position:relative; height:4px;
+  border:1px solid rgba(215,236,255,.07);
+  box-shadow:inset 0 1px 5px rgba(0,10,40,.3);
+}
+.damc-rebrand-progress > span {
+  position:relative; overflow:visible;
+  background:linear-gradient(90deg,#509afa,#d7f7ff 65%,#6ce5ff);
+  box-shadow:0 0 12px rgba(145,228,255,.7);
+}
+.damc-rebrand-progress > span::after {
+  content:""; position:absolute; right:-3px; top:50%; width:7px; height:7px;
+  transform:translateY(-50%); border-radius:50%; background:#f0fdff;
+  box-shadow:0 0 8px 3px rgba(147,234,255,.72);
+  animation:damc-rebrand-progress-spark 2s ease-in-out infinite;
+}
+/* Al llegar a las ultimas 24 horas, la tarjeta anuncia el gran dia sin alarmas. */
+.damc-rebrand-banner.damc-rebrand-near .damc-rebrand-timer {
+  border-color:rgba(241,209,148,.54);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 30px rgba(157,113,45,.17),0 0 16px rgba(255,206,120,.13);
+}
+.damc-rebrand-banner.damc-rebrand-near .damc-rebrand-days-line strong {
+  color:#ffe4a7; text-shadow:0 0 18px rgba(255,216,150,.28);
+}
+.damc-rebrand-banner.damc-rebrand-last-hour .damc-rebrand-days-line strong {
+  animation:damc-rebrand-last-glow 2.5s ease-in-out infinite;
+}
+@keyframes damc-rebrand-aurora {from{background-position:0% 50%}to{background-position:100% 50%}}
+@keyframes damc-rebrand-halo-drift {from{transform:translate3d(-2%,0,0) scale(1)}to{transform:translate3d(2%,0,0) scale(1.08)}}
+@keyframes damc-rebrand-wide-sheen {0%,58%{left:-70%;opacity:0}66%{opacity:1}90%,100%{left:130%;opacity:0}}
+@keyframes damc-rebrand-spark-float {0%,100%{opacity:0;transform:translate3d(0,0,0) scale(.6)}35%{opacity:.52}70%{opacity:.12;transform:translate3d(15px,-24px,0) scale(1.3)}}
+@keyframes damc-rebrand-orbit {0%,100%{transform:rotate(-9deg) scale(.99);opacity:.42}50%{transform:rotate(9deg) scale(1.06);opacity:1}}
+@keyframes damc-rebrand-mark-sheen {0%,55%{background-position:210% 0}100%{background-position:-210% 0}}
+@keyframes damc-rebrand-title-glow {from{background-position:0% 50%}to{background-position:100% 50%}}
+@keyframes damc-rebrand-prism-rotate {to{transform:rotate(360deg)}}
+@keyframes damc-rebrand-flip3d {
+  0%{transform:perspective(650px) rotateX(-58deg) translateY(4px);opacity:.3;filter:blur(2px)}
+  55%{transform:perspective(650px) rotateX(9deg) translateY(-1px);opacity:1;filter:blur(0)}
+  100%{transform:perspective(650px) rotateX(0) translateY(0);opacity:1;filter:blur(0)}
+}
+@keyframes damc-rebrand-second-flash {
+  0%{filter:brightness(1.9);text-shadow:0 0 11px rgba(205,248,255,.9)}
+  100%{filter:brightness(1);text-shadow:none}
+}
+@keyframes damc-rebrand-colon-heartbeat {0%,100%{opacity:.95;transform:scale(1)}48%{opacity:.32;transform:scale(.83)}}
+@keyframes damc-rebrand-progress-spark {0%,100%{opacity:.55;box-shadow:0 0 4px 1px rgba(147,234,255,.5)}50%{opacity:1;box-shadow:0 0 10px 4px rgba(147,234,255,.75)}}
+@keyframes damc-rebrand-last-glow {0%,100%{text-shadow:0 0 7px rgba(255,220,159,.3)}50%{text-shadow:0 0 20px rgba(255,220,159,.72)}}
+@media(max-width:700px) {
+  .damc-rebrand-graphic::before { inset:-3px;border-radius:15px; }
+  .damc-rebrand-clock-unit { padding:2px 3px; }
+  .damc-rebrand-sparks > span:nth-child(n+4) { display:none; }
+  .damc-rebrand-banner::after { display:none; }
+  .damc-rebrand-timer::after { animation-duration:28s; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .damc-rebrand-banner,.damc-rebrand-banner::after,
+  .damc-rebrand-banner .damc-rebrand-graphic::before,
+  .damc-rebrand-banner .damc-rebrand-overline,
+  .damc-rebrand-banner .damc-rebrand-last-hour .damc-rebrand-days-line strong {
+    animation:none!important;transition:none!important;
+  }
+  .damc-rebrand-banner .damc-rebrand-sparks {display:none!important;}
+  .damc-rebrand-banner .damc-rebrand-digit-flip,
+  .damc-rebrand-banner .damc-rebrand-second-bump {
+    animation:none!important;filter:none!important;transform:none!important;
+  }
+}
+
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   v2.42.16 · Cinematic Countdown Pro · ONLY PUBLIC REBRANDING NOTICE
+   Aurora / depth / ghost number trails / energy orbit / soft glass / a11y.
+   All new selectors anchored to .damc-rebrand-banner. No external assets.
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.damc-rebrand-banner {
+  --damc-rebrand-phase:0deg;
+  background:linear-gradient(117deg,#070f26 0%,#103357 35%,#0c2449 67%,#111a38 100%);
+  background-size:210% 210%;
+  animation:damc-rebrand-aurora 18s ease-in-out infinite alternate;
+  box-shadow:inset 0 1px 0 rgba(198,231,255,.25),inset 0 -1px 0 rgba(151,222,255,.14),0 13px 43px rgba(8,25,55,.28);
+}
+.damc-rebrand-banner::before {
+  background:
+     radial-gradient(ellipse at 22% 65%,rgba(26,155,255,.20),transparent 41%),
+     radial-gradient(ellipse at 75% 26%,rgba(125,104,255,.20),transparent 39%),
+     radial-gradient(ellipse at 65% 112%,rgba(80,218,243,.12),transparent 55%);
+}
+.damc-rebrand-cinema {position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;}
+.damc-rebrand-cinema i {position:absolute;display:block;pointer-events:none;}
+/* Coloured caustics: low-opacity light travels over glass, never obscures text. */
+.damc-rebrand-cinema i:nth-child(1) {
+  left:-20%;top:-125%;width:65%;height:260%;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(100,204,255,.11),transparent 63%);
+  animation:damc-cine-glow-a 23s ease-in-out infinite alternate;
+}
+.damc-rebrand-cinema i:nth-child(2) {
+  right:-15%;top:-95%;width:64%;height:245%;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(179,125,255,.12),transparent 65%);
+  animation:damc-cine-glow-b 26s ease-in-out infinite alternate;
+}
+/* Thin travelling glass glint. */
+.damc-rebrand-cinema i:nth-child(3) {
+  top:-50%;left:-28%;width:12%;height:200%;transform:skew(-28deg);
+  background:linear-gradient(90deg,transparent,rgba(225,249,255,.095),transparent);
+  animation:damc-cine-scan 13s ease-in-out infinite;
+}
+/* Delicate line travelling along the bottom edge. */
+.damc-rebrand-cinema i:nth-child(4) {
+  left:0;bottom:0;height:1px;width:42%;
+  background:linear-gradient(90deg,transparent,rgba(118,231,255,.78),rgba(200,233,255,.4),transparent);
+  box-shadow:0 -1px 10px rgba(94,206,255,.45);
+  animation:damc-cine-line 9s ease-in-out infinite alternate;
+}
+.damc-rebrand-sparks>span {animation-name:damc-cine-spark;}
+.damc-rebrand-sparks>span:nth-child(6){left:48%;top:40%;width:2px;height:2px;animation-delay:-7s;animation-duration:11s;}
+.damc-rebrand-sparks>span:nth-child(7){left:72%;top:76%;width:2px;height:2px;animation-delay:-2s;animation-duration:13s;}
+.damc-rebrand-sparks>span:nth-child(8){left:28%;top:46%;width:2px;height:2px;animation-delay:-9s;animation-duration:12s;}
+.damc-rebrand-inner {padding-block:16px;gap:18px;}
+/* Brand icon + precise daily countdown ring. */
+.damc-rebrand-banner .damc-rebrand-graphic {
+  flex-basis:50px;height:50px;border-radius:17px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 7px 26px rgba(0,4,28,.19),0 0 18px rgba(94,196,255,.12);
+}
+.damc-rebrand-banner .damc-rebrand-graphic-letter {position:relative;z-index:2;letter-spacing:.025em;text-shadow:0 2px 8px rgba(147,219,255,.45);}
+.damc-rebrand-banner .damc-rebrand-graphic-ring {
+  position:absolute;pointer-events:none;inset:-7px;border-radius:23px;
+  background:conic-gradient(from -90deg,rgba(163,233,255,.94) 0deg,rgba(102,156,255,.9) var(--damc-rebrand-phase),rgba(166,211,255,.12) var(--damc-rebrand-phase),rgba(166,211,255,.12) 360deg);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1.6px));
+  mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1.6px));
+  box-shadow:0 0 15px rgba(138,222,255,.3);
+  filter:drop-shadow(0 0 3px rgba(144,212,255,.42));
+}
+.damc-rebrand-banner .damc-rebrand-overline {letter-spacing:.16em;}
+.damc-rebrand-banner .damc-rebrand-copy strong {
+  color:#f8fcff;font-size:clamp(14px,1.75vw,19px);
+  letter-spacing:-.017em;text-wrap:balance;
+  text-shadow:0 0 20px rgba(204,236,255,.08),0 1px 1px rgba(0,0,0,.35);
+}
+.damc-rebrand-banner .damc-rebrand-date {color:#bcd8f2;}
+/* Glass timer becomes the focal point. Conserve typography at 320px width. */
+.damc-rebrand-banner .damc-rebrand-timer {
+  min-width:246px;padding:10px 18px 12px;border-radius:21px;gap:5px;
+  background:linear-gradient(132deg,rgba(236,248,255,.21),rgba(131,195,255,.08) 42%,rgba(190,171,255,.08) 100%);
+  border:1px solid rgba(215,245,255,.48);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.40),inset 0 -1px 0 rgba(151,208,255,.13),0 12px 38px rgba(2,11,33,.25),0 0 25px rgba(91,197,255,.10);
+  transition:transform .35s ease,box-shadow .35s ease;
+}
+.damc-rebrand-banner .damc-rebrand-timer-topline {
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  font-size:9px;font-weight:800;letter-spacing:.14em;color:#c8edff;
+}
+.damc-rebrand-banner .damc-rebrand-pulse-dot {
+  display:inline-block;width:5px;height:5px;flex:none;border-radius:50%;background:#70f0db;
+  box-shadow:0 0 0 2px rgba(99,238,208,.13),0 0 11px rgba(99,238,208,.7);
+  animation:damc-cine-live 2.4s ease-out infinite;
+}
+.damc-rebrand-banner .damc-rebrand-glass-flare {
+  position:absolute;pointer-events:none;inset:0;z-index:-1;border-radius:inherit;
+  background:radial-gradient(ellipse at 72% -22%,rgba(255,255,255,.25),transparent 55%);
+  animation:damc-cine-flare 8s ease-in-out infinite alternate;
+}
+.damc-rebrand-banner .damc-rebrand-days-line strong {font-size:30px;letter-spacing:-.022em;}
+.damc-rebrand-banner .damc-rebrand-days-line>span {font-weight:700;color:#dceeff;}
+.damc-rebrand-banner .damc-rebrand-clock {font-size:15px;gap:7px;}
+.damc-rebrand-banner .damc-rebrand-clock-unit {min-width:43px;justify-content:center;}
+.damc-rebrand-banner [data-rebrand-days],
+.damc-rebrand-banner [data-rebrand-hours],
+.damc-rebrand-banner [data-rebrand-minutes],
+.damc-rebrand-banner [data-rebrand-seconds] {position:relative;transform-style:preserve-3d;}
+/* Old digit glides out when a value rolls over. JS only supplies text in data-previous. */
+.damc-rebrand-banner .damc-rebrand-digit-flip[data-previous]::after {
+  content:attr(data-previous);position:absolute;inset:0;
+  color:#a7eaff;opacity:0;pointer-events:none;
+  animation:damc-cine-ghost .62s cubic-bezier(.21,.72,.3,1) both;
+}
+.damc-rebrand-banner .damc-rebrand-digit-flip {animation:damc-cine-digits .62s cubic-bezier(.16,.9,.26,1) both;}
+.damc-rebrand-banner .damc-rebrand-second-bump {animation:damc-cine-second .42s ease-out both;}
+.damc-rebrand-banner .damc-rebrand-progress {height:5px;border-radius:99px;margin-top:7px;}
+.damc-rebrand-banner .damc-rebrand-progress>span {
+   background:linear-gradient(90deg,#4688ff,#8fdafa 50%,#d7fffe 90%,#89f2ff);
+   box-shadow:0 0 12px rgba(122,220,255,.8);
+}
+.damc-rebrand-banner .damc-rebrand-progress>span::before {
+  content:"";position:absolute;inset:-1px;
+  background:linear-gradient(95deg,transparent 10%,rgba(255,255,255,.32) 55%,transparent 84%);
+  background-size:200% 100%;animation:damc-cine-energy 3s linear infinite;
+  border-radius:99px;
+}
+.damc-rebrand-banner.damc-rebrand-week .damc-rebrand-timer {
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 35px rgba(0,8,31,.24),0 0 26px rgba(77,207,255,.24);
+}
+.damc-rebrand-banner.damc-rebrand-near .damc-rebrand-pulse-dot {background:#ffe9a1;box-shadow:0 0 10px rgba(255,213,134,.78);}
+.damc-rebrand-banner.damc-rebrand-last-hour .damc-rebrand-timer {animation:damc-cine-finale 4s ease-in-out infinite;}
+/* Pauses ambient animations when the page is hidden; clock catches up on return. */
+.damc-rebrand-banner.damc-rebrand-paused *,
+.damc-rebrand-banner.damc-rebrand-paused::before,
+.damc-rebrand-banner.damc-rebrand-paused::after,
+.damc-rebrand-banner.damc-rebrand-paused *::before,
+.damc-rebrand-banner.damc-rebrand-paused *::after {animation-play-state:paused!important;}
+@keyframes damc-cine-glow-a {0%{transform:translate3d(-8%,0,0) scale(.9)}100%{transform:translate3d(35%,0,0) scale(1.16)}}
+@keyframes damc-cine-glow-b {0%{transform:translate3d(6%,0,0) scale(1.1)}100%{transform:translate3d(-32%,0,0) scale(.89)}}
+@keyframes damc-cine-scan {0%,30%{transform:translate3d(-30vw,0,0) skew(-28deg);opacity:0}45%{opacity:1}78%,100%{transform:translate3d(145vw,0,0) skew(-28deg);opacity:0}}
+@keyframes damc-cine-line {0%{transform:translate3d(-90%,0,0);opacity:.45}100%{transform:translate3d(250%,0,0);opacity:.93}}
+@keyframes damc-cine-spark {0%,100%{opacity:0;transform:translate3d(0,10px,0) scale(.4)}38%{opacity:.4;transform:translate3d(2px,-5px,0) scale(1.1)}72%{opacity:.08;transform:translate3d(-8px,-26px,0) scale(.75)}}
+@keyframes damc-cine-live {0%,100%{box-shadow:0 0 0 1px rgba(99,238,208,.18),0 0 8px rgba(99,238,208,.5)}48%{box-shadow:0 0 0 5px rgba(99,238,208,0),0 0 15px rgba(99,238,208,.75)}}
+@keyframes damc-cine-flare {0%{transform:translate3d(-8%,0,0);opacity:.48}100%{transform:translate3d(7%,2%,0);opacity:1}}
+@keyframes damc-cine-ghost {0%{opacity:.8;transform:perspective(550px) rotateX(0deg) translateY(0)}100%{opacity:0;transform:perspective(550px) rotateX(72deg) translateY(-14px);filter:blur(2px)}}
+@keyframes damc-cine-digits {0%{opacity:.4;transform:perspective(550px) rotateX(-74deg) translateY(8px);filter:blur(2px)}60%{opacity:1;transform:perspective(550px) rotateX(7deg) translateY(-1px);filter:blur(0)}100%{opacity:1;transform:perspective(550px) rotateX(0) translateY(0);filter:blur(0)}}
+@keyframes damc-cine-second {0%{box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 0 13px rgba(175,234,255,.49)}100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 0 0 rgba(0,0,0,0)}}
+@keyframes damc-cine-energy {0%{background-position:200% 0}100%{background-position:-200% 0}}
+@keyframes damc-cine-finale {0%,100%{border-color:rgba(248,220,149,.65)}50%{border-color:#ffe6a5;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 0 24px rgba(255,217,130,.27)}}
+@media (max-width:700px) {
+  .damc-rebrand-banner .damc-rebrand-inner{padding:12px 13px;gap:11px}
+  .damc-rebrand-banner .damc-rebrand-graphic{flex-basis:36px;height:36px;border-radius:11px}
+  .damc-rebrand-banner .damc-rebrand-graphic-ring{inset:-4px;border-radius:15px}
+  .damc-rebrand-banner .damc-rebrand-copy strong{font-size:12px}
+  .damc-rebrand-banner .damc-rebrand-timer{min-width:134px;padding:8px 9px 9px;border-radius:14px}
+  .damc-rebrand-banner .damc-rebrand-timer-topline{font-size:7px;letter-spacing:.07em}
+  .damc-rebrand-banner .damc-rebrand-days-line strong{font-size:22px}
+  .damc-rebrand-banner .damc-rebrand-clock{font-size:11px;gap:3px}
+  .damc-rebrand-banner .damc-rebrand-clock-unit{min-width:28px;padding:2px}
+  .damc-rebrand-banner .damc-rebrand-sparks>span:nth-child(n+4){display:none}
+  .damc-rebrand-banner .damc-rebrand-cinema i:nth-child(3){display:none}
+}
+@media (max-width:420px) {
+  .damc-rebrand-banner .damc-rebrand-inner{gap:12px}
+  .damc-rebrand-banner .damc-rebrand-timer{width:100%;min-width:0;flex-direction:column;gap:5px;margin-left:0}
+  .damc-rebrand-banner .damc-rebrand-days-line strong{font-size:29px}
+  .damc-rebrand-banner .damc-rebrand-clock{font-size:14px;gap:7px}
+  .damc-rebrand-banner .damc-rebrand-clock-unit{min-width:38px}
+}
+@media (prefers-contrast:more) {
+  .damc-rebrand-banner .damc-rebrand-timer{background:#122a4b;border:2px solid #e2f4ff}
+  .damc-rebrand-banner .damc-rebrand-date{color:#fff}
+  .damc-rebrand-banner .damc-rebrand-clock-unit small{color:#fff}
+}
+@media (prefers-reduced-motion:reduce) {
+  .damc-rebrand-banner,
+  .damc-rebrand-banner::before,.damc-rebrand-banner::after,
+  .damc-rebrand-banner *,
+  .damc-rebrand-banner *::before,.damc-rebrand-banner *::after {
+    animation:none!important;transition:none!important;
+  }
+  .damc-rebrand-banner .damc-rebrand-cinema,
+  .damc-rebrand-banner .damc-rebrand-sparks{display:none!important}
+  .damc-rebrand-banner .damc-rebrand-digit-flip[data-previous]::after{display:none!important}
+  .damc-rebrand-banner .damc-rebrand-pulse-dot{box-shadow:none}
+}
+
+
+/* ════════════════════════════════════════════════════════════════════════════
+   v2.42.17  ·  SIGNATURE COUNTDOWN PRO
+   Refined split-card clock / four conic-gauge dials / kinetic light accents.
+   Only the public rebrand notice. No styles applied to login/admin/menu.
+   ════════════════════════════════════════════════════════════════════════════ */
+.damc-rebrand-banner .damc-rebrand-timer-signature {
+  min-width:360px; width:min(100%,440px); max-width:440px;
+  border-radius:23px; padding:13px 16px 14px; gap:9px;
+  border:1px solid rgba(235,250,255,.46);
+  background:linear-gradient(150deg,rgba(236,250,255,.19) 0%,rgba(148,206,250,.10) 36%,rgba(91,140,226,.13) 100%);
+  -webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.42),inset 0 -1px 0 rgba(173,221,255,.1),0 18px 40px rgba(0,8,31,.26),0 0 22px rgba(68,162,241,.13);
+}
+.damc-rebrand-banner .damc-rebrand-timer-signature::after {
+  opacity:.34; animation-duration:30s;
+}
+.damc-rebrand-banner .damc-signature-topline,.damc-rebrand-banner .damc-signature-footer {
+  display:flex;align-items:center;justify-content:space-between;gap:9px;
+  width:100%;position:relative;z-index:2;
+  color:#cce9fc;text-transform:uppercase;font-weight:800;
+  font-size:9px;letter-spacing:.12em;line-height:1.5;
+}
+.damc-rebrand-banner .damc-signature-live {display:flex;align-items:center;gap:8px;white-space:nowrap;}
+.damc-rebrand-banner .damc-signature-phase {
+  display:inline-flex;justify-content:center;align-items:center;
+  border:1px solid rgba(155,221,255,.29);border-radius:99px;
+  padding:3px 9px;background:rgba(115,201,252,.10);color:#ecfaff;
+  text-align:center;line-height:1.2;letter-spacing:.085em;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.11);
+}
+.damc-rebrand-banner .damc-signature-grid {
+  position:relative;z-index:2;display:grid;width:100%;gap:8px;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
+.damc-rebrand-banner .damc-signature-unit {
+  position:relative;isolation:isolate;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;min-width:0;
+  border:1px solid rgba(185,222,255,.17);border-radius:15px;
+  min-height:69px;padding:9px 4px 8px;overflow:hidden;
+  background:linear-gradient(153deg,rgba(238,250,255,.19),rgba(149,202,255,.07) 46%,rgba(11,33,71,.10) 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 4px 16px rgba(5,18,46,.15);
+  transition:transform .25s ease,border-color .3s ease,background .3s ease;
+}
+/* Slim animated progress arcs painted behind each digit, with no canvas or JS particles. */
+.damc-rebrand-banner .damc-signature-unit::before {
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:conic-gradient(from -90deg,#82f4ff 0deg,#a2b9ff var(--damc-ring),rgba(171,223,255,.11) var(--damc-ring),rgba(171,223,255,.11) 360deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor; mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  mask-composite:exclude;padding:2px;opacity:.83;
+}
+.damc-rebrand-banner .damc-signature-unit::after {
+  content:"";position:absolute;inset:-150% -100%;pointer-events:none;
+  background:linear-gradient(100deg,transparent 42%,rgba(230,250,255,.17) 50%,transparent 58%);
+  transform:translate3d(-55%,0,0) rotate(14deg);
+  animation:damc-signature-glint 11s ease-in-out infinite;
+  animation-delay:-2s;
+}
+.damc-rebrand-banner .damc-signature-unit:nth-child(2)::after {animation-delay:-3.5s;}
+.damc-rebrand-banner .damc-signature-unit:nth-child(3)::after {animation-delay:-4.6s;}
+.damc-rebrand-banner .damc-signature-unit:nth-child(4)::after {animation-delay:-5.7s;}
+.damc-rebrand-banner .damc-signature-unit b {
+  position:relative;display:inline-block;z-index:1;color:#fff;font-size:27px;
+  font-weight:850;font-variant-numeric:tabular-nums;letter-spacing:-.045em;
+  line-height:1.12;text-shadow:0 2px 16px rgba(169,223,255,.21);
+}
+.damc-rebrand-banner .damc-signature-unit-days b {font-size:29px;}
+.damc-rebrand-banner .damc-signature-unit small {
+  position:relative;z-index:1;margin-top:5px;color:#cbdef3;
+  font-size:8px;font-weight:850;letter-spacing:.075em;line-height:1.1;
+}
+.damc-rebrand-banner .damc-signature-unit-seconds {
+  border-color:rgba(125,240,255,.41);
+  background:linear-gradient(142deg,rgba(154,238,255,.22),rgba(35,110,166,.17));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 4px 16px rgba(16,151,213,.14);
+}
+.damc-rebrand-banner .damc-signature-unit-seconds b {
+  color:#e7fcff;text-shadow:0 0 13px rgba(130,230,255,.42);
+}
+.damc-rebrand-banner .damc-signature-unit-seconds small {color:#d5f8ff;}
+.damc-rebrand-banner .damc-signature-unit-seconds.damc-rebrand-second-bump {
+  animation:damc-signature-sec-flash .65s ease-out;
+}
+.damc-rebrand-banner .damc-rebrand-digit-flip[data-previous]::after {
+  color:#c5f5ff;z-index:2;
+}
+.damc-rebrand-banner .damc-signature-footer {
+  color:#afcfe7;font-size:8px;letter-spacing:.10em;margin-top:2px;
+}
+.damc-rebrand-banner .damc-signature-percent {
+  color:#f0fcff;font-variant-numeric:tabular-nums;font-weight:900;
+}
+.damc-rebrand-banner .damc-rebrand-progress {margin-top:0;height:4px;border:1px solid rgba(207,239,255,.09);}
+.damc-rebrand-banner .damc-signature-bottom-glow {
+  position:absolute;left:22%;right:22%;bottom:-2px;height:2px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(165,245,255,.9),transparent);
+  box-shadow:0 0 12px 1px rgba(105,202,255,.5);animation:damc-signature-radiance 6s ease-in-out infinite;
+}
+.damc-rebrand-banner.damc-rebrand-near .damc-signature-phase {
+  color:#ffebc2;background:rgba(237,163,77,.13);border-color:rgba(255,214,143,.4);
+}
+.damc-rebrand-banner.damc-rebrand-last-hour .damc-signature-unit-seconds {
+  background:linear-gradient(150deg,rgba(255,225,155,.27),rgba(158,116,63,.13));
+  border-color:rgba(255,228,170,.7);
+}
+@media (hover:hover) and (pointer:fine) {
+  .damc-rebrand-banner .damc-signature-unit:hover {
+    transform:translateY(-3px);border-color:rgba(221,249,255,.62);
+  }
+  .damc-rebrand-banner .damc-rebrand-timer-signature:hover {
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 22px 50px rgba(1,9,36,.29),0 0 30px rgba(94,215,255,.13);
+  }
+}
+@keyframes damc-signature-glint {
+  0%,55%{transform:translate3d(-64%,0,0) rotate(14deg);opacity:0}
+  70%{opacity:.8}100%{transform:translate3d(65%,0,0) rotate(14deg);opacity:0}
+}
+@keyframes damc-signature-sec-flash {
+  0%{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 0 17px rgba(96,225,255,.53)}
+  100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 4px 16px rgba(16,151,213,.14)}
+}
+@keyframes damc-signature-radiance {
+  0%,100%{opacity:.42;transform:scaleX(.68)}50%{opacity:1;transform:scaleX(1.06)}
+}
+@media (max-width:1050px) {
+  .damc-rebrand-banner .damc-rebrand-inner {flex-wrap:wrap;}
+  .damc-rebrand-banner .damc-rebrand-timer-signature {flex:1 1 100%;width:100%;min-width:0;max-width:none;margin-left:0;}
+}
+@media (max-width:700px) {
+  .damc-rebrand-banner .damc-rebrand-inner {gap:12px;padding:12px 14px;}
+  .damc-rebrand-banner .damc-rebrand-timer-signature {padding:10px 11px 11px;border-radius:16px;gap:7px;flex-direction:column;}
+  .damc-rebrand-banner .damc-signature-topline {font-size:8px;letter-spacing:.08em;}
+  .damc-rebrand-banner .damc-signature-grid {gap:7px;}
+  .damc-rebrand-banner .damc-signature-unit {min-height:61px;border-radius:12px;padding:7px 3px;}
+  .damc-rebrand-banner .damc-signature-unit b {font-size:25px;}
+  .damc-rebrand-banner .damc-signature-unit-days b {font-size:27px;}
+  .damc-rebrand-banner .damc-signature-unit small {font-size:8px;letter-spacing:.03em;}
+}
+@media (max-width:380px) {
+  .damc-rebrand-banner .damc-signature-grid {gap:5px;}
+  .damc-rebrand-banner .damc-signature-unit {min-height:58px;}
+  .damc-rebrand-banner .damc-signature-unit b {font-size:23px;}
+  .damc-rebrand-banner .damc-signature-unit-days b {font-size:25px;}
+  .damc-rebrand-banner .damc-signature-unit small {font-size:7px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .damc-rebrand-banner .damc-signature-unit::after,
+  .damc-rebrand-banner .damc-signature-bottom-glow {animation:none!important;}
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════════
+   v2.42.18 · ORBITAL GLASS PRO — only the public rebrand notice.
+   An orbital day dial, three linear micro gauges, numeric motion, layered
+   reflections. No admin/login styling and no dependencies.
+   ═══════════════════════════════════════════════════════════════════════ */
+.damc-rebrand-banner .damc-rebrand-timer-orbit {
+  width:min(100%,485px); min-width:430px; max-width:485px;
+  padding:14px 17px 15px; border-radius:23px; gap:10px;
+  border:1px solid rgba(203,238,255,.43);
+  background:linear-gradient(118deg,rgba(199,235,255,.16) 0%,rgba(49,106,176,.10) 45%,rgba(179,232,255,.18) 100%);
+  -webkit-backdrop-filter:blur(24px) saturate(165%);backdrop-filter:blur(24px) saturate(165%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(160,218,255,.18),0 18px 40px rgba(1,11,36,.25),0 0 0 4px rgba(147,226,255,.035);
+}
+.damc-rebrand-banner .damc-rebrand-timer-orbit::after{animation-duration:32s;opacity:.3}
+.damc-rebrand-banner .damc-orbit-glare {
+  position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(123deg,rgba(255,255,255,.13),transparent 30%,transparent 68%,rgba(255,255,255,.055));
+  box-shadow:inset 0 0 25px rgba(176,226,255,.03);
+}
+.damc-rebrand-banner .damc-orbit-header,.damc-rebrand-banner .damc-orbit-bottom {
+  position:relative;z-index:3;display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;
+  color:#bfdbf2;font-size:9px;font-weight:800;letter-spacing:.1em;line-height:1.3;text-transform:uppercase;
+}
+.damc-rebrand-banner .damc-orbit-live {display:flex;align-items:center;gap:8px;white-space:nowrap}
+.damc-rebrand-banner .damc-orbit-live i {
+  display:inline-block;width:6px;height:6px;border-radius:50%;background:#82f6d8;
+  box-shadow:0 0 0 3px rgba(89,231,203,.09),0 0 12px rgba(108,247,206,.8);
+  animation:damc-orbit-signal 2.6s ease-in-out infinite;
+}
+.damc-rebrand-banner .damc-orbit-state {
+  background:rgba(173,225,255,.08);border:1px solid rgba(178,225,255,.18);border-radius:50px;
+  padding:4px 8px;color:#e0f5ff;font-size:8px;white-space:nowrap;
+}
+.damc-rebrand-banner .damc-orbit-stage {
+  position:relative;z-index:2;width:100%;display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:18px;
+}
+.damc-rebrand-banner .damc-orbit-core {
+  --orbit-line:rgba(171,238,255,.86);
+  position:relative;display:grid;place-items:center;aspect-ratio:1 / 1;width:132px;isolation:isolate;
+  background:conic-gradient(from -90deg,rgba(138,244,255,.91) 0deg,#97aeff var(--damc-ring),rgba(206,237,255,.13) var(--damc-ring) 360deg);
+  border-radius:50%;box-shadow:0 0 22px rgba(117,189,255,.16),inset 0 0 8px rgba(255,255,255,.08);
+  transition:filter .5s ease;
+}
+.damc-rebrand-banner .damc-orbit-core::before {
+  content:"";inset:5px;position:absolute;border-radius:50%;
+  background:radial-gradient(circle at 35% 25%,rgba(82,149,206,.41),#0b2142 65%,#071831 100%);
+  box-shadow:inset 0 1px 13px rgba(0,0,0,.25),inset 0 0 0 1px rgba(214,247,255,.16);
+}
+.damc-rebrand-banner .damc-orbit-core::after {
+  content:"";position:absolute;inset:-8px;border-radius:50%;pointer-events:none;
+  border:1px dashed rgba(169,234,255,.27);animation:damc-orbit-spin 38s linear infinite;
+}
+.damc-rebrand-banner .damc-orbit-runner {
+  position:absolute;inset:-7px;border-radius:50%;pointer-events:none;
+  animation:damc-orbit-spin 13s linear infinite;
+}
+.damc-rebrand-banner .damc-orbit-runner::before {
+  content:"";position:absolute;width:8px;height:8px;left:50%;top:-4px;transform:translateX(-50%);border-radius:50%;
+  background:#defdff;box-shadow:0 0 8px 2px rgba(92,210,255,.9),0 0 15px 6px rgba(74,159,241,.27);
+}
+.damc-rebrand-banner .damc-orbit-core-content {
+  z-index:1;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:1px;
+  width:100%;height:100%;font-variant-numeric:tabular-nums;
+}
+.damc-rebrand-banner .damc-orbit-core b {
+  display:inline-block;color:#f7fdff;font-size:clamp(36px,3vw,47px);font-weight:900;line-height:1;
+  letter-spacing:-.06em;text-shadow:0 0 18px rgba(133,219,255,.28);
+}
+.damc-rebrand-banner .damc-orbit-core small {
+  color:#b9deef;font-size:8px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;margin-top:6px;
+}
+.damc-rebrand-banner .damc-orbit-slots {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;min-width:0}
+.damc-rebrand-banner .damc-orbit-slot {
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  position:relative;min-width:0;min-height:92px;padding:11px 3px 15px;border-radius:14px;
+  border:1px solid rgba(197,231,255,.22);
+  background:linear-gradient(147deg,rgba(222,245,255,.18) 0%,rgba(129,185,250,.07) 70%,rgba(73,126,186,.13));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 5px 18px rgba(0,10,32,.12);
+  overflow:hidden;transition:transform .25s ease,border-color .25s ease;
+}
+.damc-rebrand-banner .damc-orbit-slot::after {
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.11) 45%,transparent 60%);
+  transform:translateX(-160%);animation:damc-orbit-sheen 10s ease-in-out infinite;
+}
+.damc-rebrand-banner .damc-orbit-slot:nth-child(2)::after {animation-delay:-3s}
+.damc-rebrand-banner .damc-orbit-slot:nth-child(3)::after {animation-delay:-6s}
+.damc-rebrand-banner .damc-orbit-slot b {
+  display:inline-block;position:relative;z-index:2;font-variant-numeric:tabular-nums;
+  font-size:28px;font-weight:850;line-height:1;letter-spacing:-.045em;color:#fff;
+}
+.damc-rebrand-banner .damc-orbit-mini-label {color:#bddaf0;font-size:8px;font-weight:850;letter-spacing:.095em;line-height:1.1;z-index:2}
+.damc-rebrand-banner .damc-orbit-mini-track {
+  position:absolute;left:9px;right:9px;bottom:8px;height:3px;border-radius:10px;
+  background:conic-gradient(from -90deg,#92e9ff 0deg,#92e9ff var(--damc-ring),rgba(210,241,255,.17) var(--damc-ring));
+  /* 4px progress indicator via dynamic width of a horizontal CSS-gradient bar. */
+  background:linear-gradient(90deg,rgba(196,239,255,.24),rgba(196,239,255,.24));
+  overflow:hidden;
+}
+.damc-rebrand-banner .damc-orbit-mini-track::before {
+  content:"";position:absolute;inset:0;background:linear-gradient(90deg,#66bfff,#a9f4ff);
+  transform:scaleX(var(--damc-fraction,0));transform-origin:left center;transition:transform .55s linear;
+  box-shadow:0 0 12px rgba(91,217,255,.65);
+}
+.damc-rebrand-banner .damc-orbit-slot-seconds {border-color:rgba(142,230,255,.43);background:linear-gradient(145deg,rgba(115,215,246,.25),rgba(33,89,167,.12))}
+.damc-rebrand-banner .damc-orbit-slot-seconds b {color:#e9fdff;text-shadow:0 0 14px rgba(102,217,255,.42)}
+.damc-rebrand-banner .damc-orbit-slot-seconds.damc-rebrand-second-bump {animation:damc-orbit-flash .65s ease-out both}
+.damc-rebrand-banner .damc-orbit-bottom {font-size:8px;letter-spacing:.115em}
+.damc-rebrand-banner .damc-orbit-percentage {font-variant-numeric:tabular-nums;color:#eafaff;font-weight:900}
+.damc-rebrand-banner .damc-orbit-progress {margin-top:-3px;height:4px;border-radius:99px}
+.damc-rebrand-banner .damc-orbit-progress>span {background:linear-gradient(90deg,#5ea7ff,#8ce2fb,#e1fcff)}
+.damc-rebrand-banner.damc-rebrand-near .damc-orbit-state {background:rgba(245,179,89,.17);border-color:rgba(254,205,117,.5);color:#ffe6bb}
+.damc-rebrand-banner.damc-rebrand-last-hour .damc-orbit-core {filter:drop-shadow(0 0 12px rgba(255,204,112,.4))}
+@media(hover:hover) and (pointer:fine) {
+  .damc-rebrand-banner .damc-orbit-slot:hover {transform:translateY(-3px);border-color:rgba(210,248,255,.57)}
+}
+@keyframes damc-orbit-spin {to{transform:rotate(360deg)}}
+@keyframes damc-orbit-signal {0%,100%{opacity:.62;box-shadow:0 0 0 3px rgba(89,231,203,.09),0 0 10px rgba(108,247,206,.55)}50%{opacity:1;box-shadow:0 0 0 5px rgba(89,231,203,.06),0 0 18px rgba(108,247,206,.75)}}
+@keyframes damc-orbit-sheen {0%,51%{transform:translateX(-160%)}83%,100%{transform:translateX(170%)}}
+@keyframes damc-orbit-flash {0%{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 22px rgba(123,234,255,.55)}100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 5px 18px rgba(0,10,32,.12)}}
+@media(max-width:1100px) {
+  .damc-rebrand-banner .damc-rebrand-inner{flex-wrap:wrap}
+  .damc-rebrand-banner .damc-rebrand-timer-orbit{width:100%;max-width:none;min-width:0;margin-left:0}
+}
+@media(max-width:700px) {
+  .damc-rebrand-banner .damc-rebrand-timer-orbit{padding:11px 12px 13px;border-radius:18px;gap:10px}
+  .damc-rebrand-banner .damc-orbit-stage{grid-template-columns:104px minmax(0,1fr);gap:12px}
+  .damc-rebrand-banner .damc-orbit-core{width:104px}
+  .damc-rebrand-banner .damc-orbit-core b{font-size:34px}
+  .damc-rebrand-banner .damc-orbit-core small{font-size:7px;letter-spacing:.08em}
+  .damc-rebrand-banner .damc-orbit-slots{gap:6px}
+  .damc-rebrand-banner .damc-orbit-slot{min-height:78px;padding:10px 2px 12px;border-radius:11px}
+  .damc-rebrand-banner .damc-orbit-slot b{font-size:23px}
+  .damc-rebrand-banner .damc-orbit-mini-label{font-size:7px;letter-spacing:.02em}
+}
+@media(max-width:370px) {
+  .damc-rebrand-banner .damc-orbit-stage{grid-template-columns:88px minmax(0,1fr);gap:8px}
+  .damc-rebrand-banner .damc-orbit-core{width:88px}
+  .damc-rebrand-banner .damc-orbit-core b{font-size:29px}
+  .damc-rebrand-banner .damc-orbit-core small{font-size:6px}
+  .damc-rebrand-banner .damc-orbit-slots{gap:4px}
+  .damc-rebrand-banner .damc-orbit-slot{padding:8px 1px 12px;min-height:74px}
+  .damc-rebrand-banner .damc-orbit-slot b{font-size:19px}
+  .damc-rebrand-banner .damc-orbit-mini-label{font-size:6px}
+  .damc-rebrand-banner .damc-orbit-header{font-size:8px;letter-spacing:.04em}
+  .damc-rebrand-banner .damc-orbit-state{font-size:7px;padding:3px 6px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .damc-rebrand-banner .damc-orbit-core::after,
+  .damc-rebrand-banner .damc-orbit-runner,
+  .damc-rebrand-banner .damc-orbit-slot::after,
+  .damc-rebrand-banner .damc-orbit-live i {animation:none!important}
+  .damc-rebrand-banner .damc-orbit-slot {transition:none!important}
+}
+
+/* 2.43.23 — aviso de cambio de dominio junto a la identidad */
+.damc-rebrand-banner .damc-rebrand-domain {display:flex;align-items:center;gap:5px;flex-wrap:wrap;color:#d5e7ff;font-weight:600;font-size:clamp(11px,1.1vw,14px);letter-spacing:.01em;margin-top:3px}
+.damc-rebrand-banner .damc-rebrand-domain strong {color:#fff;font-weight:800;word-break:break-word}

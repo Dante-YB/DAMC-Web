@@ -1,0 +1,255 @@
+/*
+ * D.A.M.C Web v2.46.7 — Executive Edition
+ * Refinamiento visual público, conservador y adaptable.
+ * No modifica plantillas, autenticación ni administración.
+ */
+:root{
+  --damc-executive-navy:#101d35;
+  --damc-executive-navy-2:#172945;
+  --damc-executive-gold:#c6a45b;
+  --damc-executive-gold-soft:rgba(198,164,91,.16);
+  --damc-executive-ink:#172238;
+  --damc-executive-shadow:0 18px 48px rgba(13,29,54,.10);
+}
+html:not([data-theme="dark"]) body{
+  background:linear-gradient(180deg,#f7f8fb 0%,#eef2f7 100%);
+}
+body .site-topbar{
+  background:var(--damc-executive-navy);
+  border-bottom:1px solid rgba(198,164,91,.34);
+}
+body .site-header,
+body header.site-header,
+body .main-header{
+  border-bottom:1px solid rgba(198,164,91,.24);
+  box-shadow:0 8px 28px rgba(12,27,49,.055);
+}
+body .site-brand,
+body .site-brand a,
+body .custom-logo-link{
+  letter-spacing:.015em;
+}
+body .site-nav a,
+body .primary-navigation a,
+body nav a{
+  transition:color .18s ease,background-color .18s ease,opacity .18s ease;
+}
+body .site-nav a:hover,
+body .primary-navigation a:hover{
+  color:var(--damc-executive-gold);
+}
+body .official-site-banner{
+  border-top-color:rgba(198,164,91,.28);
+  border-bottom-color:rgba(198,164,91,.28);
+}
+body .official-mini-mark{
+  border-color:rgba(198,164,91,.6);
+  color:#e0c27f;
+}
+body .official-site-help{color:#e0c27f}
+body .official-site-panel{background:#0d192c}
+body .official-site-item h2{letter-spacing:.01em}
+body main .container > h1,
+body main .container > .page-header h1{
+  letter-spacing:-.035em;
+}
+body main .card,
+body main .panel,
+body main .content-card,
+body main .feature-card,
+body main .service-card,
+body main .news-card,
+body main .profile-card{
+  border:1px solid rgba(26,47,77,.09);
+  border-radius:18px;
+  box-shadow:var(--damc-executive-shadow);
+}
+body main :is(button,.button,.btn,a.button,a.btn,input[type="submit"]){
+  transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease;
+}
+body main :is(button,.button,.btn,a.button,a.btn,input[type="submit"]):hover{
+  transform:translateY(-1px);
+}
+body main :is(button,.button,.btn,a.button,a.btn,input[type="submit"]):focus-visible{
+  outline:3px solid rgba(198,164,91,.55);
+  outline-offset:3px;
+}
+body .site-footer,
+body footer.site-footer{
+  border-top:1px solid rgba(198,164,91,.34);
+}
+body .footer-kicker,
+body .footer-nav-copy{
+  letter-spacing:.09em;
+  text-transform:uppercase;
+}
+@media (max-width:760px){
+  body .official-site-grid{gap:26px}
+  body main .container{width:min(100% - 28px, var(--max,1180px))}
+}
+@media (prefers-reduced-motion:reduce){
+  body main :is(button,.button,.btn,a.button,a.btn,input[type="submit"]),
+  body .site-nav a,body .primary-navigation a,body nav a{
+    transition:none;
+  }
+  body main :is(button,.button,.btn,a.button,a.btn,input[type="submit"]):hover{transform:none}
+}
+
+
+/* D.A.M.C Web v2.46.7 — Executive Premium refinement
+   Public presentation only; login/admin templates remain excluded by the existing enqueue guard. */
+:root{
+  --damc-premium-glass:rgba(255,255,255,.58);
+  --damc-premium-glass-dark:rgba(14,28,49,.62);
+  --damc-premium-gold:#c6a45b;
+  --damc-premium-aurora-blue:rgba(78,139,245,.13);
+  --damc-premium-aurora-violet:rgba(151,105,230,.10);
+}
+@media (prefers-reduced-motion:no-preference){
+  body:not(.page-template-page-login):not(.login-page){
+    background-image:
+      radial-gradient(ellipse at 9% 4%,var(--damc-premium-aurora-blue),transparent 40%),
+      radial-gradient(ellipse at 94% 18%,var(--damc-premium-aurora-violet),transparent 38%),
+      linear-gradient(180deg,#f7f9fc 0%,#edf2f8 100%);
+    background-attachment:fixed;
+  }
+}
+html[data-theme="dark"] body{
+  background-image:
+    radial-gradient(ellipse at 8% 5%,rgba(65,119,213,.15),transparent 43%),
+    radial-gradient(ellipse at 96% 16%,rgba(152,111,218,.10),transparent 42%),
+    linear-gradient(180deg,#07111f 0%,#091629 100%);
+  background-attachment:fixed;
+}
+body .site-header,
+body header.site-header,
+body .main-header,
+body .site-nav,
+body .primary-navigation{
+  -webkit-backdrop-filter:blur(22px) saturate(155%);
+  backdrop-filter:blur(22px) saturate(155%);
+}
+body main .card,
+body main .panel,
+body main .content-card,
+body main .home-explore-card,
+body main .damc-update-card,
+body main .feature-card,
+body main .english-info-card,
+body main .status-card{
+  border:1px solid rgba(160,184,215,.32);
+  box-shadow:0 12px 32px rgba(13,29,54,.07),inset 0 1px 0 rgba(255,255,255,.5);
+  transition:transform .26s cubic-bezier(.2,.8,.2,1),box-shadow .26s ease,border-color .26s ease;
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  body main .card:hover,
+  body main .panel:hover,
+  body main .content-card:hover,
+  body main .home-explore-card:hover,
+  body main .damc-update-card:hover,
+  body main .feature-card:hover,
+  body main .english-info-card:hover,
+  body main .status-card:hover{
+    transform:translateY(-3px);
+    border-color:rgba(198,164,91,.42);
+    box-shadow:0 18px 42px rgba(13,29,54,.11),inset 0 1px 0 rgba(255,255,255,.58);
+  }
+}
+body main .card,
+body main .panel,
+body main .content-card,
+body main .home-explore-card,
+body main .damc-update-card,
+body main .feature-card{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+body main .card::after,
+body main .panel::after,
+body main .content-card::after,
+body main .home-explore-card::after,
+body main .damc-update-card::after,
+body main .feature-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  border-radius:inherit;
+  opacity:.24;
+  background:linear-gradient(125deg,transparent 0%,rgba(255,255,255,.42) 38%,transparent 58%);
+  transform:translateX(-115%);
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  body main .card:hover::after,
+  body main .panel:hover::after,
+  body main .content-card:hover::after,
+  body main .home-explore-card:hover::after,
+  body main .damc-update-card:hover::after,
+  body main .feature-card:hover::after{
+    transform:translateX(115%);
+    transition:transform .75s ease;
+  }
+}
+body button:not(.damc-menu-toggle-pro),
+body .button,
+body a.button,
+body .btn,
+body input[type="submit"]{
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  body button:not(.damc-menu-toggle-pro):hover,
+  body .button:hover,
+  body a.button:hover,
+  body .btn:hover,
+  body input[type="submit"]:hover{
+    transform:translateY(-1px);
+    filter:saturate(1.04);
+  }
+}
+body button:active,
+body .button:active,
+body a.button:active,
+body .btn:active,
+body input[type="submit"]:active{
+  transform:translateY(1px) scale(.985);
+}
+body .site-nav a,
+body .primary-navigation a,
+body nav a{
+  border-radius:12px;
+}
+body .site-nav a:focus-visible,
+body .primary-navigation a:focus-visible,
+body nav a:focus-visible,
+body button:focus-visible,
+body a.button:focus-visible,
+body .btn:focus-visible{
+  outline:2px solid var(--damc-premium-gold);
+  outline-offset:3px;
+}
+@media (max-width:767px){
+  body main .card,
+  body main .panel,
+  body main .content-card,
+  body main .home-explore-card,
+  body main .damc-update-card,
+  body main .feature-card{
+    border-radius:min(22px,5vw);
+  }
+  body .site-header,
+  body header.site-header,
+  body .main-header{
+    -webkit-backdrop-filter:blur(14px) saturate(145%);
+    backdrop-filter:blur(14px) saturate(145%);
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  body *,body *::before,body *::after{
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
+}
