@@ -1,0 +1,18 @@
+D.A.M.C Web v2.42.26 — Mi MP4 destacado
+
+Base: 2.42.25.
+
+En /damc-tv/ se sustituyeron SOLO las tres tarjetas laterales «Señal», «Horario» y «Plataforma» por una tarjeta de video MP4. El reproductor principal permanece intacto.
+
+CONFIGURACIÓN
+1) WordPress → D.A.M.C Web → D.A.M.C TV.
+2) En «MP4 destacado (en lugar de las 3 tarjetas)» elige o sube tu video desde la biblioteca, o pega una URL directa que termine en .mp4.
+3) Opcional: escribe un título en «Título del video destacado».
+4) Pulsa «Guardar D.A.M.C TV».
+5) Entra a /damc-tv/ y reproduce el nuevo MP4.
+
+Si no eliges un MP4 destacado, se mostrará el MP4 principal ya configurado. Si tampoco existe, aparecerá una invitación para configurarlo. El video destacado no se reproduce automáticamente, evitando dos audios simultáneos.
+
+Sin cambios en /login/, recuperación de correo, sistema facial ni otras partes del panel administrativo. Conservadas encuestas, comunidad, chat, perfiles, menú Liquid Glass, Portada Ultra Premium y cuenta regresiva. No se reintrodujeron Temas Premium.
+
+Nota: MP4 es video reproducido por el navegador, no streaming en vivo real.

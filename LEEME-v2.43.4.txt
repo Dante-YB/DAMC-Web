@@ -1,0 +1,14 @@
+D.A.M.C Web v2.43.4 — Barra de identidad Premium
+
+Base: Horizon Studio v2.43.3.
+
+Cambios solo en el encabezado público:
+- Franja compacta con identidad D.A.M.C, desplegable con <details>.
+- Dos tarjetas: dominio configurado y explicación HTTPS.
+- Diseño Liquid Glass, adaptable a PC y móviles, teclado y movimiento reducido.
+- Sin controles de navegador falsos, ni afirmaciones de certificación de identidad o seguridad.
+- El encabezado original de la página /login/ se conserva.
+
+Se mantienen las demás funciones del tema, incluyendo video MP4, Portada Horizon, comunidad, encuestas y perfil.
+
+Instrucciones: Apariencia > Temas > Añadir nuevo > Subir tema, instalar ZIP y sustituir versión anterior.

@@ -1,0 +1,17 @@
+D.A.M.C Web v2.43.7 — Gabinete 2046 Signature
+
+Base: D.A.M.C Web v2.43.6.
+
+- Rediseño exclusivo de /gabinete-presidencial-2046/.
+- La ilustración blanca del Palacio de La Moneda proporcionada por el usuario
+  se integra en la portada del gabinete, con transparencia PNG original.
+- Nueva introducción, accesos rápidos, resúmenes del gabinete y estilos
+  responsivos aislados al portal 2046. Mejora en la búsqueda de ministerios.
+- Los logos, cabeceras y páginas generales NO incorporan la imagen.
+- Solo el template page-gabinete-presidencial-2046.php carga
+  assets/css/gabinete-2046-signature-2437.css.
+- No se modifican ni /login/ ni /wp-admin/.
+- Se conserva la biblioteca D.A.M.C TV y su archivo MP4.
+
+La página del Gabinete 2046 es un proyecto futuro, no una página estatal vigente.
+Instalación: WordPress > Apariencia > Temas > Añadir > Subir tema.

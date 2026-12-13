@@ -1,0 +1,24 @@
+D.A.M.C Web v2.45.0 — Nueva página institucional «¿Qué es D.A.M.C?» (ES/EN)
+
+Basada en v2.44.0. Añade la página que presenta el proyecto, sin modificar ninguna función existente.
+
+Novedades
+- Nueva plantilla page-que-es-damc.php, bilingüe: se muestra en español en /que-es-damc/ y en inglés en /english/about/ (la pareja usa el slug inglés «about», igual que la sala de prensa usa «press»).
+- Creación automática de las páginas al entrar a /wp-admin/ o al activar el tema, con el mismo patrón de la sala de prensa (v2.42.0): la página en español se crea siempre; la inglesa se crea cuando exista la página raíz /english/. La pareja queda asignada a la plantilla y publicada.
+- Los 14 textos base de la página son editables en Apariencia > Personalizar > «¿Qué es D.A.M.C? · Textos» (ES y EN por separado). Si un campo se deja vacío, se usa el texto base del tema.
+- Contenido de la página: hero nocturno institucional, bloque de identidad con monograma, propósito del proyecto, principios (sitio oficial, transparencia, accesibilidad, bilingüe), bloque destacado del Gabinete Presidencial 2046 con chips Rumbo a 2046 / 11·03·2046·12:00 / America/Santiago, rejilla de 8 tarjetas con las secciones reales del sitio (comunidad, encuestas, prensa, escríbenos, sismos, estado, FAQ, otro idioma), línea de evolución de versiones y cierre de contacto.
+- La nota del Gabinete mantiene el encuadre de las versiones anteriores: es el horizonte de un proyecto futuro, no una afirmación de investidura ni un nombramiento confirmado.
+- Nueva hoja assets/css/que-es-damc-2450.css, encolada solo en esas páginas con filemtime (patrón del tema); respeta modo claro/oscuro mediante las variables existentes, preferencias de movimiento reducido y adapta a móvil, tableta y PC.
+- Página añadida al conmutador de idioma ES/EN (mapa de pares de v2.32.6) y enlazada en primer lugar del pie: «¿Qué es D.A.M.C?» en Explorar (ES) y «What is D.A.M.C?» en Explore (EN). El mapa del sitio la lista automáticamente al ser una página pública.
+
+Sin cambios
+- No se modifica: portadas, /login/, /wp-admin/, reconocimiento facial, comunidad, encuestas, chat, perfiles, cuenta, prensa, mantenimiento por sección, gabinete 2046, cuenta regresiva, estado del sitio ni mapas del sitio.
+- Los módulos y archivos de versiones anteriores se conservan íntegros; solo se añaden: page-que-es-damc.php, assets/css/que-es-damc-2450.css, inc/que-es-damc-2450.php y este LEEME.
+
+Instalación
+- Sube el ZIP en WordPress > Apariencia > Temas > Añadir nuevo tema > Subir tema. La carpeta interna sigue siendo damc-web, por lo que WordPress reemplaza la versión anterior conservando menús y ajustes.
+- Al entrar a la administración, las páginas se crean solas. Para añadirlas al menú principal: Apariencia > Menús > agrega la página «¿Qué es D.A.M.C?» donde prefieras (el pie ya la enlaza).
+- Los textos se editan en Apariencia > Personalizar > «¿Qué es D.A.M.C? · Textos»; usa la vista previa del Personalizador para ver los cambios en vivo.
+
+Verificación
+- Sintaxis PHP validada (php -l) en los 115 archivos .php del tema y estructura del ZIP comprobada antes de la entrega. Realiza copia de seguridad previa a actualizar.

@@ -1,0 +1,10 @@
+D.A.M.C Web v2.43.24 — Cambio de dominio cancelado
+
+La dirección del sitio se mantiene: https://damcweb.page.gd/
+No se anuncia ni redirige a un dominio alternativo.
+Se eliminaron el aviso de mudanza, el control de redirección 301 y el mensaje de transición de la v2.43.23.
+
+El cambio opcional del nombre público «D.A.M.C Web» a «D.A.M.C» para el 2 de noviembre de 2026 continúa programable de forma independiente. Puedes cambiarlo o desactivarlo en Apariencia > Personalizar > Cambio de nombre · D.A.M.C.
+
+No se modifica la configuración de URLs de WordPress, ni los módulos de /login/, /wp-admin/, TV, chat, comunidad, gabinete ni otras funciones.
+Instala con copia de seguridad previa.

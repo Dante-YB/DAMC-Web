@@ -1,0 +1,12 @@
+D.A.M.C WEB PRO — VERSION 2.48.0
+
+Esta versión incorpora un rediseño visual de la cabecera, navegación, menú móvil, paneles, pie de página y franja corporativa inferior. Se mantienen las plantillas, funciones, rutas y archivos originales del tema.
+
+INSTALACIÓN
+1. Haz una copia de seguridad del sitio.
+2. En WordPress entra en Apariencia > Temas > Añadir nuevo > Subir tema.
+3. Sube DAMC-Web-PRO-v2.48.0.zip y activa el tema.
+4. Limpia la caché de WordPress, del navegador y del hosting/CDN.
+
+IMPORTANTE
+Las páginas, entradas, medios y usuarios se guardan en WordPress y su base de datos, no en el tema. El cambio de tema no debería eliminarlos. Esta versión no ha sido probada en el servidor real del usuario.

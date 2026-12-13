@@ -1,0 +1,16 @@
+D.A.M.C Web v2.42.22 — Encuestas, comunidad y estilos Premium
+
+NUEVAS RUTAS PÚBLICAS (se crean al activar/visitar el tema si no existían):
+/encuestas/ — votos persistentes, resultados, creación y eliminación de encuestas por administradores autenticados en la misma página.
+/comunidad/ — mensajes con comentarios WordPress: se muestran sólo los aprobados y cada nuevo mensaje exige moderación. Reacciones de me gusta / corazón.
+
+Apariencia: selector flotante «Estilos» con Original, Azul cristal, Rojo rubí, Dorado y AMOLED; se almacena en localStorage del navegador. No reemplaza el interruptor claro/oscuro.
+
+La portada incluye dos accesos a Encuestas y Comunidad. El pie de página los enlaza sin sobrecargar el menú.
+
+Gestión de encuestas: inicia sesión como administrador y abre /encuestas/; despliega «Crear encuesta nueva». Las encuestas pueden eliminarse desde allí.
+Moderación de comunidad: se realiza a través de Comentarios de WordPress, con los controles de spam y la configuración general de comentarios que ya estén activos. Las publicaciones nuevas de /comunidad/ SIEMPRE esperan aprobación.
+
+Los votos/reacciones se limitan por navegador/usuario. No es una verificación de identidad ni un sistema antifraude perfecto; un usuario malintencionado podría eludirla.
+
+La fecha de cambio de nombre existente sigue configurada como antes. No se cambian las plantillas de login ni la administración.

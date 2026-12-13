@@ -1,0 +1,19 @@
+D.A.M.C Web 2.42.13 — Cambio de nombre programado
+
+Esta versión parte de v2.42.12 (Liquid Glass para PC) y mantiene todo el contenido anterior.
+
+CONFIGURACIÓN
+WordPress → Apariencia → Personalizar → «Cambio de nombre · D.A.M.C».
+1. Elige una fecha. Sin fecha, no pasa nada.
+2. Opcional: activa o desactiva el aviso con cuenta regresiva.
+3. Haz clic en «Publicar» en el Personalizador.
+
+A partir de las 00:00 horas de Chile (zona America/Santiago) en la fecha indicada,
+la marca visible del sitio público cambia de «D.A.M.C Web» a «D.A.M.C».
+Esto incluye el título que muestra WordPress en las páginas públicas,
+la marca del menú principal y texto visible en el HTML de las páginas públicas.
+No altera slugs, URLs, nombre del tema WordPress, datos almacenados, ni
+la configuración de /login/, validación facial y /wp-admin/.
+
+NOTA: Si el sitio usa caché o CDN, vacía la caché después de la fecha para
+reflejar el cambio al instante. La fecha no está preconfigurada.

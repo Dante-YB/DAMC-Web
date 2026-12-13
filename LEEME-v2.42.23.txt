@@ -1,0 +1,15 @@
+D.A.M.C Web v2.42.23 — Encuestas y comunidad SIN Temas Premium
+================================================================
+Base: v2.42.22.
+
+Se ha eliminado el selector flotante «Estilos», los cinco temas alternativos (Original, Azul cristal, Rojo rubí, Dorado y AMOLED), sus estilos CSS y su aplicación JavaScript. En navegadores que guardaron uno de estos estilos, se limpia la preferencia obsoleta.
+
+Se mantienen:
+- /encuestas/: encuestas y votos persistentes.
+- /comunidad/: mensajes, moderación y reacciones.
+- Interruptor claro/oscuro original y ajustes anteriores.
+- Portada Ultra Premium, menú Liquid Glass, sitemap y cuenta regresiva.
+- Login facial y recuperación por correo oculta. Sin cambios en plantillas /login/ o /wp-admin/.
+
+INSTALACIÓN: WordPress > Apariencia > Temas > Añadir tema > Subir tema.
+Haz una copia de seguridad y limpia la caché si aún aparece el selector viejo.

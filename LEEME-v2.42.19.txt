@@ -1,0 +1,19 @@
+D.A.M.C Web v2.42.19 — Menú Claro Pro
+Base: v2.42.18 Orbital Glass Pro.
+
+Qué cambia
+- Menú público ordenado: Inicio, En Vivo, Perfil, Contacto y Mi cuenta en PC.
+- Más secciones y Más opciones: desplegables accesibles, sin ocultar permanentemente enlaces.
+- En celular, cuatro accesos importantes; demás páginas en grupos desplegables.
+- Accesos rápidos configurables se mantienen, inicialmente plegados.
+- Liquid Glass PC y móvil intactos; contador, Portada Ultra Premium y fecha de cambio conservados.
+- Menús personalizados en inglés se respetan.
+
+Seguridad
+- No se cambian los archivos page-login.php ni los componentes de login facial.
+- No se modifican los archivos de administración.
+- El nuevo CSS solo se carga en páginas públicas; se excluyen /login/, /wp-admin/ y Avanza contigo.
+
+Instalación
+En WordPress: Apariencia > Temas > Añadir tema > Subir tema. Actualiza el tema usando el ZIP.
+Después, borra la caché del sitio si sigues viendo los enlaces anteriores.

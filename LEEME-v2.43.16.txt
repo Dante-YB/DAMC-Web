@@ -1,0 +1,9 @@
+D.A.M.C Web v2.43.16 — Cuenta regresiva presidencial a medianoche (hora Chile)
+
+Basada en la versión 2.43.15, sin cambios al resto del sitio.
+
+En /gabinete-presidencial-2046/ se muestra «Rumbo a 2046» con fecha de referencia 11 de marzo de 2046, a las 00:00 (medianoche) en America/Santiago.
+El destino se calcula con PHP DateTimeImmutable y DateTimeZone('America/Santiago') y se entrega como ISO 8601 con offset a JavaScript, de modo que el dispositivo del visitante no reinterprete la zona horaria.
+Se presenta como cuenta regresiva de un proyecto futuro, no una afirmación de investidura o nombramiento confirmado.
+
+No se modifican las demás funciones ni el código /login/ o /wp-admin/.

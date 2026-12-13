@@ -1,0 +1,7 @@
+D.A.M.C Web PRO 2.49.0
+
+Rediseño visual integral: cabecera, barra superior, menú, panel de navegación, pie de página y franja corporativa inferior. Conserva plantillas y funciones del tema anterior.
+
+Instalación: Apariencia > Temas > Añadir nuevo > Subir tema. Realiza una copia de seguridad antes de actualizar y limpia la caché después. El contenido (páginas, entradas, medios y usuarios) permanece en WordPress y no se incluye dentro del ZIP del tema.
+
+No se ha probado en el servidor de producción.

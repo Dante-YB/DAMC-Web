@@ -1,0 +1,19 @@
+D.A.M.C WEB v2.42.20 — Sitemap XML Premium
+=============================================
+Base: v2.42.19 (Menú Claro Pro).
+
+NOVEDAD:
+- /wp-sitemap.xml: presentación XSL Premium sobre el XML original de WordPress.
+- Índice con tarjetas Liquid Glass, filtros de búsqueda, contadores automáticos y diseño adaptable.
+- Los índices de contenido individuales usan el mismo estilo Pro.
+- Solo se altera la presentación para visitantes: WordPress sigue generando el XML, sus rutas y valores.
+- No se modifican los archivos de /login/ ni /wp-admin/; se mantienen todas las funciones anteriores.
+- Si un plugin SEO sustituye la ruta de sitemap por su propio sistema, el tema no lo reemplaza.
+
+INSTALACIÓN:
+1. Apariencia > Temas > Añadir tema > Subir tema > Seleccionar ZIP.
+2. Instalar, actualizar y activar el tema.
+3. Abre /wp-sitemap.xml y comprueba el diseño. Si aparece el diseño anterior, limpia las cachés.
+4. Comprueba que las URLs se sigan viendo en el código fuente XML y Google Search Console.
+
+NOTA: La transformación XSL se usa en navegadores compatibles. Un lector XML que ignore XSL seguirá viendo el XML sin cambios.

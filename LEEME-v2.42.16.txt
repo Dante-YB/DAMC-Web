@@ -1,0 +1,21 @@
+D.A.M.C Web v2.42.16 — Cuenta regresiva Cinematic Pro
+
+Base: tema completo de WordPress D.A.M.C Web v2.42.15.
+Mejoras exclusivas del anuncio público de cambio de nombre:
+- Aurora de luces dinámica, barrido de cristal, microdestellos y rastro de luz.
+- Nueva tarjeta Liquid Glass con reflejos y relieve, transparencia y desenfoque.
+- Números con flip 3D y fantasma del valor anterior al cambiar de cifra.
+- Anillo de progreso diario alrededor de la letra D, sincronizado al reloj.
+- Pulso de luz por segundo, indicador En Vivo y barra energética animada.
+- Acentos especiales en los últimos 7 días, 24 horas y 60 minutos.
+- Animaciones ligeras para celular y respeto a reducir movimiento.
+- Ahorro de recursos: pausa al ocultar pestaña y sincroniza al volver.
+- Sin librerías externas; se conserva la fecha real configurada en Personalizar.
+
+No se modifica /login/, /wp-admin/, el login facial ni la recuperación por
+correo oculta. El menú público Liquid Glass, la Portada Ultra Premium y todas
+las funciones anteriores se mantienen del ZIP base.
+
+Instalación: WordPress > Apariencia > Temas > Añadir tema > Subir tema.
+Haz copia de seguridad. Al actualizar elimina caché de LiteSpeed/CDN si usas.
+La fecha se edita en Apariencia > Personalizar > Cambio de nombre.

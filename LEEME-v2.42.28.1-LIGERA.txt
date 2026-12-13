@@ -1,0 +1,26 @@
+D.A.M.C Web v2.42.28.1 · Portada Cinematic Pro LIGERA
+======================================================
+
+Esta edición ligera permite instalar el tema mediante el formulario de WordPress
+sin subir el MP4 de 80 MB junto al ZIP. Conserva funciones, aspecto y páginas.
+Se omiten 3 archivos PNG redundantes SIN referencias en el código del tema;
+la plantilla ya incluye sus versiones .webp.
+
+IMPORTANTE — VIDEO D.A.M.C TV:
+El MP4 no está incluido dentro de este ZIP para evitar el error de límite
+"El enlace que has seguido ha caducado". Para verlo en /damc-tv/:
+
+  1. Publica D.A.M.C TV.mp4 en un alojamiento que admita un archivo de ~80 MB
+     y permita enlaces directos HTTPS a .mp4.
+  2. Abre WP -> D.A.M.C Web -> D.A.M.C TV.
+  3. Pega la URL directa al video en 'MP4 destacado'.
+  4. Guarda los cambios y comprueba la página /damc-tv/.
+
+Si ya tienes URL de video guardada, se seguirá usando sin cambios.
+No se modifican /login/, /wp-admin/ ni funciones del tema.
+
+Si tu hosting limita cada archivo a 10 MB (como InfinityFree gratis), tampoco
+podrás alojar directamente el MP4 de 80 MB allí, ni por FTP. Usa otro hosting
+para video o una versión más comprimida (la calidad sería inferior).
+
+Antes de reemplazar el tema activo, haz una copia de seguridad.

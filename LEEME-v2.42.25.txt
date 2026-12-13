@@ -1,0 +1,21 @@
+D.A.M.C Web v2.42.25 · Control del menú de clic derecho
+==========================================================
+Basado en v2.42.24.
+
+NOVEDAD
+- Opción en WordPress: D.A.M.C Web → Clic derecho.
+- Marca «Bloquear el clic derecho en el sitio público» y guarda.
+- Desmarcar la opción vuelve a permitir el menú contextual.
+- Desactivado por defecto. Los cambios limpian las cachés del sitio compatibles.
+- Exclusiones: /login/, /wp-admin/, página de validación facial y campos de formulario.
+- Mantiene el acceso por teclado y gestos táctiles.
+
+LIMITACIONES
+No modifica el menú del navegador Edge fuera de tu web, ni evita inspeccionar
+el código, usar F12 o guardar material. El bloqueo del clic derecho NO ofrece
+protección real frente a la copia de contenido.
+
+CONSERVADO
+Portada, menú Liquid Glass, encuestas, comunidad, chat, perfiles, contador,
+login facial, recuperación oculta y todas las demás funciones de v2.42.24.
+No se modifican archivos existentes de /login/ ni /wp-admin/.

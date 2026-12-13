@@ -1,0 +1,15 @@
+D.A.M.C Web v2.43.2 — Portal Nova
+
+BASE: Tema enviado v2.42.31 (Cinema Player Pro).
+NOVEDADES: Rediseño de portada en azul, blanco y detalles rojos; noticias dinámicas de WordPress; D.A.M.C TV destacado; tarjetas de acceso a comunidad y encuestas; navegación editorial con accesos rápidos; rediseño visual de encabezado y pie público.
+Se mantiene la lógica anterior de encuestas, chat, perfiles, video, cuenta regresiva y login facial. Sin Temas Premium.
+
+INSTALACIÓN: Apariencia > Temas > Añadir nuevo > Subir tema.
+Si WordPress lo solicita, reemplazar el tema existente. Hacer un respaldo previo de archivos y base de datos.
+No cambia archivos de login ni rutas wp-admin, únicamente encola estilos en páginas públicas.
+El cambio no altera los datos existentes de la base de datos.
+La nueva portada muestra hasta 3 publicaciones reales; si aún no hay entradas, aparecen accesos a TV, Comunidad y Encuestas.
+La portada sigue respetando opciones previas del editor de portada, incluidas las secciones activadas.
+El video comprimido de 480p permanece en assets/videos/.
+
+Verifica el resultado en un sitio de pruebas; la revisión offline no sustituye la prueba en WordPress con tus plugins y servidor.

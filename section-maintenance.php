@@ -1,0 +1,31 @@
+<?php
+if(!defined('ABSPATH') || empty($GLOBALS['damc_section_screen']))exit;
+$screen=$GLOBALS['damc_section_screen'];$rule=$screen['rule'];$english=$screen['english'];$preview=$screen['preview'];
+$text=function($es,$en)use($english){return $english?$en:$es;};
+$language=$english?'en':'es';$title=trim($rule['title_'.$language]??'');$message=trim($rule['message_'.$language]??'');
+$title=$title?:$text('Esta sección está en mantenimiento','This section is under maintenance');
+$message=$message?:$text('Estamos realizando mejoras en esta parte del sitio. Puedes seguir explorando las otras secciones.','We are improving this part of the website. You can continue exploring the other sections.');
+$end=damc_web_section_date($rule['until']??'');$dir=get_template_directory_uri();$version=damc_web_theme_version();
+?><!doctype html>
+<html lang="<?php echo $language; ?>"><head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#07111f"><title><?php echo esc_html($title); ?> · D.A.M.C Web</title>
+<script>(function(){try{var t=localStorage.getItem("damc-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);else if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
+<?php damc_web_experience_bootstrap();damc_web_accent_bootstrap(); ?>
+<?php foreach(array('site.min.css','presentation.css','motion.css','universal.css','reading-preferences.css','press-room.css') as $css): ?><link rel="stylesheet" href="<?php echo esc_url($dir.'/assets/css/'.$css.'?ver='.$version); ?>"><?php endforeach; ?>
+</head><body id="damc-page-top" class="damc-global-pro damc-section-maintenance">
+<a class="damc-skip-link" href="#damc-section-main"><?php echo $text('Saltar al contenido','Skip to content'); ?></a>
+<header class="damc-section-top"><div class="container"><a class="damc-section-brand" href="<?php echo esc_url($english?damc_web_en_url():home_url('/')); ?>"><span aria-hidden="true">D<span>.</span></span><strong>D.A.M.C Web</strong></a><div><a href="<?php echo esc_url($english?damc_web_en_url('status'):damc_web_page_url('estado-del-sitio')); ?>"><?php echo $text('Estado del sitio','Site status'); ?></a><button class="damc-section-theme" type="button" data-section-theme aria-label="<?php echo esc_attr($text('Cambiar modo claro u oscuro','Switch light or dark mode')); ?>">◐</button></div></div></header>
+<main id="damc-section-main" class="damc-section-main" tabindex="-1"><div class="container">
+  <?php if($preview): ?><div class="damc-section-preview"><?php echo $text('Vista previa de administrador','Administrator preview'); ?> · <a href="<?php echo esc_url(admin_url('admin.php?page=damc-section-maintenance')); ?>"><?php echo $text('Volver a configuración','Back to settings'); ?></a></div><?php endif; ?>
+  <section class="damc-section-layout">
+    <div class="damc-section-copy" data-damc-animate="panel"><span class="damc-press-kicker"><?php echo $text('VOLVEREMOS PRONTO','BACK SOON'); ?></span><h1 data-damc-animate="heading"><?php echo esc_html($title); ?></h1><p><?php echo nl2br(esc_html($message)); ?></p><div class="damc-section-actions"><a class="btn btn-primary" href="<?php echo esc_url($english?damc_web_en_url():home_url('/')); ?>"><?php echo $text('Ir al inicio','Go to home'); ?> <span aria-hidden="true">→</span></a><a class="btn btn-secondary" href="<?php echo esc_url($english?damc_web_en_url('status'):damc_web_page_url('estado-del-sitio')); ?>"><?php echo $text('Consultar estado','Check status'); ?></a></div><p class="damc-section-footnote"><?php echo $text('El resto del sitio sigue disponible.','The rest of the website remains available.'); ?></p></div>
+    <aside class="damc-section-card" data-damc-animate="panel"><div class="damc-section-symbol" aria-hidden="true"><svg width="74" height="74" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2"><circle cx="40" cy="40" r="32"/><path d="m24 56 27-27m-23-6 7 7-6 6-7-7a12 12 0 0 0 15 15l13 13a6 6 0 0 0 8-8L45 36a12 12 0 0 0-15-15Z"/></svg></div><span class="damc-section-badge"><?php echo $text('Mantenimiento temporal','Temporary maintenance'); ?></span>
+      <?php if($end>time()): ?><h2><?php echo $text('Reapertura programada','Scheduled reopening'); ?></h2><p><?php echo esc_html(wp_date($english?'Y-m-d H:i':'d/m/Y H:i',$end,wp_timezone()).' · '.wp_timezone_string()); ?></p><div class="damc-section-countdown" data-section-countdown data-end="<?php echo (int)$end*1000; ?>" aria-label="<?php echo esc_attr($text('Tiempo para la reapertura','Time until reopening')); ?>"><?php foreach(array('days'=>$text('Días','Days'),'hours'=>$text('Horas','Hours'),'minutes'=>$text('Minutos','Minutes'),'seconds'=>$text('Segundos','Seconds')) as $unit=>$label): ?><div><strong data-unit="<?php echo esc_attr($unit); ?>">--</strong><span><?php echo esc_html($label); ?></span></div><?php endforeach; ?></div>
+      <?php else: ?><h2><?php echo $text('Estamos trabajando en mejoras','We are working on improvements'); ?></h2><p><?php echo $text('Esta sección volverá cuando terminemos los trabajos.','This section will return when the work is complete.'); ?></p><?php endif; ?>
+      <button class="btn btn-secondary" type="button" data-section-retry><?php echo $text('Volver a intentar','Try again'); ?></button>
+    </aside>
+  </section>
+</div></main>
+<footer class="damc-section-footer"><div class="container"><span>© <?php echo esc_html(wp_date('Y')); ?> D.A.M.C Web</span><a href="<?php echo esc_url($english?damc_web_en_url('login'):damc_web_page_url('login')); ?>"><?php echo $text('Acceso de administración','Administrator sign in'); ?></a></div></footer>
+<?php damc_web_render_accent_picker($english); ?>
+<script defer src="<?php echo esc_url($dir.'/assets/js/motion.js?ver='.$version); ?>"></script><script defer src="<?php echo esc_url($dir.'/assets/js/preferences.js?ver='.$version); ?>"></script><script defer src="<?php echo esc_url($dir.'/assets/js/section-maintenance.js?ver='.$version); ?>"></script>
+</body></html>

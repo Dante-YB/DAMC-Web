@@ -1,0 +1,19 @@
+D.A.M.C Web 2.43.3 — HORIZON STUDIO
+
+Actualización completa del tema sobre v2.43.2 Portal Nova.
+
+- Nueva portada: diseño editorial Horizon, D.A.M.C TV y accesos rápidos.
+- Noticias dinámicas que utilizan las entradas publicadas.
+- Secciones: comunidad, encuestas, directorio de miembros, servicios y contacto.
+- Encabezado y pie con estilo contemporáneo; se conserva el menú Liquid Glass.
+- Respetados el editor de portada (habilitar/deshabilitar secciones), imagen de portada y textos editables.
+- Todo el código de las funciones preexistentes permanece disponible: comunidad, chat, perfiles, cuenta regresiva, mapa, seguridad y D.A.M.C TV.
+- El MP4 comprimido permanece en assets/videos/damc-tv.mp4.
+- No hay Tema Premium ni modificación de la plantilla page-login.php o funciones de administración.
+
+INSTALACIÓN
+Crear copia de seguridad. En WordPress -> Apariencia -> Temas -> Añadir/Subir tema.
+En caso de versión con mismo nombre de carpeta, reemplazar mediante la instalación o SFTP.
+Después, revisar diseño y limpiar caché.
+
+NOTA: las nuevas secciones mostradas en portada varían según las opciones de Portada Pro; se mantienen los ajustes previos.

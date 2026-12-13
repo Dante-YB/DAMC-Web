@@ -1,0 +1,50 @@
+D.A.M.C Web v2.43.11 — Gabinete Presidencial 2046 Ultra Pro
+Base: v2.43.10. Solo cambian los recursos públicos de la sección Gabinete Presidencial 2046.
+
+PÁGINAS / RUTAS (todas bajo /gabinete-presidencial-2046/)
+  /directorio/        · perfiles de Dante, Juan, Feña, Luis, Milla, Rodolfo y Benjamín
+  /programa-2046/     · programa propuesto por áreas; filtros y desplegables
+  /galeria/           · galería conectada a entradas de WordPress con categoría específica
+  /comunicados/       · publicaciones conectadas a entradas de WordPress
+  /investidura/       · ceremonia hipotética y condicionada a 2046
+  /agenda-2046/      · calendario interactivo y línea de tiempo existente
+  /gabinete/         · fichas con enlaces a biografías y retratos opcionales
+  /ministerios/      · conserva el buscador funcional de v2.43.10
+  /ministerio-de-*/  · funciones, titular propuesto y líneas preliminares por cartera
+  /                  · portada Presidential Ultra, accesos a nuevas secciones y logo exclusivo
+
+CÓMO PUBLICAR FOTOS REALES Y BIOGRAFÍAS DESDE WORDPRESS
+  1) En Entradas → Categorías, crea la categoría con slug exacto: gabinete-2046-perfiles.
+  2) Publica una entrada por persona, cuyo slug sea el nombre en minúsculas:
+     dante, juan, fena, luis, milla, rodolfo, benjamin.
+     WordPress puede crear el slug fena con 'ñ' normalizada. Comprueba la URL final.
+  3) Asigna la categoría anterior y una imagen destacada con consentimiento.
+  4) Su contenido aparecerá como biografía ampliada; si no hay foto verás una inicial.
+  No se incluyen fotografías inventadas ni se atribuyen imágenes a personas equivocadas.
+
+CÓMO PUBLICAR GALERÍA Y COMUNICADOS
+  Entradas → Categorías: crea gabinete-2046-galeria y gabinete-2046-comunicados.
+  Publica entradas con la categoría correspondiente y, para la galería, imagen destacada.
+  Las páginas mostrarán las entradas publicadas (no borradores).
+
+CÓMO PUBLICAR ACTIVIDADES
+  Crea la categoría gabinete-2046-agenda y una entrada para cada actividad propuesta.
+  Usa el campo personalizado fecha_actividad con formato AAAA-MM-DD, por ejemplo 2046-03-11.
+  El calendario lista entradas publicadas con fecha válida. Una fecha de referencia
+  (11/03/2046) se identifica expresamente como hito PROYECTADO, no evento confirmado.
+
+IMPORTANTE SOBRE EL PROYECTO
+  Los cargos, ministros, actividades, investidura, fechas y programa son propuestas de
+  trabajo futuro, NO autoridades ni actos oficiales en funciones. No se inventaron fotos,
+  reuniones, comunicados ni nombramientos confirmados.
+
+ALCANCE DE CAMBIOS
+  La actualización conserva la estructura y archivos de D.A.M.C TV, login facial,
+  recuperación oculta, chat, comunidad, encuestas, cuenta regresiva y /wp-admin/.
+  No modifica los archivos de sus funciones; añade solo enlaces, recursos CSS/JS y
+  plantillas relacionadas con Gabinete Presidencial 2046.
+
+INSTALACIÓN
+  Haz una copia de seguridad. WordPress → Apariencia → Temas → Añadir nuevo → Subir tema.
+  Reemplaza/actualiza el tema existente y limpia caché. Si las rutas nuevas dan 404,
+  visita Ajustes → Enlaces permanentes → Guardar cambios.

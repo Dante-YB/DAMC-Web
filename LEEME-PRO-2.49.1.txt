@@ -1,0 +1,5 @@
+D.A.M.C Web PRO 2.49.1
+
+Corrección: el CSS del rediseño ahora se carga con una dependencia registrada (damc-web-style).
+Incluye los archivos y plantillas del tema anterior. Haz una copia de seguridad antes de instalar.
+Después de actualizar, purga la caché del plugin, hosting/CDN y navegador.

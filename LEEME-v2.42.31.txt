@@ -1,0 +1,19 @@
+D.A.M.C Web v2.42.31 — Reproductor Cinema Pro
+
+Basado en la v2.42.30. Actualización del reproductor principal de /damc-tv/:
+- Video MP4 integrado en pantalla grande (el archivo anterior se conserva).
+- Reproducción / pausa, saltos de 10 segundos, tiempo actual/duración,
+  barra de progreso y buffer, volumen, silencio, velocidad 0.5 a 2x.
+- Modo cine, pantalla completa, Picture-in-Picture donde sea compatible.
+- Atajos cuando el reproductor tiene foco: espacio/K, J/L, flechas, M, F.
+- Controles adaptados a pantallas pequeñas y reducción de movimiento.
+- Si JavaScript no inicia, permanecen los controles HTML5 del navegador.
+- No se recupera la barra inferior “Abrir MP4” / “Cambiar video”.
+
+Alcance: página pública /damc-tv/; no se modificaron archivos de
+/login/ ni módulos de /wp-admin/, ni el video comprimido preexistente.
+
+Instalación: Apariencia > Temas > Añadir tema > Subir tema, seleccionar ZIP.
+Si ves la versión anterior, limpia la caché del sitio/navegador.
+Nota: los videos remotos deben permitir reproducción directa de MP4 y
+solicitudes Range para que avance y retroceso funcionen correctamente.

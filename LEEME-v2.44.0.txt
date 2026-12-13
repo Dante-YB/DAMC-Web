@@ -1,0 +1,10 @@
+D.A.M.C Web v2.44.0 — Consolidación estable sin D.A.M.C TV
+
+- Basada en v2.43.25. Primera versión estable sin el canal D.A.M.C TV: no añade funciones nuevas ni modifica módulos existentes.
+- Consolida el retiro de las páginas /damc-tv/ y /english/damc-tv/ realizado en la v2.43.25; el video de respaldo assets/videos/damc-tv.mp4 se conserva intacto y el retiro sigue siendo recuperable desde la papelera de WordPress.
+- La versión oficial del tema ahora es 2.44.0, declarada en la cabecera de style.css. El resto del sistema de versiones funciona igual que antes: los recursos usan la fecha de modificación del archivo (filemtime) y, como respaldo, la versión del tema, por lo que la caché del navegador se refresca sola tras actualizar.
+- Se añade este LEEME-v2.44.0.txt al historial del tema. Los LEEME anteriores (v2.42.x–v2.43.x) se conservan sin cambios, igual que README.txt y ANIMACIONES.txt.
+- No se modifican: portadas ES/EN, /login/, /wp-admin/, reconocimiento facial, comunidad, encuestas, chat, perfiles, cuenta, prensa, mantenimiento por sección, gabinete 2046, cuenta regresiva, estado del sitio ni mapas del sitio.
+- Verificación realizada en esta versión: sintaxis PHP validada (php -l) en todos los archivos .php del tema y estructura del ZIP comprobada antes de la entrega.
+- Instalar en WordPress > Apariencia > Temas > Añadir nuevo tema > Subir tema. WordPress reemplazará la v2.43.25 conservando menús y ajustes, porque la carpeta interna sigue llamándose damc-web.
+- Realiza copia de seguridad previa a actualizar. Si ves estilos antiguos, limpia la caché del sitio y del navegador (Ctrl+F5).

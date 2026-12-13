@@ -1,0 +1,6 @@
+D.A.M.C Web v2.43.9 — Contraste general de ministerios (2046)
+
+Base: v2.43.8.
+Cambio: color del título, descripciones, migas de pan, botones y tarjeta de identificación sobre fondo oscuro en TODAS las fichas de ministerios que utilizan page-gabinete-ministerio-2046.php.
+El CSS se carga únicamente en estas fichas. Se conservan todos los archivos de la versión anterior, incluido el logo exclusivo de la portada del gabinete. No se modifican /login/, /wp-admin/ ni los datos ministeriales.
+Tras instalar, limpiar caché (Ctrl+F5 en PC).

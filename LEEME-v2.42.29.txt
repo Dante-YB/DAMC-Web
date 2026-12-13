@@ -1,0 +1,16 @@
+D.A.M.C Web v2.42.29 — MP4 en pantalla grande
+
+- /damc-tv/: ahora el video MP4 se reproduce en el reproductor principal (16:9).
+- Quitada la columna derecha con el reproductor pequeño.
+- El archivo comprimido D.A.M.C TV (480p) se incluye como alternativa ligera.
+- Si configuraste "MP4 destacado" en D.A.M.C Web > D.A.M.C TV, ese enlace tiene prioridad.
+- Si no hay MP4 destacado, se usa el MP4 principal configurado.
+- Si no hay enlaces configurados, se muestra el MP4 comprimido incluido.
+- Conservar el video 1080p original requiere alojarlo por separado y pegar su URL directa .mp4.
+- Reproducción manual para no sorprender con audio; controles y pantalla completa nativos.
+- El estado "en vivo" del panel no es necesario para mostrar un video pregrabado.
+- No se alteraron /login/, /wp-admin/ ni su configuración.
+- No se agregó ningún selector de Temas Premium.
+- Se conservan portada Cinematic Pro, menú Liquid Glass, encuestas, comunidad, chat, perfiles, cuenta regresiva y sitemap.
+
+Instalación: Apariencia > Temas > Añadir tema > Subir tema.

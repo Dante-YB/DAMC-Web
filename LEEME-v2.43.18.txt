@@ -1,0 +1,7 @@
+D.A.M.C Web v2.43.18 — Logo negro en el Gabinete 2046
+
+- Basado en v2.43.17.
+- Solo /gabinete-presidencial-2046/: versión negra transparente de la ilustración de La Moneda, con fondo claro para asegurar legibilidad.
+- El 404, el resto del portal, la cuenta regresiva de 2046 (11 de marzo a las 12:00, Chile), D.A.M.C TV y el acceso facial no se modificaron.
+- Instalar en WordPress > Apariencia > Temas > Añadir nuevo > Subir tema.
+- Si no aparece, borrar caché del sitio/navegador (Ctrl+F5).

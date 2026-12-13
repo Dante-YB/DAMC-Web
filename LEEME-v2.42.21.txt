@@ -1,0 +1,16 @@
+D.A.M.C Web v2.42.21 — Signature Glass Menu
+
+Base: v2.42.20 (Sitemap XML Premium).
+
+Cambios únicamente en el menú público:
+- Menú de escritorio más compacto, claro y espaciado, con nuevas tarjetas de cristal.
+- Accesos a Inicio, En Vivo, Perfil, Contacto y Mi Cuenta prioritarios.
+- Categorías desplegables con apertura exclusiva para evitar saturación.
+- Sugerencias de enlaces del sitio conforme se escribe en el buscador del menú.
+- La tecla Enter sigue buscando en todo WordPress normalmente.
+- Atajo Ctrl+K / Cmd+K para abrir el menú y enfocar la búsqueda.
+- Navegación por teclado y respeto de preferencias de reducción de movimiento.
+- Corrección de diseño responsive y sin enlaces perdidos.
+
+Sin cambios en page-login.php, wp-admin, autenticación facial, recuperación de correo, portada, countdown o sitemap XML.
+Instalar desde WordPress > Apariencia > Temas > Añadir tema > Subir.

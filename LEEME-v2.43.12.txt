@@ -1,0 +1,9 @@
+D.A.M.C Web v2.43.12 — 404 exclusivo Gabinete Presidencial 2046
+
+Para URLs inexistentes dentro de /gabinete-presidencial-2046/ se usa una pagina 404 contextual con ilustracion de La Moneda, codigo 404 y enlaces para volver al Gabinete, ministerios y programa.
+
+No cambia la pagina 404 general del sitio ni el diseño de sus otras secciones. No cambia el contenido de /gabinete-presidencial-2046/ cuando la URL es valida. El proyecto 2046 aparece identificado como una propuesta futura.
+
+Todos los contenidos previos y el reproductor MP4 permanecen. /login/ y /wp-admin/ no han sido alterados.
+
+Para verificar: visita una URL inexistente como /gabinete-presidencial-2046/pagina-inexistente-para-prueba/ y luego otra como /pagina-inexistente-para-prueba/. Comprueba el estado HTTP 404 en ambos casos.

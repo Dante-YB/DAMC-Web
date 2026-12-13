@@ -1,0 +1,10 @@
+D.A.M.C Web v2.43.8 — Corrección de contraste, Gabinete Presidencial 2046
+
+- Corrige letras blancas sobre fondo claro en «Centro de Gobierno 2046».
+- Títulos de las cuatro tarjetas en azul marino; subtítulos legibles.
+- Mantiene fondo claro, detalles azules y estados hover/foco accesibles.
+- CSS únicamente en /gabinete-presidencial-2046/.
+- No cambia el logo exclusivo ni modifica /login/ o /wp-admin/.
+
+Instalación: Apariencia > Temas > Añadir nuevo > Subir tema, reemplazar el anterior.
+Si la página sigue mostrando los colores antiguos, limpiar caché de WordPress/navegador.

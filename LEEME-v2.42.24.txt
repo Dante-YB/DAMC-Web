@@ -1,0 +1,14 @@
+D.A.M.C Web v2.42.24 — Chat de comunidad y perfiles de miembros
+
+BASE: D.A.M.C Web v2.42.23. Se conservan Encuestas, Comunidad, menú Liquid Glass, contador y funciones anteriores.
+NOVEDADES:
+- /chat-comunidad/: chat público con actualización cada 7 segundos y mensajes guardados como comentarios nativos WordPress.
+- Solo usuarios con sesión pueden escribir. El primer mensaje queda pendiente de aprobación en Comentarios de WordPress; después de su aprobación, los mensajes siguientes se publican al enviar. Los moderadores pueden borrar u ocultar mensajes desde la interfaz normal de Comentarios. Límite 25/h, espera 7 segundos, no se admiten enlaces.
+- /miembros/: directorio de perfiles voluntarios. Ningún usuario aparece sin habilitar su visibilidad.
+- /mi-perfil/: cada miembro configura alias, biografía, avatar emoji y visibilidad (desactivada por defecto).
+- /comunidad/: enlaces discretos a las tres secciones, sin recargar el menú principal.
+
+PRIVACIDAD: los correos electrónicos no se muestran en perfiles, chat o la lista de miembros. Los perfiles están ocultos hasta que el propio usuario active la opción.
+RESTRICCIONES: no se incorporan Temas Premium. No se modifican page-login.php, sus rutas faciales ni los archivos /wp-admin/.
+INSTALACIÓN: WordPress → Apariencia → Temas → Añadir nuevo → Subir tema. Después de instalar, visita /comunidad/ y las páginas nuevas.
+OBSERVACIÓN: el chat utiliza solicitudes periódicas (cada 7 segundos), no WebSockets. Requiere pruebas funcionales en un WordPress activo. WordPress debe tener usuarios con acceso a sus cuentas para escribir.

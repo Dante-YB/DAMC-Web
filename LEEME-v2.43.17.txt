@@ -1,0 +1,8 @@
+D.A.M.C Web v2.43.17 — Cuenta regresiva presidencial al mediodía (hora Chile)
+
+Base: D.A.M.C Web v2.43.16.
+Modificación exclusiva de la cuenta regresiva de /gabinete-presidencial-2046/:
+• Fecha objetivo: 11 de marzo de 2046, 12:00 (mediodía) hora de Chile continental.
+• Cálculo de la fecha con PHP usando la zona horaria America/Santiago.
+• Se actualizó el texto visible, la fecha HTML/JS y el mensaje al finalizar.
+• Se mantienen sin modificación las demás funciones del tema y las pantallas de acceso y administración.

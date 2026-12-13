@@ -1,0 +1,24 @@
+D.A.M.C WEB PRO 2.47.0
+Tema independiente para WordPress. No depende de Astra.
+
+BASE
+- Derivado directamente de D.A.M.C Web v2.46.7 Executive Premium.
+- Se conservan las plantillas PHP, archivos de funciones, assets, recursos JS/CSS,
+  módulos, plantillas de página y partes de la portada que estaban en el ZIP original.
+- Se conserva el dominio de texto damc-web para compatibilidad con traducciones.
+
+DISEÑO
+- Identidad negro/azul por defecto.
+- Se mantiene la posibilidad de cambiar a modo claro cuando el usuario lo elija.
+
+INSTALACIÓN SEGURA
+1. Haz una copia de seguridad completa de archivos y base de datos.
+2. En WordPress, ve a Apariencia > Temas > Añadir tema > Subir tema.
+3. Sube DAMC-Web-PRO-v2.47.0.zip y actívalo.
+4. Comprueba las páginas, menús, formularios y funciones.
+5. Si un menú no aparece, revisa Apariencia > Menús y asigna sus ubicaciones.
+
+IMPORTANTE
+Cambiar de tema no borra páginas, entradas, medios ni usuarios almacenados en WordPress.
+Sin embargo, los widgets o ajustes exclusivos de un tema pueden requerir reasignación.
+El ZIP no ha sido probado en el servidor real del sitio.

@@ -1,0 +1,20 @@
+D.A.M.C Web v2.46.0 — Refinamiento visual transversal
+
+Basada en v2.45.0. Esta versión añade una capa visual progresiva para el sitio público: cabecera con vidrio discreto, profundidad y transiciones coherentes en tarjetas y botones, foco visible accesible, campos de formularios más consistentes y pequeños ajustes de lectura y adaptación móvil. Respeta los modos claro/oscuro y movimiento reducido.
+
+Protecciones y compatibilidad
+- No modifica ni reemplaza las funciones existentes del tema.
+- No modifica /login/, la plantilla page-login.php ni el área /wp-admin/.
+- Conserva el menú Liquid Glass, las portadas ES/EN, comunidad, encuestas, chat, perfiles, prensa, página ¿Qué es D.A.M.C?, gabinete 2046, cuenta regresiva, estado, mantenimiento y mapas del sitio.
+- No añade ni recupera D.A.M.C TV.
+- Mantiene la carpeta interna damc-web para actualizar la instalación existente sin cambiar el identificador del tema.
+- El nuevo CSS se carga al final del front-end público con filemtime para invalidar caché automáticamente.
+
+Instalación
+1. Haz una copia de seguridad del sitio.
+2. En WordPress abre Apariencia > Temas > Añadir nuevo tema > Subir tema.
+3. Selecciona DAMC-Web-v2.46.0.zip y confirma la actualización.
+4. Si la caché conserva estilos antiguos, purga la caché del sitio y recarga con Ctrl+F5.
+
+Verificación de paquete
+Se valida la sintaxis PHP de todos los archivos del tema y la integridad de la estructura ZIP antes de entregar.

@@ -1,0 +1,15 @@
+D.A.M.C Web v2.43.5 - Trust Bar Ultra Glass
+Base: D.A.M.C Web v2.43.4.
+
+Novedades:
+- Barra superior minimalista de 50 px con nueva identidad en cristal.
+- Visualización del dominio configurado en WordPress sin afirmar verificación externa.
+- Panel desplegable con dos tarjetas (dominio y HTTPS), aviso sobre los límites de HTTPS.
+- Botón "Copiar" para la dirección pública (si el navegador lo permite).
+- Animaciones discretas, soporte móvil, teclado y movimiento reducido.
+- Cadenas en español e inglés.
+- No se modificó el diseño ni los flujos de /login/ y /wp-admin/.
+- Se conservan D.A.M.C TV con MP4, Portada Horizon, chat, comunidad, encuestas, perfiles y cuenta regresiva.
+
+Instalación: WordPress > Apariencia > Temas > Añadir nuevo > Subir tema.
+Hacer copia de seguridad antes de actualizar. La apariencia y las funciones deben probarse en el WordPress real.

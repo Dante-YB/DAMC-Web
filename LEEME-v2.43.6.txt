@@ -1,0 +1,8 @@
+D.A.M.C Web v2.43.6 — Aviso de identidad estilo EE.UU. (adaptado)
+
+- Franja compacta de 42 px con texto D.A.M.C. y "Así puedes comprobarlo".
+- Desplegable con dos bloques: dirección configurada en WordPress y seguridad HTTPS.
+- Conserva botón de copiar dirección, diseño responsive y accesibilidad.
+- Es una adaptación visual. No declara que D.A.M.C sea un sitio del Gobierno de EE.UU., ni utiliza insignias .gov.
+- No cambia las plantillas de /login/ ni /wp-admin/, ni los módulos de D.A.M.C TV, chat, encuestas, comunidad o cuenta regresiva.
+- Instalar en Apariencia > Temas > Añadir nuevo > Subir tema. Antes, realizar copia de seguridad.

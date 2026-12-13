@@ -1,0 +1,50 @@
+2.40.0: Buscador avanzado y centro de novedades en ES/EN. Las tarjetas entran una vez con el motor compartido, sin ocultar el contenido cuando JavaScript está desactivado. Se respeta el control de movimiento y prefers-reduced-motion. Los formularios y filtros funcionan con enlaces y GET nativos.
+
+D.A.M.C Web 2.39.0 — Cobertura de plantillas
+
+404.php: 5 marcas estáticas; trazado decorativo finito en not-found.css
+front-page.php: 22 elementos marcados
+index.php: 4 elementos marcados
+maintenance.php: 6 elementos marcados
+page-avanza-contigo.php: 14 elementos marcados
+page-centro-de-cuenta.php: 42 elementos marcados
+page-contacto.php: 11 elementos marcados
+page-damc-tv.php: 12 elementos marcados
+page-english-section.php: 34 elementos marcados
+page-english.php: 22 elementos marcados
+page-equipo.php: 23 elementos marcados
+page-errores-del-sitio.php: 8 elementos marcados
+page-escribenos-carta.php: 3 elementos marcados
+page-escribenos-mensaje.php: 5 elementos marcados
+page-escribenos-seguimiento.php: 4 elementos marcados
+page-escribenos.php: 19 elementos marcados
+page-estado-del-sitio.php: 10 elementos marcados
+page-estado-reporte.php: 16 elementos marcados
+page-gabinete-ministerio-2046.php: 5 elementos marcados
+page-gabinete-presidencial-2046.php: 27 elementos marcados
+page-gabinete-seccion-2046.php: 14 elementos marcados
+page-instagram-hackeada.php: 13 elementos marcados
+page-juan.php: 33 elementos marcados
+page-login.php: 23 elementos marcados
+page-mapa-del-sitio.php: 3 elementos marcados
+page-mensajes-contacto.php: 6 elementos marcados
+page-perfil.php: 4 elementos marcados
+page-politica-de-privacidad.php: 12 elementos marcados
+page-preguntas-frecuentes.php: 4 elementos marcados
+page-reportar-error.php: 11 elementos marcados
+page-sismos.php: 13 elementos marcados
+page-status.php: 10 elementos marcados
+page-terminos-y-condiciones.php: 8 elementos marcados
+page-validacion-facial.php: 6 elementos marcados
+page.php: 2 elementos marcados
+search.php: 5 elementos marcados
+single.php: 2 elementos marcados
+template-parts/legal-en.php: 1 elementos marcados
+template-parts/live-hq.php: 12 elementos marcados
+template-parts/report-status-en.php: 6 elementos marcados
+
+Los controles, mapas, cámaras y reproductores se excluyen de la entrada.
+Los elementos anidados comparten la entrada y no se repiten.
+Hay modos coordinado y suave, pausa persistente y movimiento reducido.
+Las nuevas secciones añadidas al DOM pueden entrar una vez al hacerse visibles.
+La presentación ES/EN y los enlaces de navegación son independientes del movimiento.
